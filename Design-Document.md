@@ -5,10 +5,13 @@ The player will spawn into a map with multiple rooms seperated by doors. Enemies
 
 The player can try to survive for the highest rounds. They can also collect access cards to collect parts needed to escape and complete the story. The player can either aim for the quickest run, or the highest rounds.
 
+## Influences
+[Insert here]
+
 ## Story
 In the not so far future, robotic companions have become a fully realised reality. Ranging from simple janitors to full blown military application - their use is seen on a global scale. A manufacturing plant heavily funded by the government has been conducting research to further the endless possibilities of the artificial intelligence within these machines; however, this suddenly halts due to rogue behaviours within their newest model. With the facility now in lockdown and eager beneficiaries breathing down their neck, a lone operative has infiltrated the plant and must now navigate its chaotic twists and turns to shut down the artificial menace.
 
-## Features
+## Features and Game Entities
 [Feature Page](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline)
 
 ## Emotional Goals
