@@ -18,7 +18,7 @@ This page contains the features, game entities and what the game will generally 
 - [Insert AI] will be the boss for round [x]
 
 ### Currency
-- wires??? bolts??? (idk)
+- Processors.
 
 ### Weapons
 - Something futuristic (TBA)
