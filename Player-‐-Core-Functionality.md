@@ -9,6 +9,11 @@ This page documents the design and implementation of the **core player system** 
   - Left/right bi-directional movement.
   - Jumping and falling influenced by gravity.
   - Smooth acceleration and deceleration for realistic feel.
+  - Horizontal movement extras: dashs
+  - double jump
+  - crouch
+  - crouch + dash = slide 
+
 - **Weapons Framework**
   - Abstract weapon class for handling different weapon types.
   - Placeholder shooting mechanic (basic projectile firing).
