@@ -8,7 +8,6 @@ This page documents the design and implementation of the **core player system** 
 - **Movement**
   - Left/right bi-directional movement.
   - Jumping and falling influenced by gravity.
-  - Smooth acceleration and deceleration for realistic feel.
   - Horizontal movement extras: dashs
   - double jump
   - crouch
