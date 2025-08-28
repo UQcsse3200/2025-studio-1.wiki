@@ -22,7 +22,7 @@ This page documents the design and implementation of the **core player system** 
   - crouch
   - crouch + dash = slide 
 
-##[Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)
+## [Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)
 
 - **Weapons Framework**
   - Abstract weapon class for handling different weapon types.
