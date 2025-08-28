@@ -1,7 +1,7 @@
 # Player ‐ Core Functionality
 
 This page documents the design and implementation of the **core player system** that underpins side-view gameplay, including movement, gravity, collision handling, and a framework for weapons.
-
+[Yo cuh](url)
 ---
 ## Keybinds
   - A and D to move left and right
