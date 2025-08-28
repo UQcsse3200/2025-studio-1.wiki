@@ -1,7 +1,7 @@
 # Player ‐ Core Functionality
 
 This page documents the design and implementation of the **core player system** that underpins side-view gameplay, including movement, gravity, collision handling, and a framework for weapons.
-[Yo cuh](url)
+
 ---
 ## Keybinds
   - A and D to move left and right
@@ -21,7 +21,7 @@ This page documents the design and implementation of the **core player system** 
   - double jump
   - crouch
   - crouch + dash = slide 
-
+-**[Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)**
 
 - **Weapons Framework**
   - Abstract weapon class for handling different weapon types.
