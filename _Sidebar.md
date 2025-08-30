@@ -1,7 +1,12 @@
 # Table of Contents
 [Home](./)
 
+[Player inventory](Inventory)
+
 ## Game Engine
+
+***
+
 [Getting Started](Getting-Started)
 
 <details>
