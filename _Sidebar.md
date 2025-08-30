@@ -1,6 +1,9 @@
 # Table of Contents
 [Home](./)
-##Features 
+
+## Features
+***
+
 [Player inventory](Inventory)
 ## Game Engine
 
