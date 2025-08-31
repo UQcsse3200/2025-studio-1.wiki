@@ -9,15 +9,15 @@
 <details>
   <summary>Player</summary>
 
-  * [item pickup](Item-Pickup)
-  * [Player inventory](Inventory)
-  * [Actions](Player actions)
+  * [item-pickup](Item-Pickup)
+  * [Player-inventory](Inventory)
+  * [Actions](Player-actions)
 </details>
 
 <details>
   <summary>AI</summary>
 
-  * [Robot Types](Robot types)
+  * [Robot-types](Robot-types)
   * [AI-targeting](Targeting)
 </details>
 
