@@ -1,3 +1,14 @@
-UML - new class
-public functions
-photo of animation order
+# PlayerAnimationController
+The PlayerAnimationController is a component which is responsible for the animation of the player. It uses event handlers to render the relevant animations using an AnimationRenderComponent. The controller is created in the PlayerFactory.
+
+A player.png sprite sheet and an atlas are in the assets folder.
+
+## Usage
+Animations are added to the AnimationRenderComponent in the PlayerFactory class in the add_animations method. These animations can then be used in the PlayerAnimationController by creating a method which is linked to an event listener. The animation order from the sprite sheet is shown below.
+
+<img width="512" height="512" alt="animations, page 1" src="https://github.com/user-attachments/assets/71dfb21b-144d-4efb-829b-c241aa9bd8e4" />
+
+## UML Diagram for PlayerAnimationController
+<img width="471" height="356" alt="animation" src="https://github.com/user-attachments/assets/32f4e0cf-a1d8-4bb4-bda9-0cc53492005e" />
+
+
