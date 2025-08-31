@@ -1,10 +1,34 @@
 # Table of Contents
 [Home](./)
 
-## Features
+## Design
 ***
 
-[Player inventory](Inventory)
+## Features
+***
+<details>
+  <summary>Player</summary>
+
+  * [item pickup](Item-Pickup)
+  * [Player inventory](Inventory)
+  * [Actions](Player actions)
+</details>
+
+<details>
+  <summary>AI</summary>
+
+  * [Robot Types](Robot types)
+  * [AI-targeting](Targeting)
+</details>
+
+
+<details>
+  <summary>AI</summary>
+
+  * [Robot Types](Robot types)
+  * [AI-targeting](Targeting)
+</details>
+
 ## Game Engine
 
 ***
