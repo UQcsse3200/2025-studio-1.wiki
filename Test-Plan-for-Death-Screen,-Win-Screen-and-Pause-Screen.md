@@ -1,4 +1,4 @@
-#Objectives - Death Screen
+# Objectives - Death Screen
 Objective: Verify Screen loads correctly when player dies
 * Setup: Start the main game and allow player character to lose all health
 * Execution: Let player character dies by getting ghosts' attack
@@ -24,7 +24,7 @@ Objective: Verify "Main Menu" button restarts the game
     * Debug log: "Main Menu Button clicked" is recorded    
     * Screen switches to Main Menu screen
 
-#Objectives - Win Screen
+# Objectives - Win Screen
 Objective: Verify Win loads correctly
 * Setup: Start the main game
 * Execution: Load terminal by clicking `fn+f1` and type `winscreen` to terminal
