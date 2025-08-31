@@ -9,7 +9,7 @@
 </details>
 
 ## Features
-***
+
 <details>
   <summary>Player</summary>
 
@@ -31,7 +31,7 @@
   * [Lightsaber](Lightsaber)
   * [Pistol](Pistol)
 </details>
-***
+
 ## Game Engine
 
 ***
