@@ -47,6 +47,7 @@ Objective: Verify Pause Screen loads correctly
 * Setup: Start the main game
 * Execution: Press `esc` on keyboard
 * Expected Outcomes:
+    * Debug log: "ESC pressed" is recorded   
     * Pause Screen overlay is displayed
     * Player character and ghosts stop moving
     * Player character cannot move using W, A, S, D keys
@@ -56,6 +57,7 @@ Objective: Verify "Resume" button continues the game
 * Setup: Load the Pause Screen overlay
 * Execution: Click "Resume" button
 * Expected Outcomes:
+    * Debug log: "Resume button clicked" is recorded   
     * Game resumes from paused state (player and ghosts start moving again)
     * Pause Screen overlay is removed
 
@@ -63,6 +65,7 @@ Objective: Verify "Restart" button restarts the game
 * Setup: Load the Pause Screen overlay
 * Execution: Click "Restart" button
 * Expected Outcomes:   
+    * Debug log: "Restart button clicked" is recorded   
     * Screen switches to a new Main Game screen
     * Player starts from the beginning of the game: health is full and map is reloaded
 
@@ -70,5 +73,5 @@ Objective: Verify "Main Menu" button switches to Main Menu screen
 * Setup: Load the Pause Screen overlay
 * Execution: Click "Main Menu" button
 * Expected Outcomes:
-    * Debug log: "Main Menu Button clicked" is recorded    
+    * Debug log: "Main Menu button clicked" is recorded    
     * Screen switches to Main Menu screen
