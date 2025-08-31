@@ -2,12 +2,7 @@
 [Home](./)
 
 ## Design
-***
-<details>
-    <summary>Enemy</summary>
-    
-    * [Death Animation](Death-Animation)
-</details>
+
 
 ## Features
 ***
