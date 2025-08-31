@@ -17,7 +17,7 @@ Objective: Verify "Try Again" button restarts the game
     * Screen switches to Main Game screen
     * Player starts from the beginning of the game: health is full and map is reloaded
 
-Objective: Verify "Main Menu" button restarts the game
+Objective: Verify "Main Menu" button switches to Main Menu screen
 * Setup: Load the Death Screen
 * Execution: Click "Main Menu" button
 * Expected Outcomes:
@@ -25,7 +25,7 @@ Objective: Verify "Main Menu" button restarts the game
     * Screen switches to Main Menu screen
 
 # Objectives - Win Screen
-Objective: Verify Win loads correctly
+Objective: Verify Win Screen loads correctly
 * Setup: Start the main game
 * Execution: Load terminal by clicking `fn+f1` and type `winscreen` to terminal
 * Expected Outcomes:
@@ -36,7 +36,38 @@ Objective: Verify Win loads correctly
     * Two buttons ("Continue" and "Main Menu") are displayed
 
 Objective: Verify "Main Menu" button restarts the game
-* Setup: Load the Death Screen
+* Setup: Load the Win Screen
+* Execution: Click "Main Menu" button
+* Expected Outcomes:
+    * Debug log: "Main Menu Button clicked" is recorded    
+    * Screen switches to Main Menu screen
+
+# Objectives - Pause Screen
+Objective: Verify Pause Screen loads correctly
+* Setup: Start the main game
+* Execution: Press `esc` on keyboard
+* Expected Outcomes:
+    * Pause Screen overlay is displayed
+    * Player character and ghosts stop moving
+    * Player character cannot move using W, A, S, D keys
+    * Buttons ("Resume", "Restart" and "Main Menu") are visible and clickable
+
+Objective: Verify "Resume" button continues the game
+* Setup: Load the Pause Screen overlay
+* Execution: Click "Resume" button
+* Expected Outcomes:
+    * Game resumes from paused state (player and ghosts start moving again)
+    * Pause Screen overlay is removed
+
+Objective: Verify "Restart" button restarts the game
+* Setup: Load the Pause Screen overlay
+* Execution: Click "Restart" button
+* Expected Outcomes:   
+    * Screen switches to a new Main Game screen
+    * Player starts from the beginning of the game: health is full and map is reloaded
+
+Objective: Verify "Main Menu" button switches to Main Menu screen
+* Setup: Load the Pause Screen overlay
 * Execution: Click "Main Menu" button
 * Expected Outcomes:
     * Debug log: "Main Menu Button clicked" is recorded    
