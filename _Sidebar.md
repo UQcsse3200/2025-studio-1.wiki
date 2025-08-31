@@ -2,7 +2,11 @@
 [Home](./)
 
 ## Design
+<details>
+  <summary>Animation</summary>
 
+  * [Death Animation](Death Animation)
+</details>
 
 ## Features
 ***
