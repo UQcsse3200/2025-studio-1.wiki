@@ -22,12 +22,6 @@
 </details>
 
 
-<details>
-  <summary>AI</summary>
-
-  * [Robot Types](Robot types)
-  * [AI-targeting](Targeting)
-</details>
 
 ## Game Engine
 
