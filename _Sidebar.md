@@ -25,6 +25,7 @@
   <summary>Weapons</summary>
 
   * [Lightsaber](Lightsaber)
+  * [Pistol](Pistol)
 </details>
 
 ## Game Engine
