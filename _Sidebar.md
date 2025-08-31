@@ -21,7 +21,11 @@
   * [AI-targeting](Targeting)
 </details>
 
+<details>
+  <summary>Weapons</summary>
 
+  * [Lightsaber](Lightsaber)
+</details>
 
 ## Game Engine
 
