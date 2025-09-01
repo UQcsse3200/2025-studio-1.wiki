@@ -54,6 +54,52 @@
 * **Expected:** Health stays `0`, no `"updateHealth"` events after death, `isDead() = true`.
 
 ---
+
+## Objective: Direct damage via `hit(int)`
+
+* **Setup:** `health = 100`.
+* **Execution:** `hit(30)`, `hit(0)`, `hit(-10)`, multiple hits, and overkill.
+* **Expected:**
+
+    * `hit(30)` → `health = 70`, one `"updateHealth"` fired.
+    * `hit(0)`, `hit(-10)` → ignored, no events.
+    * Multiple hits accumulate arithmetically (e.g., `-15`, `-5`, `-10` → final `70`).
+    * Overkill clamps to `0` and marks dead; health never negative.
+
+---
+
+## Objective: Entity damage via `hit(CombatStatsComponent attacker)`
+
+* **Setup:** defender `health = 100`.
+* **Execution:** `defender.hit(attacker)`.
+* **Expected:**
+
+    * Uses attacker’s `baseAttack` (e.g., `25` → defender to `75`).
+    * `hit(null)` is a no-op; defender unchanged.
+    * Attacker constructed with negative `baseAttack` normalises to `0`; such attacks do no damage.
+    * Setting attacker’s `baseAttack` negative later is rejected; previous non-negative value is kept.
+
+---
+
+## Objective: Damage ignored when already dead (both paths)
+
+* **Setup:** `health = 0`.
+* **Execution:** `hit(999)` and `hit(attackerWith25)`.
+* **Expected:** Health remains `0`, `isDead() = true`, no `"updateHealth"` after death.
+
+---
+
+## Objective: Base attack semantics (ctor, setter, runtime use)
+
+* **Ctor:** Negative `baseAttack` defaults to `0` and deals no damage.
+* **Setter:** Negative values are rejected and the old value is retained; valid updates take effect.
+* **Idempotence:** Setting the same value twice does not change outcomes (events may deduplicate).
+* **Runtime:** Changing `baseAttack` affects only subsequent hits (no retroactive effect).
+* **Bounds:** Very large non-negative `baseAttack` can overkill; defender clamps to `0` and dies.
+* **Zero:** `baseAttack = 0` results in a no-op on `hit(attacker)`.
+
+---
+
 ## Defects / Intentional Gaps to Track
 
 1. `setMaxHealth` bug: assigns `health` instead of `maxHealth`. Fix required. [7d2f44](https://github.com/UQcsse3200/2025-studio-1/commit/7d2f4462de7e1868cb9184be90df675caee9ef66)
