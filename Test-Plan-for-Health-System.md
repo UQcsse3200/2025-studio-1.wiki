@@ -100,6 +100,26 @@
 
 ---
 
+## Objective: `setMaxHealth` behaviour and event (known defect)
+
+* **Setup:** listener on `"updateMaxHealth"`.
+* **Execution:** `setMaxHealth(250)`, then `setMaxHealth(-10)`.
+* **Expected (intended):**
+
+    * `getMaxHealth() = 250`, event `"updateMaxHealth"(250)`.
+    * Negative input clamps to `0`, event `"updateMaxHealth"(0)`.
+* **Known defect to track:** Implementation assigning `this.maxHealth = health` will fail this objective. Fix is `this.maxHealth = maxHealth`.
+
+---
+
+## Objective: Overheal behaviour (no auto-cap)
+
+* **Setup:** start `health = 50`, `maxHealth = 50`.
+* **Execution:** `addHealth(200)` then `setHealth(100)`.
+* **Expected:** Overheal is allowed currently. `getHealth()` may exceed `getMaxHealth()` (e.g., `250 > 50`), and setting above max is accepted.
+
+---
+
 ## Defects / Intentional Gaps to Track
 
 1. `setMaxHealth` bug: assigns `health` instead of `maxHealth`. Fix required. [7d2f44](https://github.com/UQcsse3200/2025-studio-1/commit/7d2f4462de7e1868cb9184be90df675caee9ef66)
