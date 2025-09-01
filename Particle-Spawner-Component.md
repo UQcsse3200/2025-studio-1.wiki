@@ -14,7 +14,9 @@
 # Usage
 Attach this component to any entity that should spawn a death particle effect when it is destroyed.
 ## Example
-`entity.addComponent(new DeathParticleSpawnerComponent("explosion_1", ...));`
+```java
+entity.addComponent(new DeathParticleSpawnerComponent("explosion_1", ...));
+```
 
 The string parameter (e.g., "explosion_1") specifies the animation or atlas to use for the particle effect.
 
