@@ -34,10 +34,13 @@
 
 <details>
   <summary>Weapons</summary>
+
+  * [Weapons System](WeaponsSystem)
   * [Lightsaber](Lightsaber)
   * [Pistol](Pistol)
   * [Rifle](Rifle)
   * [Projectiles](Projectiles)
+
 </details>
 
 ## Game Engine
