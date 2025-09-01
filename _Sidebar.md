@@ -37,6 +37,7 @@
 
   * [Lightsaber](Lightsaber)
   * [Pistol](Pistol)
+  * [Projectiles](Projectiles)
 </details>
 
 ## Game Engine
