@@ -14,3 +14,4 @@
 ## Defects / Intentional Gaps to Track
 
 1. `setMaxHealth` bug: assigns `health` instead of `maxHealth`. Fix required.
+2. `getMaxHealth` bug: returns `maxHealth` instead of `this.maxHealth`. Fix required.
