@@ -1,2 +1,9 @@
 # Enemy AIs
-Each enemy has it's own AI that controls its movements during the game.
+Each enemy has it's own AI that controls its movements during the game. Each is made up of a collection of tasks, of which one will run at a time. The task that is run depends on the current game situation, which gives each a priority and the highest priority task will be run. There are two AIs that are being run in the game so far, each of which is listed and explained below. Each AI component follows the same structure, which is displayed in the UML diagram below.
+
+## ChatGPT AI (constant chase, visibility dependent)
+This AI follows a conditional pattern. The ChatGPT enemy has two modes: slow chase and fast chase. ChatGPT will chase the player always, regardless of the distance and if the player is visible, it will chase the player in a straight line from itself to the player, not accounting for any objects in between. If the player is visible, it will chase fast and will chase slow otherwise.
+[IMAGE]
+
+## GitHub Copilot AI (repeated dash attacks)
+This AI follows a conditional pattern as well. The Copilot enemy has two modes: dash and wander. If there is no direct line of sight from the player to a Copilot enemy, the Copilot enemy will wander around it's current position. If the player is visible, however, it will target the player, chasing the player in dashes. It will chase at a constant speed for a given time with a cooldown in between each dash, all of which are set when the Task is instantiated.
