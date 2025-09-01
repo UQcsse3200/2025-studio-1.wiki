@@ -21,7 +21,7 @@
 <details>
   <summary>Enemy</summary>
 
-  * [Reward Component](Reward Component)
+  * [Reward Component](Reward-Component)
 </details>
 
 <details>
