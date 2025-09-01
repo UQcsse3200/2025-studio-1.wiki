@@ -120,7 +120,34 @@
 
 ---
 
-## Defects / Intentional Gaps to Track
+## Objective: Event routing sanity
 
+* **Setup:** subscribe spy to `"updateHealth"`.
+* **Execution:** mix of effective and ignored changes, plus death.
+* **Expected:**
+
+    * Exactly one event per effective health change.
+    * No events for ignored ops (`hit(0)`, negative damage, unchanged `setHealth` if deduplicated).
+    * After `setHealth(0)` (death), no further events from `hit(int)` or `hit(attacker)`.
+
+---
+
+## Stretch objective (UI integration)
+
+* **Setup:** health bar subscribes to `"updateHealth"`.
+* **Execution:** `addHealth(-30)` then `addHealth(+10)`.
+* **Expected:** Bar reflects `currentHealth / maxHealth`. No visual change for ignored ops (`hit(0)` or when dead).
+
+---
+
+## Logging expectations (not enforced by tests)
+
+* Error on `setBaseAttack(negative)`.
+* Error on `hit(null)`.
+* No logs for normal `hit(int)` or `hit(attacker)`.
+
+---
+
+## Defects / Intentional Gaps to Track
 1. `setMaxHealth` bug: assigns `health` instead of `maxHealth`. Fix required. [7d2f44](https://github.com/UQcsse3200/2025-studio-1/commit/7d2f4462de7e1868cb9184be90df675caee9ef66)
 2. `getMaxHealth` bug: returns `maxHealth` instead of `this.maxHealth`. Fix required. [7d2f44](https://github.com/UQcsse3200/2025-studio-1/commit/7d2f4462de7e1868cb9184be90df675caee9ef66)
