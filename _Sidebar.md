@@ -19,6 +19,12 @@
 </details>
 
 <details>
+  <summary>Enemy</summary>
+
+  * [Reward Component](Reward Component)
+</details>
+
+<details>
   <summary>AI</summary>
 
   * [Robot-types](Robot-types)
