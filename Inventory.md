@@ -1,4 +1,5 @@
-The Player inventory is one of the single most important components and is one of the main features of our game. It allows users to pickup their items and weapons and store them for later use. 
+The Player inventory is the underlying class for which many of the player package classes interact with. The inventory allows players to see a small sprite of their currently equipped item and all their other items that are in their inventory, while also showing slots that arent filled. These are linked with the number keys 1 - 5 for the 5 spaces in the inventory.
+The use of currency is linked in with the inventory and is what allows the user to buy new items and weapons to survive. The currency is in the form of processor's a stylistic choice for the robotic enemies the player will be fighting throughout the game. 
 
 # Sprint 1 Implementation
 
@@ -10,5 +11,5 @@ The Player inventory is one of the single most important components and is one o
 
 See below for how the UI currently displays information at the end of sprint 1. This interface will be further refined in later sprints to match the projects current art styles. 
 
-As seen below the user can see their currently equipped item. however the graphical image of the sprites is not yet shown
+As seen below the user can see their currently equipped item. However the sprites for the items will be implemented at a later date 
 
