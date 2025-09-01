@@ -36,6 +36,7 @@ Source: Generated from Chat GPT, Contained in: ./core/assets/foreg_sprites/offic
 
 ![officeDesk](https://github.com/UQcsse3200/2025-studio-1/blob/foreg_sprites/assets/wiki/foreg_sprites/office/officeDesk.png)
 
+## Industrial Sprites (Not yet added into Obstacle Factory)
 
 
 ## 
