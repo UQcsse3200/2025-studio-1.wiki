@@ -22,6 +22,7 @@
   <summary>Enemy</summary>
 
   * [Reward Component](Reward-Component)
+  * [Particle Spawner Component](Particle-Spawner-Component)
 </details>
 
 <details>
