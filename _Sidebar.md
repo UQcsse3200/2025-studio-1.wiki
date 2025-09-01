@@ -34,7 +34,6 @@
 
 <details>
   <summary>Weapons</summary>
-  * [Weapons System](Weapons System)
   * [Lightsaber](Lightsaber)
   * [Pistol](Pistol)
   * [Rifle](Rifle)
