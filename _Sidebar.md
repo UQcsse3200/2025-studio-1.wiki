@@ -29,7 +29,7 @@
   <summary>AI</summary>
 
   * [Robot-types](Robot-types)
-  * [Enemy AI](Enemy AI)
+  * [AI Targeting](Targeting)
 </details>
 
 <details>
