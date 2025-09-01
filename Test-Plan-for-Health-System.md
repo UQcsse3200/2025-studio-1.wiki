@@ -47,6 +47,13 @@
 
 ---
 
+## Objective: Dead entities ignore further damage
+
+* **Setup:** `new CombatStatsComponent(10, 5)`; then `setHealth(0)`.
+* **Execution:** `hit(5)` and `hit(attacker)`.
+* **Expected:** Health stays `0`, no `"updateHealth"` events after death, `isDead() = true`.
+
+---
 ## Defects / Intentional Gaps to Track
 
 1. `setMaxHealth` bug: assigns `health` instead of `maxHealth`. Fix required. [7d2f44](https://github.com/UQcsse3200/2025-studio-1/commit/7d2f4462de7e1868cb9184be90df675caee9ef66)
