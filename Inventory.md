@@ -4,9 +4,9 @@ The use of currency is linked in with the inventory and is what allows the user 
 # Sprint 1 Implementation
 
 ## Features 
-* Added the fundementals of the ui for displaying of items including the currently selected item 
-* Inventory handler - added the functionality for successful storage and removal of items as well as the basis for the currency system of processor's 
-* added a function for the user to be able to pick items up based on proximity 
+* Added a basic UI to show the currently selected inventory slot. Future updates will include new sprites.
+* Inventory handler - added the functionality for successfully storing items in the inventory as well as the basis for the currency system of processor's. 
+* The ability to remove an item from the inventory.
 ## User interface 
 
 See below for how the UI currently displays information at the end of sprint 1. This interface will be further refined in later sprints to match the projects current art styles. 
