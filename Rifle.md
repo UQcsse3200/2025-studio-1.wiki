@@ -2,7 +2,7 @@
 
 The baseline ranged weapon the player has access to is the rifle, as seen below:
 
-<img width="700" height="400" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/weapons-branch/source/core/assets/images/rifle.png" />  
+<img width="500" height="275" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/weapons-branch/source/core/assets/images/rifle.png" />  
 
 _Credit: sprite by @aam-naa_
 
