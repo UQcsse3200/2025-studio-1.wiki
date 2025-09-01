@@ -7,7 +7,9 @@ Attach this component to any enemy entity that should reward the player with pro
 * A reference to the player's `InventoryComponent` (to update the processor count).
 
 # Constructor
-`EnemyDeathRewardComponent(int rewardProcessor, InventoryComponent playerInventory)` 
+```java
+EnemyDeathRewardComponent(int rewardProcessor, InventoryComponent playerInventory)
+``` 
 * `rewardProcessor` The amount of processor to award the player when the enemy dies.
 * `playerInventory` The player's inventory component to update.
 
