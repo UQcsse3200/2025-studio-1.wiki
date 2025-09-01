@@ -16,7 +16,9 @@ Attach this component to any enemy entity that should reward the player with pro
 * `onDeath` Checks if the playerInventory is not null. If valid, adds the `rewardProcessor` amount to the player's processor count using `addProcessor()`.
 
 # Example
-`Entity enemy = new Entity().addComponent(new EnemyDeathRewardComponent(10, playerInventory));`
+```java
+Entity enemy = new Entity().addComponent(new EnemyDeathRewardComponent(10, playerInventory));
+```
 When this enemy dies, the player will receive 10 processors.
 
 # Related Component
