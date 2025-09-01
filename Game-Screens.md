@@ -10,6 +10,8 @@ Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, a
 <img src="https://raw.githubusercontent.com/UQcsse3200/2025-studio-1/06e7ab4d80b8b835a8c6032a9b95e232d8cfd5e4/assets/wiki/settings_screen.png" width="800">
 </p>
 
+<sub><sup>Background image generated with ChatGPT</sup></sub>
+
 Screens can also be split into different Game Areas which can be used to create different levels and areas. Read more [here](./Game-Areas)!
 
 # Usage
