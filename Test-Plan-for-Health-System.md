@@ -157,7 +157,7 @@
 6. **`addHealth(0)` event ambiguity:** Some implementations fire `"updateHealth"`, some don’t. Needs a clear contract.
 7. **`hit(null)` silently no-ops without always logging:** Tests allow no-op, but error logging should be enforced consistently.
 8. **Negative constructor values inconsistent:**
-   - Health: clamped to `0` but also sets `maxHealth = 0`.
+   - Health: clamped to `0` but also sets `maxHealth = 0`. [3fb839](https://github.com/UQcsse3200/2025-studio-1/commit/3fb8394a03c8124235287d096b9858010f463a9f)
    - Base attack: clamped to `0` at construction, but rejected (with old value kept) in setter. Inconsistent rules across ctor vs setter.
 9. **Integer overflow risk:** Large `addHealth(delta)` (esp. `Integer.MIN_VALUE`) can underflow when added before clamp. Should use `long` intermediate to avoid wrap-around.
 10. **Events after death:** Currently `"updateHealth"` fires at death but future hits on dead entities do not — correct by spec, but the lack of `"onDeath"` event may be a missing feature.
