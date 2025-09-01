@@ -1,5 +1,5 @@
 # Enemies
-Enemies are of class [Entity](https://github.com/UQcsse3200/2025-studio-1/wiki/Entities). Entity is a super class that contains the position and scale of the enemies. It also contains the [components](url) that the enemy has which defines the enemy's attack, movement and death logic. The enemies are created through the [NPCFactory](../blob/main/source/core/src/main/com/csse3200/game/entities/factories/NPCFactory.java) class. 
+Enemies are of class [Entity](https://github.com/UQcsse3200/2025-studio-1/wiki/Entities). Entity is a super class that contains the position and scale of the enemies. It also contains the [components](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-%E2%80%90-Core-Functionality#components) that the enemy has which defines the enemy's attack, movement and death logic. The enemies are created through the [NPCFactory](../blob/main/source/core/src/main/com/csse3200/game/entities/factories/NPCFactory.java) class. 
 
 # Class Diagram
 TBD
