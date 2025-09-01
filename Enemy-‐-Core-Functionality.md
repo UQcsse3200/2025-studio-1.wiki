@@ -62,7 +62,7 @@ At the moment the enemy can have more components. These are:
 * [Death Particles](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component)
 * [Death Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation)
 * [Reward Component](https://github.com/UQcsse3200/2025-studio-1/wiki/Reward-Component)
-* [Low Health Attack Buff](url)
+* [Low Health Attack Buff](https://github.com/UQcsse3200/2025-studio-1/wiki/Low-Health-Attack-Buff)
 
 # Current Enemy Types
 ## GhostGPT
