@@ -25,6 +25,28 @@
 
 ---
 
+## Objective: `addHealth` adjusts via `setHealth` (heal and damage)
+
+* **Setup:** start at `health = 100`.
+* **Execution:** `addHealth(+25)`, `addHealth(-200)`, `addHealth(0)`.
+* **Expected:**
+
+    * After `+25`: `getHealth() = 125`, `"updateHealth"(125)` observed.
+    * After `-200`: `getHealth() = 0`, `"updateHealth"(0)` observed, `isDead() = true`.
+    * `addHealth(0)` leaves health unchanged; it may or may not fire a redundant event (both acceptable).
+    * `hit(0)` must not fire `"updateHealth"`.
+
+---
+
+## Objective: Death state toggles correctly
+
+* **Setup:** `health = 1`.
+* **Execution:** `addHealth(-1)`.
+* **Expected:** `getHealth() = 0`, `isDead() = true`.
+* **Note:** Healing from dead (`setHealth(0)` then `addHealth(+10)`) currently increases health, but revive semantics are unspecified (test does not assert `isDead()` flips).
+
+---
+
 ## Defects / Intentional Gaps to Track
 
 1. `setMaxHealth` bug: assigns `health` instead of `maxHealth`. Fix required. [7d2f44](https://github.com/UQcsse3200/2025-studio-1/commit/7d2f4462de7e1868cb9184be90df675caee9ef66)
