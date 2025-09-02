@@ -1,22 +1,17 @@
 ## Physics Projectile Component Test Plan
 
-(draft)
+The PhysicsProjectileComponent is responsible for controlling the movement and lifecycle of projectile entities in the physics system. 
+The key functionality includes configuring physics properties on creation, firing in a given direction with a given speed, and expiring after a set lifetime.
+To fully validate the component, the following methods and behaviors need to be tested.
 
-To test the physics projectile component, the PhysicsProjectileComponent class need to be tested to ensure full coverage.
+## ```create```
+This method has been tested. Verified that the physics body is correctly configured with bullet mode, no gravity, fixed rotation, and no damping. Game continues to run correctly with projectiles behaving as expected after creation.
 
-### Physics Projectile Component Class
+## ```update```
+This method has been tested. Verified through unit tests that each call to update() correctly increments the lived value by the mocked delta time. Also confirmed that once lived reaches the lifetime, the projectile is marked for removal via setToRemove().
 
-```create```
-- has been tested
-- game seems to run correctly as usual after method called, creating the bullet to be fired
+## ```fire```
+This method has been tested. Checked that velocity is applied in the correct direction and with the correct magnitude, and that repeated calls overwrite the previous velocity. Verified through unit tests that projectiles travel as expected in-game.
 
-```update```
-- has not been tested yet
-
-```fire```
-- has been tested, through testing correct velocity 
-- game seems to run correctly as usual after this method is called, with the bullet travelling at the correct velocity
-
-```setLived```
-- ...
-- ...
+## ```setLived```
+This method has been indirectly tested through expiry-related tests, where it is used to manually adjust the projectile’s lifetime. These tests confirm that setting lived close to the lifetime causes the next update() call to trigger projectile expiry. However, it has not been directly tested in isolation, and an additional test could be added to verify that setLived() correctly updates the lived field.
