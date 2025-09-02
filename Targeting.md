@@ -6,4 +6,4 @@ This AI follows a conditional pattern. The ChatGPT enemy has two modes: slow cha
 [IMAGE]
 
 ## Dash Attack AI
-This AI follows a conditional pattern as well. The Copilot enemy has two modes: dash and wander. If there is no direct line of sight from the player to a Copilot enemy, the Copilot enemy will wander around it's current position. If the player is visible, however, it will target the player, chasing the player in dashes. It will chase at a constant speed for a given time with a cooldown in between each dash, all of which are set when the Task is instantiated.
+This AI follows a conditional pattern as well. The Copilot enemy has two modes: dash and wander. If there is no direct line of sight from the player to a Copilot enemy, the Copilot enemy will wander around it's current position. If the player is visible, however, it will target the player, chasing the player in dashes. It will dash at a constant speed for a given time with a cooldown in between each dash, all of which are set when the Task is instantiated.
