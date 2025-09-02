@@ -97,9 +97,10 @@ spawnEntity(door);`
 ### Door is locked until player picks up keycard level 1
 ### Transition triggered via loadNextLevel() callback
 
-#Area Integration Details
-This section covers how doors, borders, UI, and transitions are wired inside the different game areas.
+#Area Integration Details-This section covers how doors, borders, UI, and transitions are wired inside the different game areas.
+
 ##Door Triggers and Transitions
+
 ###Doors are created as physics sensors and trigger scene changes via a DoorComponent callback.
 `java
 Entity door = ObstacleFactory.createDoorTrigger(width, height);
