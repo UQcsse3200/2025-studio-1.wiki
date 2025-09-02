@@ -21,6 +21,13 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 ### fireball
 
 ### charge
+Params:
+triggerRange, dwellTime, prepareTime, chargeSpeed, chargeDuration, cooldown.
+Flow:
+In IDLE/CHASE, if player stays within triggerRange for dwellTime, lock their position (lockedPos), pause AI, switch to prep animation (optional), wait prepareTime.
+CHARGING: move along dir = normalize(lockedPos - bossCenter) with pos += dir*chargeSpeed*dt for chargeDuration. (Tip: use step = min(timer, dt) on last frame to prevent overshoot.)
+COOLDOWN: stop, switch back to idle/move animation, wait cooldown, resume AI.
+Animation hooks: start “attack” on PREP/CHARGING, restore “idle/move” on COOLDOWN.
 
 ### black hole
 
