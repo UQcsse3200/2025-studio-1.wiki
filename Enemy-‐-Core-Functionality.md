@@ -58,6 +58,35 @@ public Entity createEnemy() {
 ```
 The `config.health` needs to be replaced with the health that the enemy should have and the `config.baseAttack` should be replaced by the baseAttack that the enemy should have. At the moment the `maxHealth` stat has not been used for anything and hence does not need to be passed while creation and the `thresholdForBuff` is set to be 20.
 
+## Attack
+There are two kinds of attack that an enemy can have, projectile and melee attacks. 
+
+| Attack Logic | Explanation |
+|--------------|-------------|
+|[ProjectileLauncherComponent](../blob/main/source/core/src/main/com/csse3200/game/components/enemy/ProjectileLauncherComponent.java)| Allows the enemy to shoot projectiles that deal damage to the player upon contact. |
+|[TouchAttackComponent](../blob/main/source/core/src/main/com/csse3200/game/components/TouchAttackComponent.java)| Allows the enemy to deal damage to the player when the player is within a certain range of the enemy sprite. This can deal knockback as well. |
+
+### Assigning attack mode
+The attack type of an enemy can be set in the following manner:
+```java
+public Entity createEnemy() {
+  // PhysicsLayer.PLAYER is the player's physics layer, it can be replaced with any 
+  // target layer and the enemy would attack that target when in range.
+  TouchAttackComponent attack = new TouchAttackComponent(PhysicsLayer.PLAYER);
+
+  // knockback would be a float value that denotes the amount of knockback required.
+  TouchAttackComponent withKnockback = new TouchAttackComponent(PhysicsLayer.PLAYER, knockback);
+  
+  // gameArea is a ForestGameArea object that denotes the current game area and target is the target
+  // at which the projectile should be launched at.
+  ProjectileLauncherComponent projectileAttack  = new ProjectileLauncherComponent(gameArea, target);
+  
+  // attack can be replaced with the above two objects to apply those attack types to the enemy.
+  return new Entity()
+    .addComponent(attack);
+}
+```
+
 ## Other Components
 At the moment the enemy can have more components. These are:
 * [Death Particles](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component)
