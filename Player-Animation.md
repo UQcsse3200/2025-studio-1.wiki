@@ -10,3 +10,6 @@ Animations are added to the AnimationRenderComponent in the PlayerFactory class 
 
 <img width="512" height="512" alt="animations, page 1" src="https://github.com/user-attachments/assets/71dfb21b-144d-4efb-829b-c241aa9bd8e4" />
 
+## Design Decisions
+
+The player outfit and pixel art style suit the futuristic AI theme of the game as well as the pixel art style which was chosen. Additionally, the chosen sprite sheet has various other animations which could allow for future expansion. The various movement animations make it easy for the player to understand what is happening and is visually appealing, overall enhancing the gameplay. 
