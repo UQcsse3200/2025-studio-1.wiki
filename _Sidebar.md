@@ -40,6 +40,7 @@
   * [Lightsaber](Lightsaber)
   * [Pistol](Pistol)
   * [Rifle](Rifle)
+  * [Dagger](Dagger)
   * [Projectiles](Projectiles)
 
 </details>
