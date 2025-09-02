@@ -16,8 +16,15 @@ Clicking the `Resume` button resumes the game.
 
 # Implementation
 ## MainGameScreen
-In `render()`, pressing `ESC` toggles the overlay on and off:
+In `render()`:
+* only update physics when not paused:
+```
+if (!isPauseVisible) {
+  physicsEngine.update();
+}
+```
 
+* pressing `ESC` toggles the overlay on and off:
 ```
   if (Gdx.input.isKeyJustPressed(Input.Keys.ESCAPE)) {
     if (!isPauseVisible) {
@@ -29,7 +36,7 @@ In `render()`, pressing `ESC` toggles the overlay on and off:
   }
 ```
 
-`showPauseOverlay()` creates the pause menu UI entity and listens for "resume" events.
+`showPauseOverlay()` creates the pause menu UI entity and listens for "resume" events:
 ```
 private void showPauseOverlay() {
   Stage stage = ServiceLocator.getRenderService().getStage();
@@ -44,7 +51,7 @@ private void showPauseOverlay() {
 }
 ```
 
-`hidePauseOverlay()` cleans it up when `Resume` is triggered inside the overlay.
+`hidePauseOverlay()` cleans it up when `Resume` is triggered:
 ```
 private void hidePauseOverlay() {
   if (pauseOverlay != null) {
@@ -54,4 +61,32 @@ private void hidePauseOverlay() {
   }
   isPauseVisible = false;
 }
+```
+
+## PauseMenuDisplay
+Button listeners for `Resume`, `Restart` and `Main Menu` buttons in `addActors()`:
+```
+resumeBtn.addListener(new ChangeListener() {
+  @Override
+  public void changed(ChangeEvent event, Actor actor) {
+    logger.debug("Resume button clicked");
+    entity.getEvents().trigger("resume");
+  }
+});
+
+restartBtm.addListener(new ChangeListener() {
+  @Override 
+  public void changed(ChangeEvent event, Actor actor) {
+    logger.debug("Restart button clicked");
+    game.setScreen(ScreenType.MAIN_GAME);
+  }
+});
+
+mainBtn.addListener(new ChangeListener() {
+  @Override
+  public void changed(ChangeEvent event, Actor actor) {
+    logger.debug("Main Menu button clicked");
+    game.setScreen(ScreenType.MAIN_MENU);
+  }
+});
 ```
