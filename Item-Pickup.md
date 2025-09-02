@@ -8,6 +8,8 @@ The Item Pickup feature lets the player acquire nearby items and manage them thr
 * E – Pick up the item currently in range
 * 1–5 – Focus hotbar slot 1–5 (left→right)
 * R – Drop the currently focused slot (no effect if empty / no focus)
+### UML 
+<img width="766" height="769" alt="Screenshot 2025-09-02 200705" src="https://github.com/user-attachments/assets/277137d1-0d6a-433d-b406-eda7ef1bdb2c" />
 
 
 <img width="576" height="128" alt="Screenshot 2025-09-01 at 8 57 38 pm" src="https://github.com/user-attachments/assets/51add09c-39f8-4591-a62a-fb2f63defd89" />
