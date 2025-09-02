@@ -1,5 +1,4 @@
-##Overview
-
+## Overview
 The Flying Boss is introduced in Boss Round 2 as a special enemy designed to provide a challenging mid-to-late game encounter.
 
 Unlike ground bosses, it can move on the top of the the map, and add some crash.
@@ -11,9 +10,6 @@ Fireball: A ranged normal attack.
 Blackhole: A attack which may can't let the player move  .
 
 Charge: A attack that lock player's positon and speeded up to charge the player.
-//////////////
-## Summary
-This page contains the features, game entities and what the game will generally be.
 ## Easter Egg
 - An easter egg is "a hidden message, image, feature, or interaction within the game that is not part of the game's main content or intended to be discovered during normal gameplay"
 - In this game, the player will be able to find access cards through gameplay. Using these cards, they can find rooms that when unlocked, hold items needed to escape the facility. These rooms can also hold treasure.
