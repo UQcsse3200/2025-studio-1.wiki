@@ -2,4 +2,39 @@
 The `DeathScreenDisplay` class is responsible displaying the "defeated" screen from main game screen when the player dies. It displays game status information such as current round and elapsed time, and provides options for user to either restart the game or return to main menu. 
 
 # Example
+## Death Screen
+When player dies (player's health reaches 0), the Main Game Screen switches to the Death Screen
 <img width="720" alt="Screenshot 2025-08-31 at 8 22 29 PM" src="https://github.com/user-attachments/assets/87b32720-d572-4cee-bf7b-d75317d7412d" />
+
+## Win Screen
+Within the game terminal, `winscreen` will bring up the Win Screen
+<img width="720" alt="win_screen" src="https://github.com/user-attachments/assets/1fbd5b19-5bd0-4cba-819e-17b783bd065c" />
+
+# Implementation
+## MainGameScreen
+In `render()`:
+* Detects Player's health and switches to `DeathScreen` when player is dead (health reaches 0)
+`if (player != null) {
+      var playerStat = player.getComponent(CombatStatsComponent.class);
+      if (playerStat != null && playerStat.isDead()) {
+        game.setScreen(ScreenType.DEATH_SCREEN);
+      }
+    }`
+
+##DeathScreenDisplay
+Button listeners for `Restart` and `Main Menu`:
+`tryAgainBtn.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent changeEvent, Actor actor) {
+    logger.debug("Try Again Button clicked");
+    restartGame();
+    }
+});
+
+mainMenuBtn.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent changeEvent, Actor actor) {
+    logger.debug("Main Menu button clicked");
+    backMainMenu();
+    }
+});
