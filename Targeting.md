@@ -4,7 +4,7 @@ Each enemy has it's own AI that controls its movements during the game. Each is 
 
 
 ## ChatGPT AI (constant chase, visibility dependent)
-This AI follows a conditional pattern. The ChatGPT enemy has two modes: slow chase and fast chase. ChatGPT will chase the player always, regardless of the distance and if the player is visible, it will chase the player in a straight line from itself to the player, not accounting for any objects in between. If the player is visible, it will chase fast and will chase slow otherwise.
+This AI follows a conditional pattern. The ChatGPT enemy has two modes: slow chase and fast chase + shoot. ChatGPT will chase the player always, regardless of the distance and if the player is visible, it will chase the player in a straight line from itself to the player, not accounting for any objects in between. If the player is visible, it will chase fast and shoot projectiles and will chase slow otherwise.
 [IMAGE]
 
 ## Dash Attack AI
