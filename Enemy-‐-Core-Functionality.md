@@ -2,7 +2,8 @@
 Enemies are of class [Entity](https://github.com/UQcsse3200/2025-studio-1/wiki/Entities). Entity is a super class that contains the position and scale of the enemies. It also contains the [components](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-%E2%80%90-Core-Functionality#components) that the enemy has which defines the enemy's attack, movement and death logic. The enemies are created through the [NPCFactory](../blob/main/source/core/src/main/com/csse3200/game/entities/factories/NPCFactory.java) class. 
 
 # Class Diagram
-TBD
+![EnemyUML](https://github.com/user-attachments/assets/70003c75-07f4-409f-be98-70c9ca5becc2)
+
 
 # Components
 The [Component](../blob/main/source/core/src/main/com/csse3200/game/components/Component.java) superclass creates the following different components that an entity can have. Its documentation can be found [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Components).
@@ -66,7 +67,7 @@ At the moment the enemy can have more components. These are:
 
 # Current Enemy Types
 ## GhostGPT
-The base enemy, it is a slow moving enemy which speeds up when it sees the player. It uses the "ghostGPT" [texture](url) and [config](url). As seen in the config, the inital health of this enemy is 100 and its base attack is 10. Its attack type is only close range, melee attacks. It pushes the player back upon contact (knockback effect) by 1.5f. It also has an attack buff, that is its attack increases by 10 when it reaches a health less than or equal to 20. 
+The base enemy, it is a slow moving enemy which speeds up when it sees the player. It uses the "ghostGPT" [texture](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-art#ghostgpt) and [config](../blob/main/source/core/assets/configs/NPCs.json). As seen in the config, the inital health of this enemy is 100 and its base attack is 10. Its attack type is only close range, melee attacks. It pushes the player back upon contact (knockback effect) by 1.5f. It also has an attack buff, that is its attack increases by 10 when it reaches a health less than or equal to 20. 
 
 # Creating Enemies
 The following way can be used to create an enemy and spawn them on the map:
