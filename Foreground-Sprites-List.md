@@ -16,16 +16,27 @@ From top left to bottom right, the sprites are named as follows (all succeeded b
 
 
 ## Office Sprites
-
 Source: Generated from Chat GPT, Contained in: ./core/assets/foreg_sprites/office, prompt: "Can you create some 2D pixel art sprites for my futuristic platformer game? It's a side view. Create just some general objects such as crates, shelves, lights, platforms, desks, chairs, computers" All sprites filenames end with '.png':
+•⁠  ⁠CeilingLight:  
 
-- CeilingLight:
 ![CeilingLight](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/CeilingLight.png)
-- Crate:
+•⁠  ⁠Crate:  
+
 ![Crate](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/Crate.png)
-- LongCeilingLight:
+•⁠  ⁠LargeShelf:  
+
+![LargeShelf](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/LargeShelf.png)
+•⁠  ⁠LongCeilingLight:  
+
 ![LongCeilingLight](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/LongCeilingLight.png)
-- officeDesk:
+•⁠  ⁠MidShelf:  
+
+![MidShelf](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/MidShelf.png)
+•⁠  ⁠OfficeChair:  
+
+![OfficeChair](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/OfficeChair.png)
+•⁠  ⁠officeDesk:  
+
 ![officeDesk](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/officeDesk4.png)
 
 
