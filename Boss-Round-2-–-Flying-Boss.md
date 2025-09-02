@@ -1,4 +1,4 @@
-1. Overview
+##Overview
 
 The Flying Boss is introduced in Boss Round 2 as a special enemy designed to provide a challenging mid-to-late game encounter.
 
