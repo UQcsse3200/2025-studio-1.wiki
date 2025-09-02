@@ -13,7 +13,15 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 
 ## Game Entities
 
-### Bosses
+### Boss
 - A mechanical skull called robot-2
+
+## Boss skills
+
+### fireball
+
+### charge
+
+### black hole
 
 
