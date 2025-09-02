@@ -4,16 +4,32 @@ The `DeathScreenDisplay` class is responsible displaying the "defeated" screen f
 # Example
 ## Death Screen
 When player dies (player's health reaches 0), the Main Game Screen switches to the Death Screen
+The Death Screen UI includes:
+* "Defeated" title in red
+* Labels for Round and Time (currently hardcoded as `Round: 1` and `Time: 00:00`
+* Two buttons:
+    * Try Again -> restarts the game
+    * Main Menu -> returns to the main menu
 <img width="720" alt="Screenshot 2025-08-31 at 8 22 29 PM" src="https://github.com/user-attachments/assets/87b32720-d572-4cee-bf7b-d75317d7412d" />
 
 ## Win Screen
-Within the game terminal, `winscreen` will bring up the Win Screen
+The Win Screen can be triggered manually through the in-game terminal:
+* Press `fn+F1` to open the terminal during game
+* Enter the command: `winscreen`
+The Win Screen UI includes:
+* "Victory" title in green
+* Labels for Round and Time (currently hardcoded as `Round: 1` and `Time: 00:00`
+* Two buttons:
+    * Continue -> (currently unimplemented)
+    * Main Menu -> returns to the main menu
+```
 <img width="720" alt="win_screen" src="https://github.com/user-attachments/assets/1fbd5b19-5bd0-4cba-819e-17b783bd065c" />
 
 # Death Screen Implementation
 ## MainGameScreen
 In `render()`:
-* Detects Player's health and switches to `DeathScreen` when player is dead (health reaches 0)
+* Detects if the player is dead 
+* If so, the screen switches to `DeathScreen`
 ```
 if (player != null) {
     var playerStat = player.getComponent(CombatStatsComponent.class);
@@ -39,11 +55,12 @@ mainMenuBtn.addListener(new ChangeListener() {`
     logger.debug("Main Menu button clicked");
     backMainMenu();
     }
-});```
+});
+```
 
 # Win Screen Implementation
 ## WinScreenCommand
-
+* The Win Screen can be triggered through the game terminal using the `winscreen` command:
 ```public class WinScreenCommand implements Command {
     private static final Logger logger = LoggerFactory.getLogger(WinScreenCommand.class);
     private final GdxGame game;
@@ -60,7 +77,6 @@ mainMenuBtn.addListener(new ChangeListener() {`
 ```
 
 ## WinScreenDisplay
-```
 Button listeners for `Continue` and `Main Menu`:
 continue.addListener(
                 new ChangeListener() {
