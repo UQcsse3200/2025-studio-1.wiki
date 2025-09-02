@@ -2,31 +2,33 @@
 
 ---
 ## Overview
-The **core player system** is a core part of the ECS architecture and underpins our side-view gameplay. It encapsulates the player movement and abilities of walking/sprinting, dashing, crouching, along with stamina, basic combat (attack), gravity and collision handling. 
+The **core player system** is a vital part of the ECS architecture and underpins our side-view gameplay. It encapsulates the player movement and abilities of walking/sprinting, dashing, crouching, along with stamina, basic combat (attack), gravity and collision handling. 
 
-Input is mapped to events by **KeyboardPlayerInputComponent**, while **PlayerActions** utilises Box2D impulses for abilities, enforcing cooldowns/stamina costs and emitting animation/UI events (jump, fall, walkAnimate, etc.).**PlayerAnimationController** listens to those events and swaps sprite animations via AnimationRenderComponent.
+Input is mapped to events by **KeyboardPlayerInputComponent**, while **PlayerActions** utilises Box2D impulses for abilities, enforcing cooldowns/stamina costs and emitting animation/UI events (jump, fall, walkAnimate, etc). **PlayerAnimationController** listens to those events and swaps sprite animations via AnimationRenderComponent.
 
----
-## Keybinds
-  - A and D to move left and right
-  - Space to jump and double space for double jump
-  - S to crouch or fall through platforms
-  - E to pick up items
-  - Left click to use items
-  - Shift to sprint (uses stamina)
-  - Double press horizontal directions to dash
---
+## Component and functionality breakdown
 
-## Features
-- **Movement**
-  - Left/right bi-directional movement.
-  - Jumping and falling influenced by gravity.
-  - Horizontal movement extras: dashs
-  - Double jump
-  - Crouch
-  - Crouch + dash = slide 
+### PlayerActions
+- **Core Movement of the Player**
+ - Impulse-based walk/sprint with left/right bi-directional movement.
+ - Jump + double-jump (ground jump cooldown; air jump costs stamina).
+ - Dash (short duration + cooldown; costs stamina).
+ - Crouch/slide (crouch must be grounded; crouch + dash → slide).
+ - Stamina: drains while sprinting; regen after delay; emits UI updates.
+ - Combat: attack() melee in range; shoot() fires projectiles.
 
-## [Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)
+### KeyboardPlayerInputComponent
+Maps keys to events with no gameplay logic. Input --> Events.
+- **Keybinds**
+ - A/D --> walk(dir).
+ - Space --> jumpAttempt.
+ - Shift --> sprintStart/Stop.
+ - S --> crouchAttempt/Stop.
+ - Double-press A or D --> dashAttempt.
+ - Left click --> attack.
+
+### [Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)
+Animation listens to player events and drives `AnimationRenderComponent`.
 
 - **Weapons Framework**
   - Abstract weapon class for handling different weapon types.
