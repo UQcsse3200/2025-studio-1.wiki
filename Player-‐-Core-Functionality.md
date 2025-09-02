@@ -16,7 +16,6 @@ Input is mapped to events by **KeyboardPlayerInputComponent**, while **PlayerAct
 - Jump + double-jump (ground jump cooldown; air jump costs stamina).
 - Dash (short duration + cooldown; costs stamina).
 - Crouch/slide (crouch must be grounded; crouch + dash → slide).
-- Stamina: drains while sprinting/air-jumping; regenerates after delay; emits UI updates.
 - Combat: `attack()` melee in range; `shoot()` fires projectiles.
 
 ### KeyboardPlayerInputComponent
@@ -28,25 +27,16 @@ Input is mapped to events by **KeyboardPlayerInputComponent**, while **PlayerAct
 - Double-press `A` or `D` → `dashAttempt`
 - Left click → `attack`
 
+### StaminaComponent
+The **StaminaComponent** centralises player stamina on the entity. It utilises a timed tick to drain the stamina when sprinting, dashing or double jumping. Otherwise, slowly regenerating back to full stamina (100). PlayerActions gives it a live state each frame (setMoving/ setSprinting/ setDashing/ setGrounded) and uses trySpend(amount) for one-off costs like dash and air-jump. Furthermore, debug mode setInfiniteStamina(true) pins stamina at max for testing purposes.
+
 ### Animation
 See **[Player Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)**
 
 ---
 
-## Related Systems
+## UML
 
-- **Weapons Framework**
-  - Abstract weapon class for handling different weapon types.
-  - Placeholder shooting mechanic (basic projectile firing).
-- **Collision System Extensions**
-  - Player–platform collision.
-  - Player–weapon/projectile collision hooks.
-- **Integration**
-  - Works alongside HUD/UI (#2) for displaying player status.
-  - Extensible to map/platform elements (#15).
-- **Platforms**
-  - Support for one-way platforms (can jump through from below).
-  - Collision handling to prevent clipping or falling through unintended areas.
 
 ---
 
