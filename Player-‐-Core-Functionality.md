@@ -9,17 +9,16 @@ Input is mapped to events by **KeyboardPlayerInputComponent**, while **PlayerAct
 ## Component and functionality breakdown
 
 ### PlayerActions
-- **Core Movement of the Player**
+**Core Movement of the Player**
  - Impulse-based walk/sprint with left/right bi-directional movement.
  - Jump + double-jump (ground jump cooldown; air jump costs stamina).
  - Dash (short duration + cooldown; costs stamina).
  - Crouch/slide (crouch must be grounded; crouch + dash → slide).
- - Stamina: drains while sprinting; regen after delay; emits UI updates.
+ - Stamina: drains while sprinting and double jumps; regen after delay; emits UI updates.
  - Combat: attack() melee in range; shoot() fires projectiles.
 
 ### KeyboardPlayerInputComponent
-Maps keys to events with no gameplay logic. Input --> Events.
-- **Keybinds**
+**Keybinds**
  - A/D --> walk(dir).
  - Space --> jumpAttempt.
  - Shift --> sprintStart/Stop.
