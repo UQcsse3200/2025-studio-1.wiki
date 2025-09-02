@@ -1,6 +1,10 @@
 # Player ‐ Core Functionality
 
-This page documents the design and implementation of the **core player system** that underpins side-view gameplay, including movement, gravity, collision handling, and a framework for weapons.
+---
+## Overview
+The **core player system** is a core part of the ECS architecture and underpins our side-view gameplay. It encapsulates the player movement and abilities of walking/sprinting, dashing, crouching, along with stamina, basic combat (attack), gravity and collision handling. 
+
+Input is mapped to events by **KeyboardPlayerInputComponent**, while **PlayerActions** utilises Box2D impulses for abilities, enforcing cooldowns/stamina costs and emitting animation/UI events (jump, fall, walkAnimate, etc.).**PlayerAnimationController** listens to those events and swaps sprite animations via AnimationRenderComponent.
 
 ---
 ## Keybinds
@@ -18,9 +22,9 @@ This page documents the design and implementation of the **core player system** 
   - Left/right bi-directional movement.
   - Jumping and falling influenced by gravity.
   - Horizontal movement extras: dashs
-  - double jump
-  - crouch
-  - crouch + dash = slide 
+  - Double jump
+  - Crouch
+  - Crouch + dash = slide 
 
 ## [Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)
 
