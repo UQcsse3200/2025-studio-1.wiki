@@ -15,6 +15,7 @@
   <summary>Player</summary>
 
   * [item-pickup](Item-Pickup)
+    * [ItemFactory](Item-Factory)
   * [Player-inventory](Inventory)
   * [Actions](Player-actions)
 
