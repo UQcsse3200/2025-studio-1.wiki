@@ -1,5 +1,6 @@
 # Overview
-The `DeathScreenDisplay` class is responsible displaying the "defeated" screen from main game screen when the player dies. It displays game status information such as current round and elapsed time, and provides options for user to either restart the game or return to main menu. 
+The `DeathScreenDisplay` and `WinScreenDisplay`class classes show the game's end screens. 
+The Death Screen is responsible displaying the "defeated" screen from main game screen when the player dies. It displays game status information such as current round and elapsed time, and provides options for user to either restart the game or return to main menu. The Win Screen appears when the player wins, displaying "Victory" message with similar information and options to continue or return to main menu.
 
 # Example
 ## Death Screen
