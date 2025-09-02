@@ -153,3 +153,50 @@ Contained in: ./core/assets/foreg_sprites/furniture. All sprites filenames end w
 -Vent
 
 ![Vent](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/Vent.png)
+
+***
+
+## Factory Functions (what each does)
+
+Below are the ObstacleFactory functions you’ll use in rooms, with a short description of what each entity is for (no code).
+
+- createLongFloor — thin platform the player can stand on (solid).
+- createThinFloor — very thin platform used on the upper walkway (solid).
+- createThickFloor — short ground block (solid).
+- createBigThickFloor — very tall divider/wall for background structure (solid).
+- createSquareTile — square ground tile (solid).
+- createSmallSquare — small step/blocker (solid).
+- createSmallStair — stair‑like blocker (solid).
+- createRailing — decorative rail; visual‑only (no physics).
+- createCeilingLight — small ceiling light; solid for consistent placement.
+- createLongCeilingLight — long ceiling light; used under the walkway (solid).
+- createOfficeDesk — front‑facing desk; acts like furniture (solid).
+- createCrate — wooden crate for cover/obstacle (solid).
+- createLargeSecurityCamera — decorative camera; visual‑only, never blocks.
+- createLargeEnergyPod — glowing pod; collidable prop on the floor (solid).
+- createStorageCrateGreen — green futuristic crate (solid).
+- createStorageCrateDark — dark futuristic crate (solid).
+- createDoorTrigger(width,height) — thin non‑blocking sensor line for exits/doors.
+- createWall(width,height) — invisible physics wall; used for room boundaries.
+- createTree — decorative tree that still acts as an obstacle (solid).
+- createLargeShelf / createMidShelf / createOfficeChair — office props that block movement (solid).
+- createPurpleSpawnPad / createRedSpawnPad — visual spawn pads (solid props).
+
+***
+
+## Where these are used in ForestGameArea
+
+- Upper platform set uses: createThinFloor, createLongCeilingLight, createOfficeDesk.
+- Decorative camera: createLargeSecurityCamera placed around the top‑right area.
+- Energy pod on floor: createLargeEnergyPod bottom‑left aligned so it sits on tiles.
+- Two crates on floor: createStorageCrateGreen and createStorageCrateDark, each nudged up slightly for clean visuals.
+- Purple spawn pad: createPurpleSpawnPad on the lower floor.
+- Door/transition: createDoorTrigger used as a thin sensor with a callback for loadNextLevel().
+
+***
+
+## Notes
+
+- Decorative = texture‑only (no physics) so it never blocks traversal (e.g., SecurityCamera3).
+- Collidable props use StaticBody + OBSTACLE; keep them consistent so visuals match gameplay (floors, crates, energy pod).
+- Prefer bottom‑left alignment for tall floor props so they visually sit on tiles; use a tiny Y‑nudge if needed.
