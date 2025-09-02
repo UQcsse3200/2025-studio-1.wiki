@@ -16,7 +16,7 @@ The InventoryComponent class has methods for setting, getting and removing items
 
 See below for how the UI currently displays information at the end of sprint 1. This interface will be further refined in later sprints to match the projects current art styles. 
 
-As seen below the user can see their currently selected inventory slot.
-<img width="287" height="130" alt="Screenshot 2025-09-02 125450" src="https://github.com/user-attachments/assets/c6fb5532-34d4-4cf6-a381-046f4b604f3f" />
-Inventory slots with items in them
+As seen below the user can see their currently selected inventory slot.<br>
+<img width="287" height="130" alt="Screenshot 2025-09-02 125450" src="https://github.com/user-attachments/assets/c6fb5532-34d4-4cf6-a381-046f4b604f3f" /><br>
+Inventory slots with items in them.<br>
 <img width="528" height="126" alt="Screenshot 2025-09-02 125842" src="https://github.com/user-attachments/assets/de5897b0-ac7e-4344-8640-b6d7f0bf5ba6" />
