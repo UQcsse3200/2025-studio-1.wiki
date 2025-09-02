@@ -23,7 +23,6 @@ The Win Screen UI includes:
 * Two buttons:
     * Continue -> (currently unimplemented)
     * Main Menu -> returns to the main menu
-```
 <img width="720" alt="win_screen" src="https://github.com/user-attachments/assets/1fbd5b19-5bd0-4cba-819e-17b783bd065c" />
 
 # Death Screen Implementation
