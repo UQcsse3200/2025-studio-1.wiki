@@ -36,11 +36,6 @@ See **[Player Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player
 ---
 
 ## UML
+![Player UML]<img width="396" height="698" alt="player" src="https://github.com/user-attachments/assets/aad6b229-488d-4ee1-9d04-d9c9908ea6b7" />
 
 
----
-
-## Design Decisions
----
-
-## Future Improvements
