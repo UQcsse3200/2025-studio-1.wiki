@@ -1,0 +1,21 @@
+# Overview
+This page details all background sprites used within the game alongside explanations on how to add new backgrounds and apply them to any given game area.
+# Sprites
+The following are the backgrounds able to be used in the game right now.
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/source/core/assets/images/Spawn.png" />
+
+_Credit: Made by @Quafan_
+
+# How To Use
+The following section will show you how to easily add new backgrounds to TerrainFactory.java for use in Game Areas.
+## Creating a New Terrain Component
+To add new backgrounds for use you must do the following:
+- Add your background (.png) to `Images` within the `assets` folder in `core`.
+- Add a new (appropriately named) constant to the `TerrainType` enum in `TerrainFactory`.
+- Create a new switch case that shares your enum constant within the `createTerrain` function and fill in similarly to the `SPAWN_ROOM` and `LOBBY` cases.
+- (Temporary) Also add your image to the `forestTextures` within `ForestGameArea`.
+- Your new background is ready to use!
+## Using Your New Terrain Component
+This part is fairly simple:
+- In a `GameArea` file add a `spawnTerrain` function and include the following: terrain = terrainFactory.createTerrain(TerrainType.enum); where enum is the constant associated with your background.
+- And you should be good to go!
