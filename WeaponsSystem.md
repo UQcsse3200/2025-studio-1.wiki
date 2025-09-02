@@ -1,4 +1,4 @@
-#Weapons System
+## Weapons System
 The weapons system uses the Factory Design pattern to create entities and attach components to later become weapons. Below is a UML Diagram showing how classes relate to one another.
 
 ## UML Diagram
