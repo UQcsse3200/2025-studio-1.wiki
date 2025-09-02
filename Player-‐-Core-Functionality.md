@@ -6,28 +6,34 @@ The **core player system** is a vital part of the ECS architecture and underpins
 
 Input is mapped to events by **KeyboardPlayerInputComponent**, while **PlayerActions** utilises Box2D impulses for abilities, enforcing cooldowns/stamina costs and emitting animation/UI events (jump, fall, walkAnimate, etc). **PlayerAnimationController** listens to those events and swaps sprite animations via AnimationRenderComponent.
 
+---
+
 ## Component and functionality breakdown
 
 ### PlayerActions
-**Core Movement of the Player**
- - Impulse-based walk/sprint with left/right bi-directional movement.
- - Jump + double-jump (ground jump cooldown; air jump costs stamina).
- - Dash (short duration + cooldown; costs stamina).
- - Crouch/slide (crouch must be grounded; crouch + dash → slide).
- - Stamina: drains while sprinting and double jumps; regen after delay; emits UI updates.
- - Combat: attack() melee in range; shoot() fires projectiles.
+**Core Movement & Abilities**
+- Impulse-based walk/sprint (bi-directional).
+- Jump + double-jump (ground jump cooldown; air jump costs stamina).
+- Dash (short duration + cooldown; costs stamina).
+- Crouch/slide (crouch must be grounded; crouch + dash → slide).
+- Stamina: drains while sprinting/air-jumping; regenerates after delay; emits UI updates.
+- Combat: `attack()` melee in range; `shoot()` fires projectiles.
 
 ### KeyboardPlayerInputComponent
-**Keybinds**
- - A/D --> walk(dir).
- - Space --> jumpAttempt.
- - Shift --> sprintStart/Stop.
- - S --> crouchAttempt/Stop.
- - Double-press A or D --> dashAttempt.
- - Left click --> attack.
+**Keybinds → Events**
+- `A/D` → `walk(dir)`
+- `S` → `crouchAttempt` / `crouchStop`
+- `Space` → `jumpAttempt`
+- `Shift` → `sprintStart` / `sprintStop`
+- Double-press `A` or `D` → `dashAttempt`
+- Left click → `attack`
 
-### [Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)
-Animation listens to player events and drives `AnimationRenderComponent`.
+### Animation
+See **[Player Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)**
+
+---
+
+## Related Systems
 
 - **Weapons Framework**
   - Abstract weapon class for handling different weapon types.
