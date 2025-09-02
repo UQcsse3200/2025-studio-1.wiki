@@ -19,6 +19,9 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 ## Boss skills(Components)
 
 ### fireball
+fireball is a normal attack in this boss it should be shoot  fron the boss commonly
+the fire ball needs track the boss by ai logic
+the boss also need to removed by collopase.
 
 ### charge
 #### Params:
@@ -36,20 +39,21 @@ WanderTask(new Vector2(4f, 4f), 2f) — random movement in a small box at speed 
 ChaseTask(target, 10, 6f, f) — detect at 10 tiles, min speed 6, max 8 (match your project’s implem).
 
 ### black hole
+black hole can be control the movement of the player
+it needs to be exists in near the player.
+if the player enter in the area of the black hole,the position of the ai must be switched to another position 
+also
+it also contain several things like life time and coldtime are must be used in the part in ai 
 
-## Test for components
+## Test plan
+visible test
+need to use the original map area to check the wheather the boss can be builded in the map
+some effect of the code like attack and movement can be checked the pratical use in the logic area in the map
+asserts whether can be used in the map
 
-### BossChargeSkillComponentTest:
-Three scenarios are covered.
+ode test
+logic like spawn or the safety protect like (the range to attack) to ensure the every thing of boss will not hurt other's work
+test each conponment:the main logic of the code like the charge, may check whether the position will be changed
+test the effect of the code like attack and skills can be useful in the part.
 
-#### Trigger and stop: 
-The target stays within triggerRange long enough to satisfy dwellTime. We assert the boss does not move before dwell is met, does move during charging, and returns to a stable position after chargeDuration + cooldown.
-
-#### Leave early: 
-The target enters range but exits before dwellTime. We assert the boss never moves, proving the dwell requirement resets when the target leaves.
-
-#### Retrigger: 
-After one full cycle (dwell → charge → cooldown), we run another equal window and assert the boss moves further, confirming the skill can trigger again post-cooldown.
-
-If all assertions hold, Gradle reports BUILD SUCCESSFUL and the test suite shows all green. Any mismatch (e.g., unintended movement, failure to stop, or retrigger issues) raises an AssertionFailedError, marks the test red, and Gradle reports :core:test FAILED with an HTML report for details.
 
