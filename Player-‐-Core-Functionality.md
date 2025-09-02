@@ -40,7 +40,8 @@ See **[Player Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player
 - **StaminaComponent:** max, drain/regen rates, tick interval.
 
 ## Player UML
-Keyboard input fires events to PlayerActions (orchestrator). PlayerActions applies physics, checks/consumes stamina, and emits animation events to PlayerAnimationController. (Entity→Component composition omitted for clarity.) Dashed arrows = event dependency.
+Keyboard input sends events to PlayerActions. PlayerActions applies physics, checks/consumes stamina, and emits animation events to PlayerAnimationController. (Entity→Component composition omitted for clarity.) Dashed arrows = event dependency.
+
 <img width="396" height="698" alt="player" src="https://github.com/user-attachments/assets/aad6b229-488d-4ee1-9d04-d9c9908ea6b7" />
 
 
