@@ -13,11 +13,11 @@ Contact damage dealing enemy with 50hp 10 atk no knockback
 
 # GrokDroid
 <img width="1000" height="1000" alt="IrobotV1" src="https://github.com/user-attachments/assets/92c2bb0d-7abe-41b4-aa22-ee1600c981cc" />
-Ranged damage enemy with 50hp 10 atk 1 attack/sec
+Ranged damage enemy with 50hp 10 atk 0.5 attack/sec
 
 # Deepspin
 <img width="1000" height="1000" alt="DroidV1" src="https://github.com/user-attachments/assets/03462933-d151-4c66-8e30-bcafecb34996" />
-Ranged damage enemy with 50hp 20 atk 0.5 attack/sec
+Ranged damage enemy with 50hp 20 atk 1 attack/sec
 
 ### Notes
 Inspiration
