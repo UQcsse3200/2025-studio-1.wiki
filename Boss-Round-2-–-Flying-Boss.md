@@ -37,4 +37,19 @@ ChaseTask(target, 10, 6f, f) — detect at 10 tiles, min speed 6, max 8 (match y
 
 ### black hole
 
+## Test for components
+
+### BossChargeSkillComponentTest:
+Three scenarios are covered.
+
+#### Trigger and stop: 
+The target stays within triggerRange long enough to satisfy dwellTime. We assert the boss does not move before dwell is met, does move during charging, and returns to a stable position after chargeDuration + cooldown.
+
+#### Leave early: 
+The target enters range but exits before dwellTime. We assert the boss never moves, proving the dwell requirement resets when the target leaves.
+
+#### Retrigger: 
+After one full cycle (dwell → charge → cooldown), we run another equal window and assert the boss moves further, confirming the skill can trigger again post-cooldown.
+
+If all assertions hold, Gradle reports BUILD SUCCESSFUL and the test suite shows all green. Any mismatch (e.g., unintended movement, failure to stop, or retrigger issues) raises an AssertionFailedError, marks the test red, and Gradle reports :core:test FAILED with an HTML report for details.
 
