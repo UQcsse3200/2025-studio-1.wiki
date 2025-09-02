@@ -25,14 +25,11 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 #### the boss also need to removed by collopase.
 
 ### charge
-#### FSM transitions: 
-IDLE → PREP → CHARGING → COOLDOWN → IDLE
-#### Timers: 
-dwellTime, prepareTime, chargeDuration, cooldown
-#### Triggers: 
-enters range & stays for dwellTime, leaves early (no trigger), retrigger after cooldown
-#### Movement during charge: 
-position advances toward locked target point, then stops/stabilizes
+charge is a burst skill that triggers when the player stays inside a triggerRange for a dwellTime.
+the boss locks the player’s position at trigger time, pauses wander/chase AI, and plays a short prepare (no movement).
+after prepareTime, the boss dashes in a straight line toward the locked position at chargeSpeed for chargeDuration.
+when the dash ends (or on collision with walls/targets), movement stops, animations swap back, and a cooldown starts.
+after cooldown, the AI resumes (wander/chase) and the charge can trigger again if conditions are met.
 
 ### black hole
 black hole can be control the movement of the player
