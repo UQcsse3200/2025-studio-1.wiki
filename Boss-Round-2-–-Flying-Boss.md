@@ -16,7 +16,7 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 ### Boss
 - A mechanical skull called robot-2
 
-## Boss skills
+## Boss skills(Components)
 
 ### fireball
 
