@@ -15,13 +15,14 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 
 ### Boss
 - A mechanical skull called robot-2
+-
 
 ## Boss skills(Components)
 
 ### fireball
-fireball is a normal attack in this boss it should be shoot  fron the boss commonly
-the fire ball needs track the boss by ai logic
-the boss also need to removed by collopase.
+#### fireball is a normal attack in this boss it should be shoot  fron the boss commonly
+#### the fire ball needs track the boss by ai logic
+#### the boss also need to removed by collopase.
 
 ### charge
 #### Params:
@@ -47,13 +48,13 @@ it also contain several things like life time and coldtime are must be used in t
 
 ## Test plan
 ### visible test
-need to use the original map area to check the wheather the boss can be builded in the map
-some effect of the code like attack and movement can be checked the pratical use in the logic area in the map
-asserts whether can be used in the map
+####need to use the original map area to check the wheather the boss can be builded in the map
+####some effect of the code like attack and movement can be checked the pratical use in the logic area in the map
+####asserts whether can be used in the map
 
 ### junit code test
-logic like spawn or the safety protect like (the range to attack) to ensure the every thing of boss will not hurt other's work
-test each conponment:the main logic of the code like the charge, may check whether the position will be changed
-test the effect of the code like attack and skills can be useful in the part.
+####logic like spawn or the safety protect like (the range to attack) to ensure the every thing of boss will not hurt other's work
+####test each conponment:the main logic of the code like the charge, may check whether the position will be changed
+####test the effect of the code like attack and skills can be useful in the part.
 
 
