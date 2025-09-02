@@ -1,0 +1,28 @@
+# Overview
+This page documents the art and animations for enemy types, including GhostGPT, Droid, Irobot, Vroomba, drawn by (@Feiy-Shen) inspirations taken from mario (goomba) and destiny (shank, harpy). 
+
+# GhostGPT
+## Description
+
+<img width="1000" height="1000" alt="Enlarged" src="https://github.com/user-attachments/assets/31697471-7315-4a1a-a3b8-7087e5f32d77" />
+Contact damage dealing enemy with 100hp 10 atk and 1.5px knockback
+
+# Vroomba
+<img width="1000" height="1000" alt="VroombaV1" src="https://github.com/user-attachments/assets/2b62856c-6927-455f-8103-75e39379dbe9" />
+Contact damage dealing enemy with 50hp 10 atk no knockback
+
+# GrokDroid
+<img width="1000" height="1000" alt="IrobotV1" src="https://github.com/user-attachments/assets/92c2bb0d-7abe-41b4-aa22-ee1600c981cc" />
+Ranged damage enemy with 50hp 10 atk 1 attack/sec
+
+# Deepspin
+<img width="1000" height="1000" alt="DroidV1" src="https://github.com/user-attachments/assets/03462933-d151-4c66-8e30-bcafecb34996" />
+Ranged damage enemy with 50hp 20 atk 0.5 attack/sec
+
+### Notes
+Inspiration
+https://www.mariowiki.com/Goomba
+https://www.destinypedia.com/Harpy 
+https://www.destinypedia.com/Shank
+
+
