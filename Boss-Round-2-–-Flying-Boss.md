@@ -43,4 +43,10 @@ it also contain several things like life time and coldtime are must be used in t
 
 ## Test plan
 
+### charge
+#### Objectives:
+#### Verify the finite-state flow of BossChargeSkillComponent (IDLE → PREP → CHARGING → COOLDOWN → IDLE).
+#### Confirm time/distance gates behave correctly: triggerRange, dwellTime, prepareTime, chargeDuration, cooldown.
+#### Ensure movement occurs only during CHARGING toward the locked target point, and position is stable outside CHARGING.
+
 
