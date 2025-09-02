@@ -1,11 +1,13 @@
 
-
 The Player inventory is the underlying class for which many of the player package classes interact with. The inventory allows players to see a small sprite of their currently equipped item and all their other items that are in their inventory, while also showing slots that arent filled. These are linked with the number keys 1 - 5 for the 5 spaces in the inventory.<br>
 The use of currency is linked in with inventory and will allows the player to purchase items and weapons to throughout the map. The currency is in the form of processor's a stylistic choice for the robotic enemies the player will be fighting throughout the game. 
 
 ***
 ## Components 
 The InventoryComponent class has methods for setting, getting and removing items from the inventory including their textures, as well as adding to the specific index in the inventory bar. This and the methods for adjusting the processor counts that can buy items and weapons.
+
+## UML 
+<img width="1000" height="871" alt="Screenshot 2025-09-02 200423" src="https://github.com/user-attachments/assets/3cbc25b2-e87b-42cd-9f1a-4964e9419cf4" />
 # Sprint 1 Implementation
 
 ## Features 
