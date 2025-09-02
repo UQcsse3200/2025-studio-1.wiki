@@ -17,3 +17,6 @@ To test the physics projectile component, the PhysicsProjectileComponent class n
 - has been tested, through testing correct velocity 
 - game seems to run correctly as usual after this method is called, with the bullet travelling at the correct velocity
 
+```setLived```
+- ...
+- ...
