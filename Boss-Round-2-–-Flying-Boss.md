@@ -10,10 +10,6 @@ Fireball: A ranged normal attack.
 Blackhole: A attack which may can't let the player move  .
 
 Charge: A attack that lock player's positon and speeded up to charge the player.
-## Easter Egg
-- An easter egg is "a hidden message, image, feature, or interaction within the game that is not part of the game's main content or intended to be discovered during normal gameplay"
-- In this game, the player will be able to find access cards through gameplay. Using these cards, they can find rooms that when unlocked, hold items needed to escape the facility. These rooms can also hold treasure.
-- After collecting these items, the player can enter a final boss arena. If they beat the boss (can we name it "The Clanker"?), they can escape.
 
 ## Game Entities
 
