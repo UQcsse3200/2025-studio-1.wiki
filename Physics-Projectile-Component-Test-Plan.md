@@ -12,6 +12,7 @@ This method has been tested. Verified through unit tests that each call to updat
 
 ## ```fire```
 This method has been tested. Checked that velocity is applied in the correct direction and with the correct magnitude, and that repeated calls overwrite the previous velocity. Verified through unit tests that projectiles travel as expected in-game.
+The game continues to run correctly after projectiles are fired.
 
 ## ```setLived```
-This method has been indirectly tested through expiry-related tests, where it is used to manually adjust the projectile’s lifetime. These tests confirm that setting lived close to the lifetime causes the next update() call to trigger projectile expiry. However, it has not been directly tested in isolation, and an additional test could be added to verify that setLived() correctly updates the lived field.
+This method has been indirectly tested through expiry-related unit tests, where it is used to manually adjust the projectile’s lifetime. These tests confirm that setting lived close to the lifetime causes the next update() call to trigger projectile expiry. The method is not used in normal gameplay, only in tests. It has not been directly tested in isolation, and an additional test could be added to verify that setLived() correctly updates the lived field.
