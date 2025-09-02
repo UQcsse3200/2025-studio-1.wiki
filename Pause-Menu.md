@@ -1,5 +1,5 @@
 # Overview
-The pause menu overlay allows user to pause the current game process, with the options to resume the game, restart the game or return to main menu.
+The pause menu is a visual overlay that appears on top of gameplay, with the options to resume the game, restart the game or return to main menu.
 
 # Examples
 ## Paused Screen
