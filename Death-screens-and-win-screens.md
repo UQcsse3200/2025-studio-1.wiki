@@ -10,7 +10,7 @@ When player dies (player's health reaches 0), the Main Game Screen switches to t
 Within the game terminal, `winscreen` will bring up the Win Screen
 <img width="720" alt="win_screen" src="https://github.com/user-attachments/assets/1fbd5b19-5bd0-4cba-819e-17b783bd065c" />
 
-# Implementation
+# Death Screen Implementation
 ## MainGameScreen
 In `render()`:
 * Detects Player's health and switches to `DeathScreen` when player is dead (health reaches 0)
@@ -20,6 +20,7 @@ In `render()`:
         game.setScreen(ScreenType.DEATH_SCREEN);
       }
     }```
+```
 
 ## DeathScreenDisplay
 Button listeners for `Restart` and `Main Menu`:
@@ -37,4 +38,40 @@ mainMenuBtn.addListener(new ChangeListener() {`
     logger.debug("Main Menu button clicked");
     backMainMenu();
     }
-});`
+});```
+
+# Win Screen Implementation
+## WinScreenCommand
+
+```public class WinScreenCommand implements Command {
+    private static final Logger logger = LoggerFactory.getLogger(WinScreenCommand.class);
+    private final GdxGame game;
+    public WinScreenCommand(GdxGame game) {
+        this.game = game;
+    }
+
+    @Override
+    public boolean action(ArrayList<String> args) {
+        game.setScreen(GdxGame.ScreenType.WIN_SCREEN);
+        return true;
+    }
+}```
+
+## WinScreenDisplay
+```        tryAgainBtn.addListener(
+                new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent changeEvent, Actor actor) {
+                        logger.debug("Continue Button clicked");
+
+                    }
+                });
+
+        mainMenuBtn.addListener(
+                new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent changeEvent, Actor actor) {
+                        logger.debug("Main Menu button clicked");
+                        backMainMenu();
+                    }
+                });```
