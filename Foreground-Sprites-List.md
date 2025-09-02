@@ -42,3 +42,50 @@ Generated from ChatGPT. Contained in: ./core/assets/foreg_sprites/industrial. pr
 ![SimpleForklift](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/industrial/SimpleForklift.png)
 - SimpleShelf:
 ![SimpleShelf](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/industrial/SimpleShelf.png)
+## Spawn Pads
+Generated from ChatGPT. Contained in: ./core/assets/foreg_sprites/spawn_pads. prompt: "Ok, now like a spawn pad for weapons, one with a red light and one with a purple light" followed with: "Re-orient them as if i was looking at them from the side" All sprites filenames end with '.png':
+- SpawnPadPurple:
+![SpawnPadPurple](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/spawn_pads/SpawnPadPurple.png)
+- SpawnPadRed:
+![SpawnPadRed](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/spawn_pads/SpawnPadRed.png)
+## Furniture (Not yet added into Obstacle Factor).
+Downloaded from: https://xenophero.itch.io/sci-fi-furniture-sprites (open source).
+Contained in: ./core/assets/foreg_sprites/furniture. All sprites filenames end with '.png':
+- BigChair:
+![BigChair](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/BigChair.png)
+- BlackWindow:
+![BlackWindow](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/BlackWindow.png)
+- ChairSideView:
+![ChairSideView](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/ChairSideView.png)
+-ControlPanel1:
+![ControlPanel1](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/ControlPanel1.png)
+-Desk1:
+![Desk1](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/Desk1.png)
+-LabDesk:
+![LabDesk](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/LabDesk.png)
+-LabPlant1:
+![LabPlant1](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/LabPlant1.png)
+-LabPlant2:
+![LabPlant2](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/LabPlant2.png)
+-LabPlant3
+![LabPlant3](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/LabPlant3.png)
+-LabPlants
+![LabPlants](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/LabPlants.png)
+-LabPods
+![LabPods](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/LabPods.png)
+-Plant1
+![Plant1](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/Plant1.png)
+-Plant2
+![Plant2](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/Plant2.png)
+-Plant3
+![Plant3](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/Plant3.png)
+-Plant4
+![Plant4](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/Plant4.png)
+-PurpleWindow
+![PurpleWindow](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/PurpleWindow.png)
+-ServerRack
+![ServerRack](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/ServerRack.png)
+-ServerRack2
+![ServerRack2](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/ServerRack2.png)
+-Vent
+![Vent](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/furniture/Vent.png)
