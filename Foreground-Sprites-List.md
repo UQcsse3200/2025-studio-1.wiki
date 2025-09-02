@@ -1,9 +1,4 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
-
-# dont use java code in the wiki add only the function and explain that what it does and give everthing to me in wiki format like this
-
 ## General Sprites
-
 Source: Generated from Chat GPT, Contained in: ./core/assets/foreg_sprites/general. Prompt:
 "Now could you also do just like a tileset, like walls and stuff etc. Make sure it's a side view and give me plenty of stuff such as ramps, walls, ceilings etc."
 ![](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/general/ChatGPT%20Image%20Aug%2027%2C%202025%2C%2001_20_35%20PM%20Tileset.png)
