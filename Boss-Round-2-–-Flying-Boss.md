@@ -23,6 +23,9 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 #### fireball is a normal attack in this boss it should be shoot  fron the boss commonly
 #### the fire ball needs track the boss by ai logic
 #### the boss also need to removed by collopase.
+#### there will be 2 component in the logic the first part is the used in the boss body 
+the shoot conponment which should give the direction in the part for each fireball
+the move conponment should ask the fireball conponment
 
 ### charge
 charge is a burst skill that triggers when the player stays inside a triggerRange for a dwellTime.
@@ -40,7 +43,21 @@ it also contain several things like life time and coldtime are must be used in t
 
 ## Test plan
 
-### charge
-Verify the finite-state flow of BossChargeSkillComponent (IDLE → PREP → CHARGING → COOLDOWN → IDLE).
-Confirm time/distance gates behave correctly: triggerRange, dwellTime, prepareTime, chargeDuration, cooldown.
-Ensure movement occurs only during CHARGING toward the locked target point, and position is stable outside CHARGING.
+### visble test
+#### asserts apply
+the picture and the animation of the boss need to be tested in the map to test the render .
+#### logic effect
+the movement of the boss like crashing's practical effect in the map
+#### check running
+run game to check like whether the dispose() work will break the first string
+#### Health/Combat
+if achieved the attack， should test the file with the work in the part
+
+### Junit code test
+each conponent in the logic should be test the function in the part especially spawn
+now we have the 5 conponment in this part
+we know have the logic of movement attack and the skills
+movement logic we will test to ensure it can be greatly check
+attack and skills first trying to check the spawn logic to enseure they will not affect other work
+if achieve the attack and health, then also need use the code test to check whether it has been achieved
+
