@@ -24,11 +24,10 @@ Source: Generated from Chat GPT, Contained in: ./core/assets/foreg_sprites/offic
 ![LongCeilingLight](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/LongCeilingLight.png)
 - MidShelf:  
 ![MidShelf](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/MidShelf.png)
-- OfficeChair:  
+- OfficeChair: 
 ![OfficeChair](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/OfficeChair.png)
-- officeDesk:  
-
-![officeDesk](assets/wiki/foreg_sprites/office/officeDesk4.png)
+- officeDesk: 
+![officeDesk](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/assets/wiki/foreg_sprites/office/officeDesk4.png)
 
 ## Industrial Sprites (Not yet added into Obstacle Factory).
 Generated from ChatGPT. Contained in: ./core/assets/foreg_sprites/industrial. prompt: "Thanks! Now a filled shelf, a futuristic fork lift, large futuristic roller doors and a big control panel with a a transparent background please" All sprites filenames end with '.png':
