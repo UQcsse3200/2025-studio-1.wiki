@@ -23,3 +23,5 @@ A powerful 360-degree area attack that showers mud fragments in all directions. 
 * Keep moving between mudball attacks to avoid taking direct hits.
 * Watch for the wind-up animation of Mud Spray-this attack can deal damage in all directions, so be prepared to retreat to a safe distance.
 * Since the boss is immobile, ranged weapons and spells are particularly effective.
+
+
