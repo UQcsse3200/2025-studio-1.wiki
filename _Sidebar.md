@@ -17,6 +17,8 @@
   * [item-pickup](Item-Pickup)
   * [Player-inventory](Inventory)
   * [Actions](Player-actions)
+  * [Player Functionality](Player ‐ Core Functionality)
+
 </details>
 
 <details>
