@@ -33,6 +33,9 @@ The **StaminaComponent** centralises player stamina on the entity. It utilises a
 ### Animation
 See **[Player Animation](https://github.com/UQcsse3200/2025-studio-1/wiki/Player-Animation)**
 
+## Testing
+See **[Testing](https://github.com/UQcsse3200/2025-studio-1/wiki/Team%E2%80%904-Testing-Plan)**
+
 ---
 
 ## Tuning Constants
