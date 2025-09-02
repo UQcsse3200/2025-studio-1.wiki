@@ -14,28 +14,27 @@ Within the game terminal, `winscreen` will bring up the Win Screen
 ## MainGameScreen
 In `render()`:
 * Detects Player's health and switches to `DeathScreen` when player is dead (health reaches 0)
-`if (player != null) {
-      var playerStat = player.getComponent(CombatStatsComponent.class);
-      if (playerStat != null && playerStat.isDead()) {
-        game.setScreen(ScreenType.DEATH_SCREEN);
-      }
-    }`
+`if (player != null) {`
+      `var playerStat = player.getComponent(CombatStatsComponent.class);`
+      `if (playerStat != null && playerStat.isDead()) {`
+        `game.setScreen(ScreenType.DEATH_SCREEN);`
+      `}`
+    `}`
 
-##DeathScreenDisplay
+## DeathScreenDisplay
 Button listeners for `Restart` and `Main Menu`:
-`tryAgainBtn.addListener(new ChangeListener() {
-    @Override
-    public void changed(ChangeEvent changeEvent, Actor actor) {
-    logger.debug("Try Again Button clicked");
-    restartGame();
-    }
-});
+`tryAgainBtn.addListener(new ChangeListener() {`
+    `@Override`
+    `public void changed(ChangeEvent changeEvent, Actor actor) {`
+    `logger.debug("Try Again Button clicked");`
+    `restartGame();`
+    `}`
+`});`
 
-mainMenuBtn.addListener(new ChangeListener() {
-    @Override
-    public void changed(ChangeEvent changeEvent, Actor actor) {
-    logger.debug("Main Menu button clicked");
-    backMainMenu();
-    }
-});
-`
+`mainMenuBtn.addListener(new ChangeListener() {`
+    `@Override`
+    `public void changed(ChangeEvent changeEvent, Actor actor) {`
+    `logger.debug("Main Menu button clicked");`
+    `backMainMenu();`
+    `}`
+`});`
