@@ -10,3 +10,5 @@ Fireball: A ranged normal attack.
 
 Blackhole: A attack which may can't let the player move  .
 
+Charge: A attack that lock player's positon and speeded up to charge the player.
+
