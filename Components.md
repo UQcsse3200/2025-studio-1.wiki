@@ -3,7 +3,7 @@ First see [Entity Component System](./Entity-Component-System-(ECS)) and [Entiti
 A component contains a piece of functionality that can be used across entities. Some examples include:
 * `InputComponent`: Creates user input events on the entity, to which other components can react.
 * `RenderComponent`: Renders the entity to the screen.
-* [`CombatStatComponent`](components/health-attack-system): Gives health and attack stats to an entity.
+* [`CombatStatComponent`](components--health-attack-system): Gives health and attack stats to an entity.
 * `AITaskComponent`: Runs AI tasks on an NPC such as enemies.
 * `TerrainComponent`: Renders the map terrain on the screen.
 
