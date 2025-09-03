@@ -96,6 +96,7 @@
   <summary>Game Screens and Areas</summary>
 
   * [Game Screens](Game-Screens)
+  * [HUD Elements](HUD-Elements)
   * [Game Area](Game-Areas)
 </details>
 
