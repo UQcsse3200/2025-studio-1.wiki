@@ -54,3 +54,56 @@ void     setDisableDamage(boolean on)  // true = entity takes no damage
 ```
 
 ---
+
+## Events (Emitted)
+
+Subscribe via `entity.getEvents().addListener(...)`.
+
+* `"updateHealth", int newHealth`
+  Fired on every effective health change (including clamps).
+  Use this to update HP bars, numbers, SFX, etc.
+
+* `"updateMaxHealth", int newMaxHealth`
+  Fired whenever `maxHealth` changes.
+
+* `"death"`
+  Fired **once** when `health` crosses from `>0` to `0`.
+
+* `"buff"` *(conditional)*
+  Fired when `health <= thresholdForBuff` **and** `LowHealthAttackBuff` is present **and** entity is not dead.
+
+**Does not emit on no-ops** such as hitting with `damage <= 0`, hitting a dead entity, or setting the same values (some no-ops may still emit `updateHealth` depending on call path; tests allow either behaviour but favour “emit once per effective change”).
+
+---
+
+## Behaviour Details
+
+### Health & Max Health
+
+* `setHealth(h)` → `health = clamp(h, 0, maxHealth)`; emits `"updateHealth"`; emits `"death"` if crossed to 0.
+* `addHealth(d)` → delegates to `setHealth(health + d)`.
+* `setMaxHealth(m)` → `maxHealth = max(0, m)`; if `health > maxHealth` it clamps via `setHealth(maxHealth)`; emits `"updateMaxHealth"`.
+
+### Damage Intake
+
+* `hit(int damage)` → ignored if `damage <= 0`, if dead, or if `disableDamage == true`; else reduces health.
+* `hit(CombatStatsComponent attacker)` → null attacker is logged and ignored; uses `attacker.getBaseAttack()`; same ignore rules apply.
+* Overkill is safe: health won’t go below 0; `"death"` fires once.
+
+### Base Attack
+
+* Constructor and setter guarantee `baseAttack >= 0`. Negative sets are rejected (log an error) and the previous value is retained.
+
+### Cooldown & Damage Disable
+
+* `setCoolDown(x)` clamps to `>= 0`. UI can read `getCoolDown()` and display seconds.
+* `setDisableDamage(true)` makes the entity temporarily immune to damage (useful for iframes, shields, spawns, cutscenes).
+
+### Low-Health Buff Hook
+
+* When health is set and `health <= thresholdForBuff` (default **20**) and the entity is alive:
+
+  * If `LowHealthAttackBuff` is present on the entity, a `"buff"` event is emitted.
+  * Your `LowHealthAttackBuff` system can listen to `"buff"` to apply or refresh its effect.
+
+---
