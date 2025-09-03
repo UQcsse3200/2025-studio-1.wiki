@@ -5,14 +5,13 @@ The key functionality includes configuring physics properties on creation, firin
 To fully validate the component, the following methods and behaviors need to be tested.
 
 ## ```create```
-This method has been tested. Verified that the physics body is correctly configured with bullet mode, no gravity, fixed rotation, and no damping. Game continues to run correctly with projectiles behaving as expected after creation.
+This is tested by creating an entity with a PhysicsProjectileComponent and verifying that the physics body is correctly configured with bullet mode, no gravity, fixed rotation, and no damping. It is also tested by confirming that the body has no velocity initially unless one is explicitly set.
 
 ## ```update```
-This method has been tested. Verified through unit tests that each call to update() correctly increments the lived value by the mocked delta time. Also confirmed that once lived reaches the lifetime, the projectile is marked for removal via setToRemove().
+This is tested by mocking the ```GameTime``` service to control the delta time. The ```update()``` method is called repeatedly, and the lived value is confirmed to increment correctly. It is then tested by setting the lived value equal to the lifetime and calling ```update()```, which results in the projectile being marked for removal and its velocity reset to zero. A separate test confirms that when lived is below the lifetime, the projectile is not expired and its velocity remains unchanged.
 
 ## ```fire```
-This method has been tested. Checked that velocity is applied in the correct direction and with the correct magnitude, and that repeated calls overwrite the previous velocity. Verified through unit tests that projectiles travel as expected in-game.
-The game continues to run correctly after projectiles are fired.
+This is tested by calling ```fire()``` with a direction vector and speed, and then verifying that the body’s velocity is set to the correct scaled value. It is also tested by calling ```fire()``` with a non-normalised direction to confirm that the direction is normalised before applying speed. Finally, it is tested by firing multiple times and checking that the most recent call overwrites the previous velocity.
 
 ## ```setLived```
-This method has been indirectly tested through expiry-related unit tests, where it is used to manually adjust the projectile’s lifetime. These tests confirm that setting lived close to the lifetime causes the next update() call to trigger projectile expiry. The method is not used in normal gameplay, only in tests. It has not been directly tested in isolation, and an additional test could be added to verify that setLived() correctly updates the lived field.
+This is tested indirectly by manually setting the lived value close to lifetime and then calling ```update()```, causing the projectile to expire and reset its velocity. While this validates the effect of using ```setLived()```, it has not been tested in isolation, and an additional test could be added to directly confirm that the method updates the lived field correctly.
