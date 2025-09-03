@@ -10,12 +10,20 @@ Fireball: A ranged normal attack.
 Blackhole: A attack which may can't let the player move  .
 
 Charge: A attack that lock player's positon and speeded up to charge the player.
+## boss design
+
+the flying boss should be different from the other bosses. it should occur on the top of map, and  
+remotely attack the player, to ensure the difficulty in the main of the boss, the flying boss should 
+have a sudden up and down. also the boss should have some skills which different logic from the normal 
+attack which control the player
+each attack should have the colddown timer. the range of the attack
 
 ## Game Entities
 
-### Boss
+### Boss factory
 - A mechanical skull called robot-2
--
+- A fireball entity
+- A balckhole entity
 
 ## Boss skills(Components)
 
@@ -24,8 +32,8 @@ Charge: A attack that lock player's positon and speeded up to charge the player.
 #### the fire ball needs track the boss by ai logic
 #### the boss also need to removed by collopase.
 #### there will be 2 component in the logic the first part is the used in the boss body 
-the shoot conponment which should give the direction in the part for each fireball
-the move conponment should ask the fireball conponment
+the shoot conponment(Fireballattackconponment) which spwan and give the direction in the part for each fireball
+the move conponment(Fireballmovementconponment) can follow the direction to the player to move
 
 ### charge
 charge is a burst skill that triggers when the player stays inside a triggerRange for a dwellTime.
@@ -37,9 +45,9 @@ after cooldown, the AI resumes (wander/chase) and the charge can trigger again i
 ### black hole
 black hole can be control the movement of the player
 it needs to be exists in near the player.
-if the player enter in the area of the black hole,the position of the ai must be switched to another position 
-also
-it also contain several things like life time and coldtime are must be used in the part in ai 
+blackholeattackcomponment: if the player enter in the area of the black hole,the position of the ai must be switched to another position 
+
+blackholecomponent it also contain like life time and coldtime and follow the logic 
 
 ## Test plan
 
