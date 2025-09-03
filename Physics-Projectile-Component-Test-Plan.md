@@ -1,6 +1,6 @@
 ## Physics Projectile Component Test Plan
 
-The PhysicsProjectileComponent is responsible for controlling the movement and lifecycle of projectile entities in the physics system. 
+The ```PhysicsProjectileComponent``` is responsible for controlling the movement and lifecycle of projectile entities in the physics system. 
 The key functionality includes configuring physics properties on creation, firing in a given direction with a given speed, and expiring after a set lifetime.
 To fully validate the component, the following methods and behaviors need to be tested.
 
