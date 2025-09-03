@@ -6,7 +6,7 @@
   <summary>Animation</summary>
 
   * [Death Animation](Death-Animation)
-  * [Ememy art](Enemy-art)
+  * [Enemy art](Enemy-art)
 </details>
 
 ## Features
