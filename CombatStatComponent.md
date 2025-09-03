@@ -204,3 +204,29 @@ Manual UI checks verify:
 * **Cooldown + disable flag** provide simple, orthogonal controls for combat pacing and invulnerability without over-engineering.
 
 ---
+
+## Minimal Example (end-to-end)
+
+```java
+Entity enemy = new Entity()
+  .addComponent(new CombatStatsComponent(120, 10))
+  .addComponent(new LowHealthAttackBuff()); // optional
+enemy.getEvents().addListener("buff", () -> enemyBuffs.applyEnrage());
+enemy.getEvents().addListener("death", () -> loot.drop(enemy));
+
+enemy.create();
+
+CombatStatsComponent stats = enemy.getComponent(CombatStatsComponent.class);
+stats.hit(30);            // HP: 90
+stats.addHealth(-80);     // HP: 10 -> emits "buff" (<=20), still alive
+stats.hit(999);           // HP: 0 -> emits "death", further hits ignored
+```
+
+---
+
+## Future Work
+
+* Add `"revive"` event and explicit revive API.
+* Introduce `DamageInfo` (crit, armour, resistances).
+* Emit `"cooldownChanged"` if/when cooldown becomes dynamic.
+* Telemetry hooks for damage taken/dealt for balancing.
