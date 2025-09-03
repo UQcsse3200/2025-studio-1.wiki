@@ -7,7 +7,7 @@ A component contains a piece of functionality that can be used across entities. 
 * `AITaskComponent`: Runs AI tasks on an NPC such as enemies.
 * `TerrainComponent`: Renders the map terrain on the screen.
 
-All components should extend from the base [Component](../blob/main/source/core/src/main/com/deco2800/game/components/Component.java) class.
+All components should extend from the base [Component](../blob/main/source/core/src/main/com/csse3200/game/components/Component.java) class.
 
 # Component Lifecycle
 A component's lifecycle is the nearly same as the entity to which it is attached (See [Entity Lifecycle](./Entities#Entity-lifecycle)). When an entity is created, updated, or disposed, then `create()`, `update()`, and `dispose()` are called on each component attached to that entity.
