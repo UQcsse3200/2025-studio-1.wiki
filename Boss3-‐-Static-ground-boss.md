@@ -33,17 +33,17 @@ Validates that Boss Round 3’s Ground Boss is created with the correct core com
 **Test:** createBoss3_shouldAddCoreComponentsAndAttacks_lenient
 * Entity Creation: Confirms that the BossFactory.createBoss3 method runs without throwing errors and produces an entity. 
 * Physics & Collision:
-> Checks for PhysicsComponent, ColliderComponent, and HitboxComponent.
-> If present, verifies that the hitbox layer is consistent with the NPC layer.
+ *  Checks for PhysicsComponent, ColliderComponent, and HitboxComponent.
+ *  If present, verifies that the hitbox layer is consistent with the NPC layer.
 * Rendering & Scaling:
-> Confirms the presence of TextureRenderComponent.
-> Retrieves the entity scale and performs non-failing sanity checks.
+ *  Confirms the presence of TextureRenderComponent.
+ *  Retrieves the entity scale and performs non-failing sanity checks.
 * Combat Stats:
-> Ensures CombatStatsComponent is attached if present.
+ *  Ensures CombatStatsComponent is attached if present.
 * Special Abilities:
-> Verifies the optional presence of EnemyMudBallAttackComponent and EnemyMudRingSprayComponent.
+ *  Verifies the optional presence of EnemyMudBallAttackComponent and EnemyMudRingSprayComponent.
 * Leniency:
-> If a component is missing, the test skips the assertion rather than failing—allowing incremental development.
+ *  If a component is missing, the test skips the assertion rather than failing—allowing incremental development.
 
 
 **2. BossFactoryBaseNPCTest**
@@ -56,16 +56,16 @@ Validates that Base NPCs (support enemies) are created with the correct physics,
 
 * Entity Creation: Ensures BossFactory.createBaseNPC(player) executes without errors.
 * Physics & Movement:
-> Verifies presence of PhysicsComponent, PhysicsMovementComponent, ColliderComponent, and HitboxComponent.
-> Confirms the hitbox is configured on the NPC layer.
+ *  Verifies presence of PhysicsComponent, PhysicsMovementComponent, ColliderComponent, and HitboxComponent.
+ *  Confirms the hitbox is configured on the NPC layer.
 * Touch Attack:
-> Ensures TouchAttackComponent exists.
-> Uses reflection to attempt to read internal fields such as targetLayer or targetLayerMask.
-> Does not fail if the expected target layer is not accessible.
+ *  Ensures TouchAttackComponent exists.
+ *  Uses reflection to attempt to read internal fields such as targetLayer or targetLayerMask.
+ *  Does not fail if the expected target layer is not accessible.
 * AI Tasks:
-> Confirms AITaskComponent exists.
-> Uses reflection to retrieve the list of tasks.
-> Checks for the presence of WanderTask and ChaseTask, but passes even if they are absent.
+ *  Confirms AITaskComponent exists.
+ *  Uses reflection to retrieve the list of tasks.
+ *  Checks for the presence of WanderTask and ChaseTask, but passes even if they are absent.
 
 
 ### Key Characteristics of the Tests
@@ -74,10 +74,10 @@ Tests are designed to pass even when components are missing, focusing on detecti
 * Reflection Usage:
 Reflection is used in BossFactoryBaseNPCTest to inspect AI task lists and private fields within TouchAttackComponent, since direct getters may not exist.
 * Focus Areas:
-> Entity spawning: Ensures no exceptions occur during boss or NPC creation.
-> Component presence: Confirms that essential components are attached to entities.
-> Attack logic: Validates that offensive components (mudball, spray, touch attack) are at least instantiated.
-> AI validation: Confirms that NPCs can use wandering and chasing behaviors.
+ *  Entity spawning: Ensures no exceptions occur during boss or NPC creation.
+ *  Component presence: Confirms that essential components are attached to entities.
+ *  Attack logic: Validates that offensive components (mudball, spray, touch attack) are at least instantiated.
+ *  AI validation: Confirms that NPCs can use wandering and chasing behaviors.
 
 ###  Limitations
 
