@@ -77,7 +77,6 @@
 
 <details>
   <summary>Input Handling</summary>
-
   * [Input Handling Overview](Input-Handling-Overview)
   * [Using the Input System](Using-the-Input-System)
 </details>
