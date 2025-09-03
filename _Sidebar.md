@@ -6,7 +6,7 @@
   <summary>Animation</summary>
 
   * [Death Animation](Death-Animation)
-  * [Ememy art](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-art)
+  * [Ememy art](Enemy-art)
 </details>
 
 ## Features
