@@ -107,3 +107,100 @@ Subscribe via `entity.getEvents().addListener(...)`.
   * Your `LowHealthAttackBuff` system can listen to `"buff"` to apply or refresh its effect.
 
 ---
+
+## Typical Usage
+
+### Attach and listen
+
+```java
+Entity e = new Entity()
+  .addComponent(new CombatStatsComponent(100, 15));
+e.getEvents().addListener("updateHealth", (Integer hp) -> ui.updateHp(hp));
+e.getEvents().addListener("updateMaxHealth", (Integer max) -> ui.updateHpMax(max));
+e.getEvents().addListener("death", () -> fx.playDeathAndDespawn());
+e.create();
+```
+
+### Apply damage (trap / projectile)
+
+```java
+e.getComponent(CombatStatsComponent.class).hit(20); // -20 HP
+```
+
+### Apply damage (attacker)
+
+```java
+var attacker = new CombatStatsComponent(50, 25);
+defender.getComponent(CombatStatsComponent.class).hit(attacker); // -25 HP
+```
+
+### Heal / Overheal clamp
+
+```java
+var c = e.getComponent(CombatStatsComponent.class);
+c.addHealth(+999); // caps at maxHealth
+```
+
+### Temporary invulnerability (iframes)
+
+```java
+c.setDisableDamage(true);
+// ... after some time
+c.setDisableDamage(false);
+```
+
+### Adjusting caps at runtime
+
+```java
+c.setMaxHealth(250); // emits updateMaxHealth; clamps current health if needed
+```
+
+---
+
+## Testing Notes (what’s covered)
+
+Unit tests validate:
+
+* Construction & invariants (0/negative health, dead on zero, base attack normalisation).
+* `setHealth` and `addHealth` clamping, overkill, and event emission semantics.
+* `hit(int)` and `hit(attacker)` paths, including null attacker, zero/negative damage, and accumulation.
+* Death semantics (fires once, ignores further damage).
+* `setMaxHealth` event and clamping behaviour.
+* Cooldown clamping non-negative.
+* Optional low-health buff trigger is wired by event.
+
+Manual UI checks verify:
+
+* HP bar matches `updateHealth` at boundaries (0, max).
+* Damage numbers reflect actual deltas.
+* Death overlay appears once and only when health hits 0.
+* Cooldown labels never show negatives.
+
+---
+
+## Extension Points & Tips
+
+* **Custom damage model**: wrap `hit(int)` to accept a `DamageInfo` type (crit, resistances, elemental types).
+* **Revive flow**: call `setHealth(>0)` to clear `isDead()`. If you need a dedicated `"revive"` event, emit one where appropriate.
+* **Buff thresholds**: expose `thresholdForBuff` via setter if designers need to tune it.
+* **UI consistency**: centralise UI updates off the `"updateHealth"` / `"updateMaxHealth"` events to avoid desync.
+
+---
+
+## Gotchas
+
+* **`Math.clamp` availability**: confirm a project utility exists; otherwise implement your own clamp.
+* **Event storms**: calling `setHealth` repeatedly with the same value may still emit events depending on call path. If you need strict “emit-on-change,” guard in `setHealth`.
+* **Negative base attack**: setter rejects and logs; callers must ensure non-negative inputs.
+* **Dead entities**: all damage is ignored once dead (both `hit` overloads). If you need post-mortem effects (e.g., corpse damage), extend accordingly.
+
+---
+
+## Rationale (Design Choices)
+
+* **Event-driven updates** keep UI and other systems decoupled from internal state.
+* **Clamp-first semantics** guarantee safe bounds and predictable `"death"` signalling.
+* **Two `hit` overloads** cleanly support world hazards and entity combat.
+* **Cooldown + disable flag** provide simple, orthogonal controls for combat pacing and invulnerability without over-engineering.
+
+---
