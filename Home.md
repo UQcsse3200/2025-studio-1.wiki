@@ -25,6 +25,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Physics](Physics): The physics Engine.
 * Game Screens and Areas
   * [Game Screens](Game-Screens)
+  * [HUD Elements](HUD-Elements)
   * [Game Area](Game-Areas)
 * [Terrain](Terrain)
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
