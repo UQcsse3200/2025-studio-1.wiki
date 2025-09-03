@@ -23,7 +23,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Audio](Audio-System): Playing audio.
 * [AI](AI): Adding AI to entities.
 * [Physics](Physics): The physics Engine.
-* Game Screens and Areas
+* Game Frontend UI
   * [Game Screens](Game-Screens)
   * [HUD Elements](HUD-Elements)
   * [Game Area](Game-Areas)
