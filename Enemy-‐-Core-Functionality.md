@@ -37,7 +37,7 @@ public Entity createEnemy() {
 ```
 
 ## Combat Stats
-The combat stats of the enemy are stored by the [CombatStatsComponent](../blob/main/source/core/src/main/com/csse3200/game/components/CombatStatsComponent.java) class which extends the `Component` class mentioned above. The stats that an enemy has are the following:
+The combat stats of the enemy are stored by the [CombatStatsComponent](https://github.com/UQcsse3200/2025-studio-1/wiki/CombatStatComponent) class which extends the `Component` class mentioned above. The stats that an enemy has are the following:
 
 | Stat | Explanation |
 |------|-------------|
