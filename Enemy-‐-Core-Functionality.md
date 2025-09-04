@@ -63,7 +63,7 @@ There are two kinds of attack that an enemy can have, projectile and melee attac
 
 | Attack Logic | Explanation |
 |--------------|-------------|
-|[ProjectileLauncherComponent](../blob/main/source/core/src/main/com/csse3200/game/components/enemy/ProjectileLauncherComponent.java)| Allows the enemy to shoot projectiles that deal damage to the player upon contact. |
+|[ProjectileLauncherComponent](https://github.com/UQcsse3200/2025-studio-1/wiki/ProjectileLauncherComponent)| Allows the enemy to shoot projectiles that deal damage to the player upon contact. |
 |[TouchAttackComponent](../blob/main/source/core/src/main/com/csse3200/game/components/TouchAttackComponent.java)| Allows the enemy to deal damage to the player when the player is within a certain range of the enemy sprite. This can deal knockback as well. |
 
 ### Assigning attack mode
