@@ -45,8 +45,9 @@
   * [Dagger](Dagger)
   * [Projectiles](Projectiles)
   * [ProjectileLauncherComponent](ProjectileLauncherComponent)
-
 </details>
+
+[Cheatcodes](cheatcodes)
 
 ## Game Engine
 
