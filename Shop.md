@@ -17,3 +17,5 @@
 2. Player buys item.  
 3. ShopManager validates, spawns entity, adds/stacks via InventoryOps, debits currency.
 4. Events fire → UI updates slots, counters, and animations.
+
+[Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)
