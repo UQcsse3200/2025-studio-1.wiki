@@ -4,7 +4,9 @@ This page documents the art and animations for enemy types, including GhostGPT, 
 # GhostGPT
 ## Description
 
-<img width="1000" height="1000" alt="Enlarged" src="https://github.com/user-attachments/assets/31697471-7315-4a1a-a3b8-7087e5f32d77" />
+
+<img width="100" height="100" alt="GhostGPT" src="https://github.com/user-attachments/assets/44621c97-9a32-473f-b57f-85dd658f109c" />
+
 Contact damage dealing enemy with 100hp 10 atk and 1.5px knockback
 
 # Vroomba
