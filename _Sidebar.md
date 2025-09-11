@@ -50,6 +50,9 @@
   <summary>Menus and screens</summary>
 
   * [Pausemenu](PauseMenu)
+  * [GameScreen](GameScreen)
+  * [MainMeny](MainMenu)
+
 
 </details>
 
