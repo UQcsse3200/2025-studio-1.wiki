@@ -47,6 +47,13 @@
   * [ProjectileLauncherComponent](ProjectileLauncherComponent)
 </details>
 <details>
+  <summary>Upgrade System</summary>
+
+  * [Computer Station](ComputerStation)
+  * [Perk Station](PerkStation)
+
+</details>
+<details>
   <summary>Menus and screens</summary>
 
   * [Pausemenu](PauseMenu)
