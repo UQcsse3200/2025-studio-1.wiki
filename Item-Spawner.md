@@ -18,3 +18,12 @@ Once created, items are set as static entities in the physics world, ensuring th
 The design is also extensible: new items can be added by extending the configuration and item factory, while new maps can be supported by simply adding their own configuration methods without touching the spawner’s core logic.
 
 This makes the system flexible, scalable, and easy for multiple teams to contribute new content without breaking existing functionality.
+
+# UML
+
+# Implementation
+
+# Adding New Items
+
+# Feature Details
+
