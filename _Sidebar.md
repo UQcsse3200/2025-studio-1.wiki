@@ -16,6 +16,7 @@
 
   * [item-pickup](Item-Pickup)
     * [ItemFactory](Item-Factory)
+  * [item-spawner](Item-Spawner)
   * [Player-inventory](Inventory)
   * [Actions](Player-actions)
 
