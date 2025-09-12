@@ -49,6 +49,7 @@
 <details>
   <summary>Upgrade System</summary>
 
+  * [Upgrade System Layout](Upgrade System)
   * [Computer Station](ComputerStation)
   * [Perk Station](PerkStation)
 
