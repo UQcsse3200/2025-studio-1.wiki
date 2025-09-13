@@ -21,3 +21,5 @@ This feature reuses the terminal input infrastructure and leverages **design pat
 - **Event-Driven**: The terminal raises `"enter cheat"`, and `CheatCodeComponent` listens and reacts.
 - **Inventory Integration**: Cheats can add/remove items or modify hotbar state through `InventoryComponent`.
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
+
+## UML
