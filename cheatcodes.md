@@ -1,13 +1,7 @@
 # Cheatcodes
 ## Overview
 
-The **Terminal** provides a developer/debug console that players can open with **F1**.
-It integrates seamlessly with the existing **event-driven architecture** used in the Item Pickup & Inventory system.
 
-- **Toggle:** Player presses **F1** → terminal opens/closes.
-- **Input:** While open, keystrokes append to the terminal buffer.
-- **Submit:** Pressing **Enter** submits the buffer.
-- **Cheats:** If the string matches a registered **cheat code**, the corresponding effect is executed (e.g., god mode, heal, spawn items).
-- **Feedback:** Events notify the UI and systems about success/failure.
+The **Cheat Code System** extends the in-game terminal to support special developer/debug commands. When the terminal is opened with **F1**, the player can type predefined code strings and confirm with **Enter**. If the code matches an entry in the `CheatRegistry`, the associated effect is executed on the player or game world.
 
-This feature applies **Template Method**, **Strategy**, **Command**, and **Observer** patterns for clean, extensible design.
+This feature reuses the terminal input infrastructure and leverages **design patterns** (Template Method, Strategy, Command, Observer) for clean integration with other systems like **Inventory** and **UI**. This page outlines how the cheat code functionality works, how it fits into the architecture, and how to extend it.
