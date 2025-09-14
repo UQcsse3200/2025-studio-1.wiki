@@ -23,6 +23,8 @@ This feature reuses the terminal input infrastructure and leverages **design pat
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
 
 ## UML
+<img width="5696" height="4976" alt="CheatCodes" src="https://github.com/user-attachments/assets/ce2345f2-54f9-4b04-88a5-26588bce0fe0" />
+
 
 ## Implementation
 ### Example Cheat
