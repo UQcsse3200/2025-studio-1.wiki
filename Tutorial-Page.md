@@ -108,5 +108,3 @@ public class TutorialClip {
   }
 }
 ```
-
-## AnimatedClipImage
