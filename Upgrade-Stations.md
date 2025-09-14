@@ -1,4 +1,4 @@
-# Upgrade System
+# Upgrade Stations System
 The upgrade system will allow Entities to become "stations", in which the player can walk up and interact with the station to trigger events.
 
 ## Implementation
