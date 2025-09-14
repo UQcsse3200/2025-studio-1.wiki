@@ -27,6 +27,7 @@
 
   * [Reward Component](Reward-Component)
   * [Particle Spawner Component](Particle-Spawner-Component)
+  * [Health Bar](Enemy-Health-Bar)
 </details>
 
 <details>
