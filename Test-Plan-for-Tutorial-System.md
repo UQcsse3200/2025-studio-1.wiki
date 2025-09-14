@@ -54,8 +54,7 @@
 * Setup: Load the tutorial page
 * Execution: Click on the left/right arrows
 * Expected Outcomes:
-    * Debug log: "Previous Button clicked" is recorded
-    * Debug log: "Next Button clicked" is recorded
+    * Debug log: "Previous Button clicked" or "Next Button clicked" is recorded
     * Clicking on the left arrow goes back to the previous step
     * Clicking on the right arrow goes to the next step
 
