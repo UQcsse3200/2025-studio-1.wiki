@@ -46,7 +46,7 @@
     * Tutorial screen is displayed
     * Background image(background.png) is shown
     * Title("Welcome!", "Use WASD to move your character.") is shown
-    * Demo video is shown
+    * Demo video is shown and playing in loops
     * Arrows(left/right) are shown
     * 'Main Menu' button is shown
 
