@@ -10,3 +10,21 @@ Objective: Verify Screen loads correctly when `Tutorial` button is clicked in Ma
   * A description Label 'Use WASD to move your character.' is displayed below the Title Label
   * An Animated Clip is displayed below the description label
 
+# Test Environment
+**Unit tests:** JUnit \
+**UI:** logger.debug messages
+
+
+# Unit Test Plan
+## TutorialStep
+
+## TutorialClip
+
+
+## AnimatedClipImage
+
+
+# Manual UI Test Plan
+## TutorialScreen
+
+## TutorialScreenDisplay
