@@ -1,5 +1,5 @@
 # Objectives - Tutorial System
-Objective: Verify Screen loads correctly when `Tutorial` button is clicked in Main Menu
+**Objective:** Verify Screen loads correctly when `Tutorial` button is clicked in Main Menu
 
 **Setup:** Have Main Menu opened
 **Execution:** Click on `Tutorial` button
@@ -14,17 +14,30 @@ Objective: Verify Screen loads correctly when `Tutorial` button is clicked in Ma
 **Unit tests:** JUnit \
 **UI:** logger.debug messages
 
-
 # Unit Test Plan
-## TutorialStep
+## TutorialStepTest
+### 1. `gettersReturnSetValues()`
+* Objective: Verify that step getters return values
+* Setup: Create `TutorialStep("Title","Use WASD", clip)`
+* Assert: Title/description/clip getters return the same instances/values
+### 2. `allowNullClip()`
+* Objective: Veify that clip can be null
+* Setup: new `TutorialStep("OnlyText","No clip", null)`
+* Assert: `getClip()` is null
 
-## TutorialClip
+## TutorialClipTest
+### 1. `storesFields`
+* Objective: Verify that data object stores clips correctly
+* Setup: `new TutorialClip("images/tutorial/move","frame_%04d.png",25,12f,true)`
+* Assert: All fields match constructor inputs (folder, pattern, frameCount, fps, loop)
 
+## AnimatedClipImageTest
+### 1. `storesFields`
+* Objective: Reject invalid clip configuration
+* Setup: Create a `TutorialClip` with `frameCount = -1` and pass to `AnimatedClipImage`.
+* Expect: `IllegalArgumentException`
 
-## AnimatedClipImage
-
-
-# Manual UI Test Plan
+# UI Test Plan
 ## TutorialScreen
 
 ## TutorialScreenDisplay
