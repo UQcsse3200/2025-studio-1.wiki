@@ -14,7 +14,7 @@ When these are attached, the upgrades are automatically implemented.
 
 ## Sequence Diagram
 ### `LaserComponent` 
-<img width="923" height="302" alt="attachment sequence diagram" src="https://github.com/user-attachments/assets/8964eb09-8b8f-475f-8698-5ecc2daabb11" />
+<img width="919" height="393" alt="attachments2" src="https://github.com/user-attachments/assets/140234e1-ae03-4af8-876e-a5ed16afb953" />
 
 This diagram is similar for the `BulletEnhancerComponent`.
 ## Assets
