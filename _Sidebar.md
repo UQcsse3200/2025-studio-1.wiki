@@ -46,6 +46,8 @@
   * [Dagger](Dagger)
   * [Projectiles](Projectiles)
   * [ProjectileLauncherComponent](ProjectileLauncherComponent)
+  * [Attachments](Attachments)
+
 </details>
 <details>
   <summary>Upgrade System</summary>
