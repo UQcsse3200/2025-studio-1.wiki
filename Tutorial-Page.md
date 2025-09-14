@@ -89,3 +89,8 @@ public TutorialStep(String title, String description, TutorialClip clip) {
     public String getDescription() { return description; }
     public TutorialClip getClip() { return clip; }
 ```
+
+## TutorialClip
+
+
+## AnimatedClipImage
