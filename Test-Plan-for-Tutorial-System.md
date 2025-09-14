@@ -39,6 +39,19 @@
 * Expect: `IllegalArgumentException`
 
 # UI Test Plan
-## TutorialScreen
+### Objective: Verify Tutorial Page displays correctly
+* Setup: Go to main menu
+* Execution: Click on the `Tutorial` button
+* Expected Outcomes:
+    * Tutorial screen is displayed
+    * Background image(background.png) is shown
+    * Title("Welcome!", "Use WASD to move your character.") is shown
+    * Demo video is shown
+    * Arrows(left/right) are shown
+    * Main Menu button is shown
 
-## TutorialScreenDisplay
+### Objective: Left/Right arrows navigates between pages
+
+
+### Objective: Main Menu button switches to main menu
+
