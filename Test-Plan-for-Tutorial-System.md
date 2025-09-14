@@ -27,13 +27,13 @@
 * Assert: `getClip()` is null
 
 ## TutorialClipTest
-### 1. `storesFields`
+### 1. `storesFields()`
 * Objective: Verify that data object stores clips correctly
 * Setup: `new TutorialClip("images/tutorial/move","frame_%04d.png",25,12f,true)`
 * Assert: All fields match constructor inputs (folder, pattern, frameCount, fps, loop)
 
 ## AnimatedClipImageTest
-### 1. `storesFields`
+### 1. `negativeFrameCountThrows()`
 * Objective: Reject invalid clip configuration
 * Setup: Create a `TutorialClip` with `frameCount = -1` and pass to `AnimatedClipImage`.
 * Expect: `IllegalArgumentException`
