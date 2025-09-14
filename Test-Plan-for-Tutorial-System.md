@@ -48,10 +48,20 @@
     * Title("Welcome!", "Use WASD to move your character.") is shown
     * Demo video is shown
     * Arrows(left/right) are shown
-    * Main Menu button is shown
+    * 'Main Menu' button is shown
 
-### Objective: Left/Right arrows navigates between pages
+### Objective: Arrows navigate between steps
+* Setup: Load the tutorial page
+* Execution: Click on the left/right arrows
+* Expected Outcomes:
+    * Debug log: "Previous Button clicked" is recorded
+    * Clicking on the left arrow goes back to the previous step
+    * Clicking on the right arrow goes to the next step
 
-
-### Objective: Main Menu button switches to main menu
+### Objective: 'Main Menu' button switches to main menu
+* Setup: Load the tutorial page
+* Execution: Click on 'Main Menu' button
+* Expected Outcomes:
+    * Debug log: "Main Menu Button clicked" is recorded
+    * Switches to main menu
 
