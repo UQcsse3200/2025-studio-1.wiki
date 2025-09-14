@@ -11,7 +11,8 @@
   * An Animated Clip is displayed below the description label
 
 # Test Environment
-**Unit tests:** JUnit \
+**Unit tests:** JUnit
+
 **UI:** logger.debug messages
 
 # Unit Test Plan
