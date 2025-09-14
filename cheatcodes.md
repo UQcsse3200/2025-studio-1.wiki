@@ -23,3 +23,19 @@ This feature reuses the terminal input infrastructure and leverages **design pat
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
 
 ## UML
+
+## Implementation
+### Example Cheat
+
+## Testing
+### Unit Tests
+### Integration Tests
+
+## Known Limitations & Follow-ups
+- Cheats are **one-way** (e.g., `godmode` cannot be disabled once enabled).
+- No built-in cooldown or rate limiting → players can spam cheats.
+- Cheat effects reset when the game restarts (no persistence).
+- Currently only accessible through the terminal — direct key-combo cheats could be added later.
+
+
+## Usage
