@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Item Pickup feature lets the player acquire nearby items and manage them through the existing inventory and hotbar UI. When the player’s hitbox overlaps an in-world item (an entity with `ItemComponent`), that item becomes the current pickup target. Pressing E attempts to add the target to the player’s `InventoryComponent`. The player can then select a slot using 1–5 (left-to-right) and press R to drop the selected item, which clears that slot in the UI, removes the item from the inventory and respawns the item back into the world near the player.
+The Item Pickup feature lets the player acquire nearby items and manage them through the existing inventory and hotbar UI in the `ItemPickUpComponent`. When the player’s hitbox overlaps an in-world item (an entity with `ItemComponent`), that item becomes the current pickup target. Pressing E attempts to add the target to the player’s `InventoryComponent`. The player can then select a slot using 1–5 (left-to-right) and press R to drop the selected item, which clears that slot in the UI, removes the item from the inventory and respawns the item back into the world near the player.
 
 ### Controls
 * E – Pick up the item currently in range
