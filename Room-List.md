@@ -4,6 +4,8 @@ There are 5 rooms currently implemented at this stage in the game. The map is or
 on the left and traversing to their right to the next progressive room. The current rooms from left to right are:
 
 - Spawn Room (Currently called ForestGameArea.java for coding compatibility reasons)
+- Reception Room
+- MainHall Room
 - Shipping Room
 - Office
 - Security Room
@@ -12,21 +14,39 @@ on the left and traversing to their right to the next progressive room. The curr
 ## Spawn Room
 
 This is the left-most room and the room that the player spawns in. The player spawns in at the left-most side of the screen.
-Undecided how many or which enemies are to spawn here. Contains keycard number 1 as well as the keycard 1 door, so to leave the 
-room the player must pick up the keycard (This is done as a sort-of tutorial). There are only 4 small marble platforms in the room.
+Undecided how many or which enemies are to spawn here. Contains key card number 1 as well as the key card 1 door, so to leave the 
+room the player must pick up the key card (This is done as a sort-of tutorial). There are only 4 small marble platforms in the room.
 
-## Shipping Room
+##Reception Room
 
-The second room. Contains boxes in the centre of the screen upon which have collision, and these boxes are also integrated in with the background.
-Undecided how many or which enemies are to spawn here.
+This is the second room, Contains platforms with collision and require some parkour to travel to the next room, has some sprites like the desk
+and the magazines to add some reception vibe.
+
+##Main Hall
+this is the third room.
+
+##Security Room
+
+Security Room Contains camera sprites, this is the fourth room.
 
 ## Office room
 
-Contains office room sprites
+this is the fifth room. Contains office room sprites.
 
-## Security Room
-Security Room Contains camera sprites
+##Elevator Room
+ 
+this is the sixth room and this has a locked door which requires a level 2 key card to access the next rooms.
 
+##Research Room
+This is the seventh room.
+
+##Storage Room
+This is the eighth room.
 ## Server Room
 
-Server Room which contains three platforms on the right side of the map. GhostGPTs spawn on the top-most platform and a rifle spawns on the middle platform, kind of 'guarded' by the enemies. Also filled with server rack foreground sprites, crates and railings to add ambience to the game.
+Server Room which is the ninth room and contains three platforms on the right side of the map. GhostGPTs spawn on the top-most platform and a rifle spawns on the middle platform, kind of 'guarded' by the enemies. Also filled with server rack foreground sprites, crates and railings to add ambience to the game.
+
+## Shipping Room
+
+The tenth room. Contains boxes in the centre of the screen upon which have collision, and these boxes are also integrated in with the background.
+Undecided how many or which enemies are to spawn here.
