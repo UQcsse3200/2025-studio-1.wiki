@@ -21,7 +21,9 @@ There are a few different movement logics for the enemies, they are all describe
 |`WanderTask`    |The enemy moves to a random position within a radius of its starting position with no actual aim in mind. |
 |`WaitTask`      |The enemy waits a bit before moving again. |
 
-All of these movement logics are classes of their own and every one of them extend the `DefaultTask` class and implement the `PriorityTask` interface. Furthermore these movement logics need to be passed to an [AITaskComponent](https://github.com/UQcsse3200/2025-studio-1/wiki/AI#Further-Reading) object to be used.
+All of these movement logics are classes of their own and every one of them extend the `DefaultTask` class and implement the `PriorityTask` interface. Furthermore these movement logics need to be passed to an [AITaskComponent](https://github.com/UQcsse3200/2025-studio-1/wiki/AI#Further-Reading) object to be used. 
+
+Alongside the above movement logics, the enemies can also be made to jump over obstacles. Description of this can be found on the page [Enemy Jump Mechanism](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Jump-Mechanism).
 
 ### Usage
 The above mentioned movement logics can be added to the enemy Entity in the following way:
