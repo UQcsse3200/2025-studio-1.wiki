@@ -17,15 +17,16 @@ This is the left-most room and the room that the player spawns in. The player sp
 Undecided how many or which enemies are to spawn here. Contains key card number 1 as well as the key card 1 door, so to leave the 
 room the player must pick up the key card (This is done as a sort-of tutorial). There are only 4 small marble platforms in the room.
 
-##Reception Room
+## Reception Room
 
 This is the second room, Contains platforms with collision and require some parkour to travel to the next room, has some sprites like the desk
 and the magazines to add some reception vibe.
 
-##Main Hall
+## Main Hall
+
 this is the third room.
 
-##Security Room
+## Security Room
 
 Security Room Contains camera sprites, this is the fourth room.
 
@@ -33,14 +34,14 @@ Security Room Contains camera sprites, this is the fourth room.
 
 this is the fifth room. Contains office room sprites.
 
-##Elevator Room
+## Elevator Room
  
 this is the sixth room and this has a locked door which requires a level 2 key card to access the next rooms.
 
-##Research Room
+## Research Room
 This is the seventh room.
 
-##Storage Room
+## Storage Room
 This is the eighth room.
 ## Server Room
 
