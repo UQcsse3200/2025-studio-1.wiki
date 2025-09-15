@@ -119,6 +119,22 @@ protected Entity makeItem(String type) {
 * If it’s unknown, it’s logged and ignored.
 * Other factories (like item factory which has items like consumable and perishable items) can be added later.
 
+## Runtime Respawn (Dropping Items from Inventory)
+When a player drops an item (press R), the item is respawned near the player at runtime. This is done in the `ItemPickUpComponent` under the `onDropFocused()` method.
+### Flow:
+* **Validate focus & slot contents**. If there’s no focused slot `(focusedIndex < 0 || focusedIndex >= 5)` or the slot is empty, the drop is ignored.
+* **Remove from inventory & clear focus**. The item is removed via `InventoryComponent.remove(index)` and `focusedIndex` is reset to -1 to prevent accidental repeat drops.
+* **Recreate a world entity**. The code reads the stored texture path from the slot’s `ItemComponent` and calls `createItemFromTexture(tex)` to build a new entity (e.g., via WeaponsFactory). If the texture is unknown or missing, respawn is skipped safely.
+* **Make it behave like a placed world prop**. If present, the new entity’s `PhysicsComponent` is set to StaticBody so it stays on the ground and does not move unless it is picked up again.
+* **Place it at the player’s feet**. The drop position is the player’s center plus a small downward offset (for visibility) and a tiny random X jitter so multiple drops don’t stack perfectly `MathUtils.random(-0.65f, 0.65f);` . The entity is injected into the world via the currently active GameArea:
+```
+GameArea area = ServiceLocator.getGameArea();
+if (area != null) {
+  area.spawnEntity(newItem);
+}
+```
+
+_More information about the method and its testing can be found here_ [Player/Item-Pickup](https://github.com/UQcsse3200/2025-studio-1/wiki/Item-Pickup)
 
 # Testing
 
