@@ -2,9 +2,10 @@
 ## Overview
 
 
-The **Cheat Code System** extends the in-game terminal to support special developer/debug commands. When the terminal is opened with **F1**, the player can type predefined code strings and confirm with **Enter**. If the code matches an entry in the `CheatRegistry`, the associated effect is executed on the player or game world.
+The **Cheat Code System** extends the in-game terminal to support special developer/debug commands. Players (or testers) can open the terminal with F1, type a predefined command, and press Enter to activate the effect.
 
-This feature reuses the terminal input infrastructure and leverages **design patterns** (Template Method, Strategy, Command, Observer) for clean integration with other systems like **Inventory** and **UI**. This page outlines how the cheat code functionality works, how it fits into the architecture, and how to extend it.
+Cheat codes reuse the existing terminal input system and follow standard design patterns (Command, Strategy, Observer, Template Method).
+This ensures cheats integrate cleanly with other gameplay systems such as Combat, Inventory, and UI.
 
 ## Controls
 - **F1** → Toggle terminal open/close
@@ -16,9 +17,15 @@ This feature reuses the terminal input infrastructure and leverages **design pat
   - Optionally auto-close the terminal when a cheat is accepted
 
 ## Features
-- **Cheat Code Activation**: Enter codes such as `godmode`, `heal`, or `giveall`.
-- **Command Encapsulation**: Each cheat is implemented as a `CheatAction` strategy.
-- **Event-Driven**: The terminal raises `"enter cheat"`, and `CheatCodeComponent` listens and reacts.
+- **Cheat Code Activation**: 
+    -Example: 
+        1.damageMultiplier on → Boost player attack damage ×10
+
+        2.disableDamage on → Player takes no damage
+
+        3.disableDamage off → Restore normal behaviour
+- **Command Encapsulation**: Each cheat is implemented as a Command in com.csse3200.game.ui.terminal.commands.
+- **Event-Driven Architecture**: The terminal raises events (e.g. "processMessage"), and components like WeaponsStatsComponent or CombatStatsComponent react.
 - **Inventory Integration**: Cheats can add/remove items or modify hotbar state through `InventoryComponent`.
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
 
@@ -30,8 +37,11 @@ This feature reuses the terminal input infrastructure and leverages **design pat
 ### Example Cheat
 
 ## Testing
-### Unit Tests
-### Integration Tests
+### Unit Tests: Verify cheats toggle the correct boolean flags in components (damageBoostEnabled, disableDamage).
+### Integration Tests: 
+    1.Spawn player + enemy, enable cheat, confirm expected damage/health outcomes.
+
+    2.Validate terminal input parsing (damageMultiplier on, disableDamage off).
 
 ## Known Limitations & Follow-ups
 - Cheats are **one-way** (e.g., `godmode` cannot be disabled once enabled).
@@ -41,3 +51,10 @@ This feature reuses the terminal input infrastructure and leverages **design pat
 
 
 ## Usage
+1. Press F1 to open the terminal.
+
+2. Type a cheat code (e.g. damageMultiplier on).
+
+3. Press Enter to apply.
+
+4. Observe changes in combat or UI feedback.
