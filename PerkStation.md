@@ -1,0 +1,9 @@
+# Perk Station
+Perk stations are entities that apply permanent upgrades to the player. This is done by going to the station and pressing E. Perks can only be applied once, and once applied, interacting with the perk station does nothing.
+
+There are currently 2 types of perk stations:
+- Health perk station: Doubles the health of the character (from 100 -> 200)
+- Speed perk station: Doubles the speed of the character.
+
+## Assests
+
