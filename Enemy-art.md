@@ -5,7 +5,7 @@ This page documents the art and animations for enemy types, including GhostGPT, 
 ## Description
 
 
-<img width="100" height="100" alt="GhostGPT" src="https://github.com/user-attachments/assets/44621c97-9a32-473f-b57f-85dd658f109c" />
+<img width="1000" height="1000" alt="GhostGPT" src="https://github.com/user-attachments/assets/44621c97-9a32-473f-b57f-85dd658f109c" />
 
 Contact damage dealing enemy with 100hp 10 atk and 1.5px knockback
 
@@ -22,8 +22,8 @@ Ranged damage enemy with 59hp 10 atk
 Ranged damage enemy with 50hp 20 atk
 
 # Turret 
-<img width="100" height="100" alt="Turret" src="https://github.com/user-attachments/assets/a4b2fc99-0799-41a6-b016-edd6683afa5b" />
-A stationary enemy that can attack in a straight line with 100 hp 10 atk
+<img width="1000" height="1000" alt="Turret" src="https://github.com/user-attachments/assets/a4b2fc99-0799-41a6-b016-edd6683afa5b" />
+A stationary enemy that can attack in a straight line with 500 hp 10 atk
 
 
 ### Notes
