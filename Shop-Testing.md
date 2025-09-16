@@ -60,8 +60,8 @@
 ---
 
 ## Not Covered
-PurchaseError: Pure enum + integer codes. There’s no logic beyond constants. We already assert specific failure modes in ShopManager/InventoryOperations tests, which indirectly verify we’re using the right enum values.
+**PurchaseError**: Pure enum + integer codes. There’s no logic beyond constants. We already assert specific failure modes in ShopManager/InventoryOperations tests, which indirectly verify we’re using the right enum values.
 
-PurchaseResult: Immutable record with two static constructors (ok(...), fail(...)). Again, no behaviour beyond data holding.
+**PurchaseResult**: Immutable record with two static constructors (ok(...), fail(...)). Again, no behaviour beyond data holding.
 
-CatalogService: The lookup is implicitly covered by ShopManager tests (where catalog.get(item) must return the same entry to proceed). Standalone tests would just repeat that record equality works.
+**CatalogService**: The lookup is implicitly covered by ShopManager tests (where catalog.get(item) must return the same entry to proceed). Standalone tests would just repeat that record equality works.
