@@ -45,6 +45,19 @@ Each phase corresponds to a different animation in the boss3_phase2.atlas file.
 **Trigger Condition**
 * Activated when current health ≤ max health × thresholdRatio.
 * Trigger occurs only once per battle and lasts until the end.
+```java
+    @Override
+    public void update() {
+        if (triggered) return;
+        CombatStatsComponent cs = entity.getComponent(CombatStatsComponent.class);
+        if (cs == null || maxHealth <= 0) return;
+
+        if (cs.getHealth() <= maxHealth * thresholdRatio) {
+            enterFury();
+            triggered = true;
+        }
+    }
+```
 
 
 ## Boss3HealthPhaseSwitcher Component
