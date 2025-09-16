@@ -19,6 +19,16 @@ branch: boss-fix
 
 # Test detail
 ## DamageReductionComponentTest
+### inactive_keepsIncoming
+Object:By default, when not activated, input damage is not changed.
+Key step:
+Expectation：
+### fullImmunity_returnsZero
+
+### partialReduction_rounds
+
+### expiresImmediately_whenDurationZero
+
 
 ## BossDefenseComponentTest
 
