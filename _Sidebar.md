@@ -49,7 +49,7 @@
   * [ProjectileLauncherComponent](ProjectileLauncherComponent)
   * [Attachments](Attachments)
   * [Reload‐system](Reload‐system)
-  * [Active Projectiles](Active Projectiles)
+  * [Active Projectiles](ActiveProjectiles)
 
 </details>
 <details>
