@@ -116,7 +116,8 @@ NPCFactory.createGhostGPT();
 
 And they can be spawned on the map as follows:
 ```java
-GameArea.spawnEnemies();
+int roomNumber = 1;
+GameArea.spawnEnemies(roomNumber);
 ```
 
-At the moment using the function above from the [GameArea](../blob/main/source/core/src/main/com/csse3200/game/areas/GameArea.java) class, will spawn the number of enemies for that given floor which is described [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning) alongside more information about the spawning of enemies.
+At the moment using the function above from the [GameArea](../blob/main/source/core/src/main/com/csse3200/game/areas/GameArea.java) class, will spawn the number of enemies for the given roomNumber which is described [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning) alongside more information about the spawning of enemies.
