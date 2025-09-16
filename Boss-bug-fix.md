@@ -5,11 +5,11 @@ This task fixes several issues in the Boss system in sprint 1. which is no inter
 
 ## key components
 
-BossDeathConponment.java from enemy team : learn from the code and make our boss explosion component
-CombatStatsComponent.java : give the entity the health
-ColliderComponent.java: check the collision between target and boss
-WeaponsStatsComponent.java will give the damage for remote attack
-TouchAttackComponent.java give the player attack due to we have a ground boss, which have a collision damage
+####BossDeathConponment.java from enemy team : learn from the code and make our boss explosion component
+####CombatStatsComponent.java : give the entity the health
+####ColliderComponent.java: check the collision between target and boss
+####WeaponsStatsComponent.java will give the damage for remote attack
+####TouchAttackComponent.java give the player attack due to we have a ground boss, which have a collision damage
 
 ## Example
 Entity robot = new Entity()
