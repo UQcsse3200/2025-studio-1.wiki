@@ -25,7 +25,7 @@ The UI includes:
 
 **AnimatedClipImage**: Scene2D `Image` that plays an animation built from a `TutorialClip` (PNG frame sequence).
 
-<img width="1000" height="377" alt="TutorialUML" src="https://github.com/user-attachments/assets/085e862f-9608-4a99-83f1-49d26db5b6d0" />
+<img width="1000" height="377" alt="TutorialUML" src="https://raw.githubusercontent.com/UQcsse3200/2025-studio-1/81d26b05ca14340523230a9541ad34f0194ddd0c/assets/wiki/tutorial_uml.png" />
 
 
 
