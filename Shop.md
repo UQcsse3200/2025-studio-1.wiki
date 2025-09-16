@@ -39,4 +39,12 @@ shop.create();
    If not → purchaseFailed event is emitted and the UI shows a message.
 5. Inventory/UI react to events (updateProcessor, update item count) and refresh visuals.
 
+## How to place a shop in an area
+```java
+CatalogService catalog = new CatalogService(myEntries);
+ShopManager manager = new ShopManager(catalog);
+Entity shop = ShopFactory.createShop(forestArea, manager, "images/kiosk.png");
+ServiceLocator.getEntityService().register(shop);
+```
+
 [Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)
