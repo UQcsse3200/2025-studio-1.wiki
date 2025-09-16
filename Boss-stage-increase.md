@@ -10,7 +10,21 @@ When the boss’s health drops below defined thresholds, it visually cracks and 
 
 This mechanic increases the tension of the battle and provides clear feedback to players about the boss’s remaining strength.
 
-# Health Threshold Phases
+# stage transition（Health Threshold Phases）
+## Boss1 
+Boss1 goes through four main phases based on its current health ratio (currentHealth / maxHealth) and recognition range:
+### Wonder stage
+* initial form
+* When the player and the boss exceed the specified recognition radius, they will return to the wandering state
+### Chase stage
+* When the player is within the boss's chase range, he will transform into a chase(attack) form.
+### Attack stage
+* Touch attack
+* Each collision with the player will cause 5 damage
+### Fury stage
+* When the HP is less than 50%, it transforms into a new form and becomes larger, the chase speed becomes faster, and the single damage becomes bigger.
+
+## Boss3
 Boss3 transitions through three main phases based on its current health ratio (currentHealth / maxHealth):
 ## Phase 1 (≤ 50%)
 * Boss begins to visually crack.
@@ -26,6 +40,10 @@ Each phase corresponds to a different animation in the boss3_phase2.atlas file.
 <img width="1000" height="600" alt="34dbb648-d2ba-4f0c-92e6-eefa3c361023 copy" src="https://github.com/user-attachments/assets/556441eb-34ce-4e83-9471-bac47efca7d7" />
 
 # Implementation Details
+## Boss1
+### BossFuryTask
+
+
 ## Boss3HealthPhaseSwitcher Component
 * Handles phase transitions dynamically.
 * Monitors the boss’s health ratio every frame.
