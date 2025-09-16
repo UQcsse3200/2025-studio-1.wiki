@@ -56,8 +56,14 @@ Entity shop = new Entity()
   .addComponent(new ShopScreenDisplay(area, manager));
 shop.create();
 ```
+---
 
-[Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)
+## Shop UI
+See **[Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)**
+
+## Testing
+See **link**
+
 
 ## Events
 - From Inventory: "add item", "remove item", "updateProcessor".
@@ -82,4 +88,8 @@ ServiceLocator.getEntityService().register(shop);
 1. Create an Entity with ItemComponent (set name, texture, initial count).
 2. Wrap it in CatalogEntry(item, price, enabled, maxStack, bundleQuantity).
 3. Add to CatalogService’s list.
+
+## Player UML
+<img width="1900" height="991" alt="uml" src="https://github.com/user-attachments/assets/a0645395-02e1-4481-a940-829cb2c2975d" />
+
 
