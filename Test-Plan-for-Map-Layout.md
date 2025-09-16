@@ -48,4 +48,4 @@ Example code from ResearchAreaTest.java:
 ```
 
 similarly to before, var method is used to get the method, and set accessible so can be invoked, and then invoked.
-Then we verify that the clearAndLoad function returns ElevatorGameArea
+Then we verify that the clearAndLoad function returns ElevatorGameArea. The method name and returning class must be specified for each room file, as it is different for every one currently.
