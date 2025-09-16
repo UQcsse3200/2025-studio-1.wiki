@@ -42,6 +42,9 @@ Each phase corresponds to a different animation in the boss3_phase2.atlas file.
 # Implementation Details
 ## Boss1
 ### BossFuryTask
+**Trigger Condition**
+* Activated when current health ≤ max health × thresholdRatio.
+* Trigger occurs only once per battle and lasts until the end.
 
 
 ## Boss3HealthPhaseSwitcher Component
