@@ -1,4 +1,9 @@
 # Overview
+## Boss-1(Ground Moving Boss):
+Boss1 is a Ground Moving Boss that only can do the ground touching attack.
+The initial boss1 has wander, chase, attack three stages. Now there is a fury stage. The fury stage is like an enhanced version of the attack.
+## Boss-2(Flying Boss):
+
 ## Boss-3(Static Ground Boss):
 Boss3 is a powerful enemy that evolves its visual state as the fight progresses.
 When the boss’s health drops below defined thresholds, it visually cracks and changes appearance, signaling increased aggression and difficulty.
