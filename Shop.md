@@ -8,9 +8,6 @@
 Stores 5 item slots + processor (currency).  
 Emits `"add item"`, `"remove item"`, `"updateProcessor"`.
 
-### ItemComponent / EntityComponent
-Holds count, texture, name, type, id.
-
 ### CatalogEntry
 Record describing a purchasable item: `(item Entity, price, enabled, maxStack, bundleQuantity)`.  
 - `getItemName()` → reads `ItemComponent.name`  
