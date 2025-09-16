@@ -4,7 +4,7 @@
 
 ## Overview
 
-The **GameArea** system provides the foundational architecture for all rooms and levels in your Mario-style platformer game. Built using the Template Method and Factory patterns, it defines a consistent interface that all room subclasses inherit while allowing customization for specific room behaviors.
+The GameArea system provides the foundational architecture for all rooms and levels in your Mario-style platformer game. Built using the Template Method and Factory patterns, it defines a consistent interface that all room subclasses inherit while allowing customization for specific room behaviors.
 
 ## UML Class Diagram
 
