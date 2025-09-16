@@ -191,7 +191,87 @@ protected void addVerticalDoor[Left|Right]()            // Create navigable door
 - Use `spawnEnemies()` with room-number-based logic
 - Define unique platform layouts and door positions
 
-### **Special Rooms**
+## Special Room Implementations
+
+### **Rooms with Custom Enemy Spawning**
+
+Six rooms override the default enemy spawning behavior with their own specialized implementations:
+
+#### **SecurityGameArea**
+- **Special Method**: Custom `spawnEnemies()` override
+- **Enemy Types**: Vroomba (scale 1.2f) + Deepspin (scale 1.2f)
+- **Spawn Positions**: 
+  - Vroomba at GridPoint2(4, 6)
+  - Deepspin at GridPoint2(22, 12)
+- **Navigation**: `loadOffice()` forward, `loadMainHall()` backward
+
+```java
+private void spawnEnemies() {
+  if (player == null) return;
+  Entity vroomba = NPCFactory.createVroomba(player, 1.2f);
+  spawnEntityAt(vroomba, new GridPoint2(4, 6), true, false);
+  Entity deepspin = NPCFactory.createDeepspin(player, this, 1.2f);
+  spawnEntityAt(deepspin, new GridPoint2(22, 12), true, false);
+}
+```
+
+#### **ResearchGameArea**
+- **Special Method**: Custom `spawnEnemies()` override
+- **Enemy Types**: Vroomba (scale 1.4f) + Deepspin (scale 1.3f)
+- **Spawn Positions**: 
+  - Vroomba at GridPoint2(6, 6) - near bottom platforms
+  - Deepspin at GridPoint2(24, 15) - near top right area
+- **Navigation**: `loadShipping()` forward, `loadElevator()` backward
+
+```java
+private void spawnEnemies() {
+  if (player == null) return;
+  Entity vroomba = NPCFactory.createVroomba(player, 1.4f);
+  spawnEntityAt(vroomba, new GridPoint2(6, 6), true, false);
+  Entity deepspin = NPCFactory.createDeepspin(player, this, 1.3f);
+  spawnEntityAt(deepspin, new GridPoint2(24, 15), true, false);
+}
+```
+
+#### **ShippingGameArea**
+- **Special Methods**: `spawnGrokDroids()` + `spawnVroombaAndDeepspin()`
+- **Enemy Types**: 2x GrokDroids (scale 3f) + Vroomba (scale 1.5f) + Deepspin (scale 1.5f)
+- **Spawn Positions**: 
+  - Both GrokDroids at GridPoint2(25, 7)
+  - Vroomba at GridPoint2(6, 7) - left side floor
+  - Deepspin at GridPoint2(22, 8) - right side near crates
+- **Navigation**: `loadStorage()` forward, `loadResearch()` backward
+
+```java
+private void spawnGrokDroids() {
+  Entity grok1 = NPCFactory.createGrokDroid(player, this, 3f);
+  spawnEntityAt(grok1, new GridPoint2(25, 7), true, false);
+  Entity grok2 = NPCFactory.createGrokDroid(player, this, 3f);
+  spawnEntityAt(grok2, new GridPoint2(25, 7), true, false);
+}
+
+private void spawnVroombaAndDeepspin() {
+  Entity vroomba = NPCFactory.createVroomba(player, 1.5f);
+  spawnEntityAt(vroomba, new GridPoint2(6, 7), true, false);
+  Entity deepspin = NPCFactory.createDeepspin(player, this, 1.5f);
+  spawnEntityAt(deepspin, new GridPoint2(22, 8), true, false);
+}
+```
+
+#### **StorageGameArea**
+- **Special Method**: `spawnGrokDroids()`
+- **Enemy Types**: 2x GrokDroids (scale 3f)
+- **Spawn Positions**: Both at GridPoint2(25, 7)
+- **Navigation**: `loadServer()` forward, `loadShipping()` backward
+
+```java
+private void spawnGrokDroids() {
+  Entity grok1 = NPCFactory.createGrokDroid(player, this, 3f);
+  spawnEntityAt(grok1, new GridPoint2(25, 7), true, false);
+  Entity grok2 = NPCFactory.createGrokDroid(player, this, 3f);
+  spawnEntityAt(grok2, new GridPoint2(25, 7), true, false);
+}
+```
 
 #### **ServerGameArea**
 - **Special Method**: `spawnGPTs()` instead of `spawnEnemies()`
@@ -203,7 +283,9 @@ protected void addVerticalDoor[Left|Right]()            // Create navigable door
 - **Navigation**: Only backward to `loadServer()`
 - **Enemy Type**: Advanced robotic entities
 
----
+### **Standard Rooms**
+
+The remaining rooms (Forest, Reception, MainHall, Office, Elevator) use the default `spawnEnemies()` method from the base GameArea class, which automatically selects appropriate enemies based on room number and difficulty scaling.
 
 ## Design Patterns Used
 
