@@ -6,4 +6,5 @@ There are currently 2 types of perk stations:
 - Speed perk station: Doubles the speed of the character.
 
 ## Assests
-
+<img width="500" height="500" alt="healthBench" src="https://github.com/user-attachments/assets/80cba25a-2916-4d67-8b0f-b63a19411036" />
+Asset for the healthBench.
