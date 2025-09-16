@@ -130,3 +130,6 @@ private Entity createCocoonEntity(Vector2 position) {
     return cocoon;
 }
 ```
+<img width="3200" height="2000" alt="cocoon" src="https://github.com/user-attachments/assets/3ff18a74-091e-4fb8-81e7-63e449116693" />
+
+
