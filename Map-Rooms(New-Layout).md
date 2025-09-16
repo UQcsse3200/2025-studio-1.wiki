@@ -8,7 +8,7 @@ The GameArea system provides the foundational architecture for all rooms and lev
 
 ## UML Class Diagram
 
-![GameArea UML Diagram](attached_image:1)
+GameArea UML Diagram
 
 The diagram shows GameArea as an abstract parent class with 11 room subclasses, each inheriting core functionality while implementing room-specific navigation and spawning logic.
 
