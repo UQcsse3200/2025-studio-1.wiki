@@ -4,8 +4,8 @@ There are 5 rooms currently implemented at this stage in the game. The map is or
 on the left and traversing to their right to the next progressive room. The current rooms from left to right are:
 
 - Spawn Room (Currently called ForestGameArea.java for coding compatibility reasons)
-- Floor 2
-- Floor 5
+- Reception
+- Main Hall
 - Security
 - Office
 - Elevator
