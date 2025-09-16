@@ -1,4 +1,4 @@
-The main goal of the enemies in this game is to attack and take down the player. Different types of enemies will accomplish this is in different ways (See enemy types below). The player defeats the enemies by attacking and bringing the enemy's health down to zero. At the moment there will be a distinct number of enemies spawning at the start of the level. This will be changed (soon) so that the enemies attack the player in waves.
+The main goal of the enemies in this game is to attack and take down the player. Different types of enemies will accomplish this is in different ways (See enemy types below). The player defeats the enemies by attacking and bringing the enemy's health down to zero. The enemies spawn in waves which is explained more on the [Enemy Waves page]().
 
 ## Enemy Types
 ### GhostGPTs
