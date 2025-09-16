@@ -3,19 +3,40 @@
 ## Core Components
 - **InventoryComponent**: Stores 5 item slots + processor (currency). Emits "add item", "remove item", "updateProcessor".
 - **ItemComponent / EntityComponent**: Holds count, texture, name, type, id.
-- **Catalog**: Static data (itemId, price, stackable, maxStack, bundleQty). Managed by CatalogService.
-- **GameItemFactory**: Spawns entities for catalog items with proper components.
-- **InventoryOps**: Helpers for stacking (addOrStack), consuming, and lookups.
+- **CatalogEntry** Record describing a purchasable item: (item Entity, price, enabled, maxStack, bundleQuantity). 
+  getItemName() — reads ItemComponent.name
+  getIconActor(Skin) — builds an **ImageButton** using the item’s texture
+- **CatalogService**: Holds the list of CatalogEntrys. `get(entry)`returns the same instance if present; list() iterates.
+- **InventoryOperations**: Stacking/Insert logic: 
+  addOrStack(inventory, itemEntity, amount, maxStack)
+  Returns slot index on success, or a negative error code that maps to PurchaseError (via PurchaseError.fromCode()).
+  Errors returned include: **LIMIT_REACHED**, **INVENTORY_FULL**, **INVALID_ITEM**, **UNEXPECTED**.
 - **ShopManager**: Purchase flow: validate → check funds → spawn → add/stack → debit → emit events.
-
+- **ShopScreenDisplay**: Model shop UI with grid of items, “Close Shop” centered, and balance bottom-right.
+  Subscribes to player updateProcessor to keep the balance label in sync.
+  `show()`/`hide()` also pause/unpause the game via `ServiceLocator.getTimeSource().setPaused(...)`.
+  Shows error dialog when purchaseFailed fires.
+- **ShopInteractComponent**: Press 0 → finds nearest entity with ShopManager, within range and triggers its interact event (which ShopScreenDisplay listens to).
+- **ShopFactory Example**:
+```java
+Entity shop = new Entity()
+  .addComponent(new PhysicsComponent())      // StaticBody
+  .addComponent(new HitboxComponent())       // setAsBox + sensor
+  .addComponent(new TextureRenderComponent(kioskTexture))
+  .addComponent(manager)                     // ShopManager
+  .addComponent(new ShopScreenDisplay(area, manager));
+shop.create();
+```
 ## Events
 - From Inventory: "add item", "remove item", "updateProcessor".
 - From Shop/Ops: "stack updated", "consumed", "purchaseSucceeded", "purchaseFailed", "currencyAnimation".
 
 ## Example Flow
-1. UI checks canPurchase.
-2. Player buys item.  
-3. ShopManager validates, spawns entity, adds/stacks via InventoryOps, debits currency.
-4. Events fire → UI updates slots, counters, and animations.
+1. Player presses 0 near a shop → ShopInteractComponent triggers the shop’s interact.
+2. ShopScreenDisplay handles interact → show() (also pauses the game). 
+3. Player clicks an item icon → ShopManager.purchase(...).
+4. If valid and funds sufficient → InventoryOperations.addOrStack(...) succeeds → processors debited.
+   If not → purchaseFailed event is emitted and the UI shows a message.
+5. Inventory/UI react to events (updateProcessor, update item count) and refresh visuals.
 
 [Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)
