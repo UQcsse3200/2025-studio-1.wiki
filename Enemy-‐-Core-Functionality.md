@@ -19,6 +19,8 @@ There are a few different movement logics for the enemies, they are all describe
 |`MovementTask`  |The enemy moves to a given position and stops when it is close enough to that position. |
 |`WanderTask`    |The enemy moves to a random position within a radius of its starting position with no actual aim in mind. |
 |`WaitTask`      |The enemy waits a bit before moving again. |
+|`GPTGroundFastChaseTask`|The enemy increases its movement speed and moves towards the player once the player is within their line of sight but only on platforms, that is, the enemy is grounded.|
+|`GPTGroundSlowChaseTask`|This is similar to `WanderTask` in the sense that the enemy just wanders around waiting for the player to enter its line of sight but only on platforms, that is, the enemy is grounded.|
 
 All of these movement logics are classes of their own and every one of them extend the `DefaultTask` class and implement the `PriorityTask` interface. Furthermore these movement logics need to be passed to an [AITaskComponent](https://github.com/UQcsse3200/2025-studio-1/wiki/AI#Further-Reading) object to be used. 
 
@@ -116,4 +118,5 @@ And they can be spawned on the map as follows:
 ```java
 GameArea.spawnEnemies();
 ```
-At the moment using the function above from the [GameArea](../blob/main/source/core/src/main/com/csse3200/game/areas/GameArea.java) class, will spawn the number of enemies for that given floor which is described [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning).
+
+At the moment using the function above from the [GameArea](../blob/main/source/core/src/main/com/csse3200/game/areas/GameArea.java) class, will spawn the number of enemies for that given floor which is described [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning) alongside more information about the spawning of enemies.
