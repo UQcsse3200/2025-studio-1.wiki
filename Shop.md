@@ -1,23 +1,68 @@
 # Shop System Overview
 
+---
+
 ## Core Components
-- **InventoryComponent**: Stores 5 item slots + processor (currency). Emits "add item", "remove item", "updateProcessor".
-- **ItemComponent / EntityComponent**: Holds count, texture, name, type, id.
-- **CatalogEntry** Record describing a purchasable item: (item Entity, price, enabled, maxStack, bundleQuantity). 
-  getItemName() — reads ItemComponent.name
-  getIconActor(Skin) — builds an **ImageButton** using the item’s texture
-- **CatalogService**: Holds the list of CatalogEntrys. `get(entry)`returns the same instance if present; list() iterates.
-- **InventoryOperations**: Stacking/Insert logic: 
-  addOrStack(inventory, itemEntity, amount, maxStack)
-  Returns slot index on success, or a negative error code that maps to PurchaseError (via PurchaseError.fromCode()).
-  Errors returned include: **LIMIT_REACHED**, **INVENTORY_FULL**, **INVALID_ITEM**, **UNEXPECTED**.
-- **ShopManager**: Purchase flow: validate → check funds → spawn → add/stack → debit → emit events.
-- **ShopScreenDisplay**: Model shop UI with grid of items, “Close Shop” centered, and balance bottom-right.
-  Subscribes to player updateProcessor to keep the balance label in sync.
-  `show()`/`hide()` also pause/unpause the game via `ServiceLocator.getTimeSource().setPaused(...)`.
-  Shows error dialog when purchaseFailed fires.
-- **ShopInteractComponent**: Press 0 → finds nearest entity with ShopManager, within range and triggers its interact event (which ShopScreenDisplay listens to).
-- **ShopFactory Example**:
+
+### InventoryComponent
+Stores 5 item slots + processor (currency).  
+Emits `"add item"`, `"remove item"`, `"updateProcessor"`.
+
+---
+
+### ItemComponent / EntityComponent
+Holds count, texture, name, type, id.
+
+---
+
+### CatalogEntry
+Record describing a purchasable item: `(item Entity, price, enabled, maxStack, bundleQuantity)`.  
+- `getItemName()` → reads `ItemComponent.name`  
+- `getIconActor(Skin)` → builds an **ImageButton** using the item’s texture  
+
+---
+
+### CatalogService
+Holds the list of `CatalogEntry`s.  
+- `get(entry)` returns the same instance if present  
+- `list()` iterates  
+
+---
+
+### InventoryOperations
+Stacking/Insert logic:  
+- `addOrStack(inventory, itemEntity, amount, maxStack)`  
+
+Returns slot index on success, or a negative error code that maps to `PurchaseError` (via `PurchaseError.fromCode()`).  
+
+Errors returned include:  
+- **LIMIT_REACHED**  
+- **INVENTORY_FULL**  
+- **INVALID_ITEM**  
+- **UNEXPECTED**
+
+---
+
+### ShopManager
+Purchase flow: validate → check funds → spawn → add/stack → debit → emit events.
+
+---
+
+### ShopScreenDisplay
+Models the shop UI with grid of items, **Close Shop** button centered, and balance bottom-right.  
+Subscribes to player `updateProcessor` to keep the balance label in sync.  
+
+- `show()` / `hide()` also pause/unpause the game via `ServiceLocator.getTimeSource().setPaused(...)`.  
+- Shows error dialog when `purchaseFailed` fires.  
+
+---
+
+### ShopInteractComponent
+Press `0` → finds nearest entity with `ShopManager` (within range) and triggers its interact event, which `ShopScreenDisplay` listens to.  
+
+---
+
+### ShopFactory Example
 ```java
 Entity shop = new Entity()
   .addComponent(new PhysicsComponent())      // StaticBody
@@ -26,7 +71,6 @@ Entity shop = new Entity()
   .addComponent(manager)                     // ShopManager
   .addComponent(new ShopScreenDisplay(area, manager));
 shop.create();
-```
 ## Events
 - From Inventory: "add item", "remove item", "updateProcessor".
 - From Shop/Ops: "stack updated", "consumed", "purchaseSucceeded", "purchaseFailed", "currencyAnimation".
@@ -39,12 +83,16 @@ shop.create();
    If not → purchaseFailed event is emitted and the UI shows a message.
 5. Inventory/UI react to events (updateProcessor, update item count) and refresh visuals.
 
-## How to place a shop in an area
+## How To Place A Shop
 ```java
 CatalogService catalog = new CatalogService(myEntries);
 ShopManager manager = new ShopManager(catalog);
 Entity shop = ShopFactory.createShop(forestArea, manager, "images/kiosk.png");
 ServiceLocator.getEntityService().register(shop);
 ```
+## Add A Catalog Item
+1. Create an Entity with ItemComponent (set name, texture, initial count).
+2. Wrap it in CatalogEntry(item, price, enabled, maxStack, bundleQuantity).
+3. Add to CatalogService’s list.
 
 [Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)
