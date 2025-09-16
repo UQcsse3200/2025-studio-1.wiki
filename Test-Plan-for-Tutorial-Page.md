@@ -78,3 +78,4 @@
     * Debug log: "Main Menu Button clicked" is recorded
     * Switches to main menu
 
+[▶ Tutorial Page Demo](https://github.com/UQcsse3200/2025-studio-1/raw/bddf56792728268064ad7f43c99f8d5b6d02f0e6/assets/wiki/tutorial_page_recording.mp4)
