@@ -285,7 +285,7 @@ private void spawnGrokDroids() {
 
 ### **Standard Rooms**
 
-The remaining rooms (Forest, Reception, MainHall, Office, Elevator) use the default `spawnEnemies()` method from the base GameArea class, which automatically selects appropriate enemies based on room number and difficulty scaling.
+The remaining rooms (Forest, Reception, MainHall, Office, Elevator) does not currently use the default `spawnEnemies()` method from the base GameArea class, because for this sprint it was decided to make some rooms for just traversing and to get familiar with the rooms and map layout.
 
 ## Design Patterns Used
 
