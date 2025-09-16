@@ -30,64 +30,16 @@ Boss Attack Damage: Boss abilities correctly reduce player HP when they connect.
 
 Boss Death Explosion: On defeat, an explosion animation plays before the boss despawns.
 
-## Dependencies
+## Code Fix
 
-Combat System: Player damage/health pipeline used by boss attacks.
+BossDeathConponment.java from enemy team : learn from the code and make our boss explosion component
+CombatStatsComponent.java : give the entity the health
+ColliderComponent.java: check the collision between target and boss
+WeaponsStatsComponent.java will give the damage for remote attack
+TouchAttackComponent.java
 
-Boss Round: Overall boss spawning/structure where these fixes run.
 
-## Milestones
 
-✅ Fix boss health bug — Sep 9
 
-✅ Ensure boss attacks correctly reduce player health — Sep 11
 
-✅ Add death explosion animation for bosses — Sep 13
 
-## How to Test
-
-Spawn a boss via Boss Round feature.
-
-Deal damage to the boss:
-
-Observe HP bar decrease in line with expected values.
-
-Let the boss hit the player:
-
-Confirm player HP decreases appropriately per skill.
-
-Defeat the boss:
-
-Confirm explosion animation plays once, and boss despawns after the effect.
-
-Regression checks:
-
-No duplicate explosions.
-
-No negative HP values (boss or player).
-
-UI remains in sync during rapid damage events.
-
-## Documentation
-
-Page: Boss-bug-fix (this page)
-
-## Contributors
-
-Chengfei Xu (@oscarxu27569)
-
-Ling Fang (@leofl666)
-
-Xiaoyang Zhang (@xzy-210511)
-
-Puyi Gu (@Gu-Gloria)
-
-Yihan Shi (@wwenqqq)
-
-Vaibhav Rana (@Vaibhav-ninja-droid)
-
-## Notes
-
-These fixes are additive and do not change boss spawn timing/round structure.
-
-If new boss skills are added, ensure they hook into the same combat and UI pipelines to stay consistent.
