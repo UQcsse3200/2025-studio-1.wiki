@@ -1,1 +1,270 @@
 <img width="990" height="741" alt="Screenshot 2025-09-17 at 3 50 08 am" src="https://github.com/user-attachments/assets/5efc6707-5f58-460f-bd81-a42ce0e4f673" />
+
+# GameArea System Architecture Wiki
+
+---
+
+## Overview
+
+The **GameArea** system provides the foundational architecture for all rooms and levels in your Mario-style platformer game. Built using the Template Method and Factory patterns, it defines a consistent interface that all room subclasses inherit while allowing customization for specific room behaviors.
+
+## UML Class Diagram
+
+![GameArea UML Diagram](attached_image:1)
+
+The diagram shows GameArea as an abstract parent class with 11 room subclasses, each inheriting core functionality while implementing room-specific navigation and spawning logic.
+
+---
+
+## GameArea Abstract Class
+
+### Core Architecture
+
+```java
+public abstract class GameArea implements Disposable {
+  protected TerrainComponent terrain;
+  protected List<Entity> areaEntities;
+  protected TerrainFactory terrainFactory;
+  protected CameraComponent cameraComponent;
+  protected static boolean isTransitioning = false;
+  protected EnemyWaves wavesManager;
+}
+```
+
+### Abstract Methods (Must Be Implemented by Rooms)
+
+#### **`create() : void`**
+- **Purpose**: Initialize and set up the room's entities, terrain, and layout
+- **Implementation**: Each room subclass must override this method to define its unique setup
+- **Usage**: Called when transitioning into a new room
+
+---
+
+## Core Inherited Methods
+
+### **Entity Management**
+
+#### **`spawnBordersAndDoors() : void`**
+- **Purpose**: Create room boundaries and door entities for navigation
+- **Implementation**: Rooms override this to define their specific door placements and wall configurations
+- **Utility Methods Used**: 
+  - `addSolidWallLeft()`, `addSolidWallRight()`, `addSolidWallTop()`, `addSolidWallBottom()`
+  - `addVerticalDoorLeft()`, `addVerticalDoorRight()`
+
+#### **`spawnPlayer() : Entity`**
+- **Purpose**: Create and position the player entity in the room
+- **Implementation**: Rooms can override to customize player spawn location
+- **Returns**: The spawned player entity
+
+#### **`spawnPlatforms() : void`**
+- **Purpose**: Generate platforms and terrain features specific to each room
+- **Implementation**: Each room defines its unique platform layout
+- **Utility**: Uses `spawnEntityAt()` for precise positioning
+
+#### **`spawnSpawnPads() : void`**
+- **Purpose**: Create spawn points for entities or checkpoints
+- **Implementation**: Rooms customize spawn pad locations based on level design
+
+### **Enemy System**
+
+#### **`spawnEnemies() : void`**
+- **Purpose**: Populate the room with enemies based on difficulty and room type
+- **Implementation**: Base class provides room-number-based spawning logic
+- **Special Cases**: 
+  - `ServerGameArea`: Uses `spawnGPTs()` instead
+  - `TunnelGameArea`: Uses `spawnGrokDroids()` instead
+
+**Enemy Types and Spawn Logic:**
+```java
+public void spawnEnemies(int roomNumber, int total, float scaleFactor, Entity player) {
+    HashMap<String, ArrayList<Vector2>> positions = getEnemySpawnPosition(roomNumber);
+    switch (roomNumber) {
+        case 1: spawnDeepspin(total, scaleFactor, player, positions); break;
+        case 2: spawnDeepspin(...); spawnVroomba(...); break;
+        case 3: spawnVroomba(...); spawnGhostGPT(...); break;
+        // ... more cases
+    }
+}
+```
+
+**Individual Enemy Spawn Methods:**
+- **`spawnGhostGPT()`**: AI-based enemies with advanced pathfinding
+- **`spawnDeepspin()`**: Spinning obstacle enemies
+- **`spawnGrokDroid()`**: Advanced robotic enemies (Tunnel room special)
+- **`spawnVroomba()`**: Moving vacuum-cleaner-style enemies
+
+#### **`spawnObjectDoors() : void`**
+- **Purpose**: Create decorative, non-functional door objects
+- **Implementation**: Places visual door elements at specified grid positions
+```java
+protected void spawnObjectDoors(GridPoint2 leftDoorPos, GridPoint2 rightDoorPos) {
+    if (rightDoorPos != null) {
+        Entity rightDoor = ObstacleFactory.createDoor();
+        spawnEntityAt(rightDoor, rightDoorPos, false, false);
+    }
+    // Similar for leftDoorPos
+}
+```
+
+---
+
+## Room Navigation System
+
+### **Room Sequence Flow**
+**Forest** → **Reception** → **MainHall** → **Security** → **Office** → **Elevator** → **Research** → **Shipping** → **Storage** → **Server** → **Tunnel**
+
+### **Navigation Methods (Room-Specific)**
+
+Each room implements its own navigation methods:
+
+| Room | Forward Navigation | Backward Navigation |
+|------|-------------------|---------------------|
+| ForestGameArea | `loadReception()` | - |
+| ReceptionGameArea | `loadMainHall()` | `loadForest()` |
+| MainHallGameArea | `loadSecurity()` | `loadReception()` |
+| SecurityGameArea | `loadOffice()` | `loadMainHall()` |
+| OfficeGameArea | `loadElevator()` | `loadSecurity()` |
+| ElevatorGameArea | `loadResearch()` | `loadOffice()` |
+| ResearchGameArea | `loadShipping()` | `loadElevator()` |
+| ShippingGameArea | `loadStorage()` | `loadResearch()` |
+| StorageGameArea | `loadServer()` | `loadShipping()` |
+| ServerGameArea | `loadTunnel()` | `loadStorage()` |
+| TunnelGameArea | - | `loadServer()` |
+
+---
+
+## Utility Methods (Inherited by All Rooms)
+
+### **Entity Spawning**
+```java
+public void spawnEntity(Entity entity)              // Add entity to current room
+protected void spawnEntityAt(Entity, GridPoint2, boolean, boolean)  // Spawn at specific position
+public void spawnItem(Entity item, GridPoint2 position)  // Spawn items at grid position
+```
+
+### **Room Transition Management**
+```java
+protected boolean beginTransition()     // Start safe room transition
+protected void endTransition()          // Complete room transition  
+protected void clearAndLoad(Supplier<GameArea>)  // Clear current room and load next
+```
+
+### **Enemy Wave System**
+```java
+public void startWaves(Entity player)   // Initialize enemy wave spawning
+public int getRoomNumber()              // Get current room number for difficulty scaling
+public float getBaseDifficultyScale()   // Calculate difficulty multiplier
+```
+
+### **Physics and Projectiles**
+```java
+public Entity spawnEnemyProjectile(Vector2 direction, WeaponsStatsComponent source)
+```
+
+### **Asset Management**
+```java
+protected void ensureTextures(String[] texturePaths)    // Load required textures
+protected void ensurePlayerAtlas()                      // Load player sprite atlas
+protected void unloadAssets(String[] assetPaths)        // Cleanup unused assets
+```
+
+### **Terrain and Environment**
+```java
+protected void setupTerrainWithOverlay(TerrainFactory, TerrainType, Color)
+protected void spawnFloor()             // Generate floor platforms
+```
+
+### **Camera and Boundaries**
+```java
+protected Bounds getCameraBounds(CameraComponent)       // Calculate camera view bounds
+protected void addSolidWall[Left|Right|Top|Bottom]()    // Create boundary walls
+protected void addVerticalDoor[Left|Right]()            // Create navigable doors
+```
+
+---
+
+## Room-Specific Implementations
+
+### **Standard Rooms (Most rooms)**
+- Implement all core methods with standard enemy spawning
+- Use `spawnEnemies()` with room-number-based logic
+- Define unique platform layouts and door positions
+
+### **Special Rooms**
+
+#### **ServerGameArea**
+- **Special Method**: `spawnGPTs()` instead of `spawnEnemies()`
+- **Navigation**: Can load both `loadTunnel()` and `loadStorage()`
+- **Enemy Type**: AI-focused GPT entities
+
+#### **TunnelGameArea**  
+- **Special Method**: `spawnGrokDroids()` instead of `spawnEnemies()`
+- **Navigation**: Only backward to `loadServer()`
+- **Enemy Type**: Advanced robotic entities
+
+---
+
+## Design Patterns Used
+
+### **Template Method Pattern**
+- `GameArea` defines the algorithm structure
+- Subclasses implement specific steps (`create()`, `spawnEnemies()`, etc.)
+
+### **Factory Pattern**
+- `ObstacleFactory`, `NPCFactory`, `ProjectileFactory` create entities
+- Consistent entity creation across all rooms
+
+### **Observer Pattern**
+- Room transitions use event-driven architecture
+- Safe state management during transitions
+
+---
+
+## Implementation Example
+
+```java
+public class ForestGameArea extends GameArea {
+    @Override
+    public void create() {
+        // 1. Set up terrain
+        setupTerrainWithOverlay(terrainFactory, FOREST, null);
+        
+        // 2. Spawn core entities
+        spawnBordersAndDoors();
+        spawnPlayer();
+        spawnPlatforms();
+        spawnSpawnPads();
+        spawnEnemies();
+        spawnObjectDoors();
+    }
+    
+    public void loadReception() {
+        loadArea(ReceptionGameArea.class);
+    }
+}
+```
+
+---
+
+## Testing Strategy
+
+### **Unit Testing Coverage**
+- Room transition logic
+- Entity spawning accuracy
+- Enemy wave progression
+- Asset loading/unloading
+- Navigation method functionality
+
+### **Integration Testing**
+- Cross-room navigation flow
+- Player persistence across rooms
+- Camera transition smoothness
+- Memory management during room switches
+
+---
+
+## Conclusion
+
+The GameArea architecture provides a robust, scalable foundation for room-based game progression. Through careful use of inheritance, polymorphism, and design patterns, it ensures consistent behavior across all rooms while allowing for unique customization and special cases. The system supports bidirectional navigation, progressive difficulty scaling, and efficient memory management for smooth gameplay experience.
+
+
