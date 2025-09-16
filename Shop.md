@@ -8,26 +8,18 @@
 Stores 5 item slots + processor (currency).  
 Emits `"add item"`, `"remove item"`, `"updateProcessor"`.
 
----
-
 ### ItemComponent / EntityComponent
 Holds count, texture, name, type, id.
-
----
 
 ### CatalogEntry
 Record describing a purchasable item: `(item Entity, price, enabled, maxStack, bundleQuantity)`.  
 - `getItemName()` → reads `ItemComponent.name`  
 - `getIconActor(Skin)` → builds an **ImageButton** using the item’s texture  
 
----
-
 ### CatalogService
 Holds the list of `CatalogEntry`s.  
 - `get(entry)` returns the same instance if present  
 - `list()` iterates  
-
----
 
 ### InventoryOperations
 Stacking/Insert logic:  
@@ -41,12 +33,8 @@ Errors returned include:
 - **INVALID_ITEM**  
 - **UNEXPECTED**
 
----
-
 ### ShopManager
 Purchase flow: validate → check funds → spawn → add/stack → debit → emit events.
-
----
 
 ### ShopScreenDisplay
 Models the shop UI with grid of items, **Close Shop** button centered, and balance bottom-right.  
@@ -55,12 +43,8 @@ Subscribes to player `updateProcessor` to keep the balance label in sync.
 - `show()` / `hide()` also pause/unpause the game via `ServiceLocator.getTimeSource().setPaused(...)`.  
 - Shows error dialog when `purchaseFailed` fires.  
 
----
-
 ### ShopInteractComponent
 Press `0` → finds nearest entity with `ShopManager` (within range) and triggers its interact event, which `ShopScreenDisplay` listens to.  
-
----
 
 ### ShopFactory Example
 ```java
@@ -71,6 +55,8 @@ Entity shop = new Entity()
   .addComponent(manager)                     // ShopManager
   .addComponent(new ShopScreenDisplay(area, manager));
 shop.create();
+```
+
 ## Events
 - From Inventory: "add item", "remove item", "updateProcessor".
 - From Shop/Ops: "stack updated", "consumed", "purchaseSucceeded", "purchaseFailed", "currencyAnimation".
