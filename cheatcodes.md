@@ -32,11 +32,11 @@ This ensures cheats integrate cleanly with other gameplay systems such as Combat
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
 
 ## Example
-<img width="1920" height="1200" alt="Screenshot 2025-09-16 at 5 12 26 PM" src="https://github.com/user-attachments/assets/4b977538-a39e-4a5c-ab53-1e77e1a01749" />
-<img width="1920" height="1200" alt="Screenshot 2025-09-16 at 5 12 45 PM" src="https://github.com/user-attachments/assets/ba0fa0a7-7c97-499c-8b77-ac184eda0e1b" />
+<img width="1000" height="1200" alt="Screenshot 2025-09-16 at 5 12 26 PM" src="https://github.com/user-attachments/assets/4b977538-a39e-4a5c-ab53-1e77e1a01749" />
+<img width="1000" height="1200" alt="Screenshot 2025-09-16 at 5 12 45 PM" src="https://github.com/user-attachments/assets/ba0fa0a7-7c97-499c-8b77-ac184eda0e1b" />
 
 ## UML
-<img width="5696" height="4976" alt="CheatCodes" src="https://github.com/user-attachments/assets/ce2345f2-54f9-4b04-88a5-26588bce0fe0" />
+<img width="1000" height="4976" alt="CheatCodes" src="https://github.com/user-attachments/assets/ce2345f2-54f9-4b04-88a5-26588bce0fe0" />
 
 
 ## Implementation
