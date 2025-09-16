@@ -31,7 +31,8 @@ Errors returned include:
 - **UNEXPECTED**
 
 ### ShopManager
-Purchase flow: validate → check funds → spawn → add/stack → debit → emit events.
+Validates purchases (checks funds, availability, stack limits) 
+and handles transactions (charges the player, updates inventory).
 
 ### ShopScreenDisplay
 Models the shop UI with grid of items, **Close Shop** button centered, and balance bottom-right.  
