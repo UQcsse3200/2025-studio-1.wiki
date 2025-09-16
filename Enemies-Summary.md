@@ -1,4 +1,4 @@
-The main goal of the enemies in this game is to attack and take down the player. Different types of enemies will accomplish this is in different ways (See enemy types below). The player defeats the enemies by attacking and bringing the enemy's health down to zero. The enemies spawn in waves which is explained more on the [Enemy Waves page]().
+The main goal of the enemies in this game is to attack and take down the player. Different types of enemies will accomplish this is in different ways (See enemy types below). The player defeats the enemies by attacking and bringing the enemy's health down to zero. The enemies spawn in waves which is explained more on the [Enemy Waves page](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning).
 
 ## Enemy Types
 ### GhostGPTs
