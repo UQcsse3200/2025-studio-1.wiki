@@ -14,8 +14,6 @@
 - `getItemName()`  
 - Record fields correctly echo constructor values  
 
----
-
 ## InventoryOperationsTest
 
 ### addOrStack(...)
@@ -29,8 +27,6 @@
 ### Failure Codes
 - Invalid inputs (`null`s, non-positive amount/maxStack)  
 - Missing `ItemComponent`  
-
----
 
 ## ShopManagerTest
 
@@ -49,21 +45,19 @@
 ### Error Mapping
 - Ensures error codes from `InventoryOperations` map correctly via `PurchaseError.fromCode(...)`  
 
----
-
 ## ShopScreenDisplayTest (Basic)
 
 - `show()` pauses the game  
 - `hide()` unpauses  
 - UI layout deliberately out of scope (see separate UI tests)  
 
----
-
 ## ShopInteractComponentTest (Basic)
 
 - Pressing `0` triggers interact on nearest `ShopManager` within range  
 - Ignores non-zero keys  
 - Returns `false` when nothing is in range  
+
+---
 
 ## Not Covered
 PurchaseError: Pure enum + integer codes. There’s no logic beyond constants. We already assert specific failure modes in ShopManager/InventoryOperations tests, which indirectly verify we’re using the right enum values.
