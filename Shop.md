@@ -4,20 +4,6 @@
 
 ## Core Components
 
-### InventoryComponent
-Stores 5 item slots + processor (currency).  
-Emits `"add item"`, `"remove item"`, `"updateProcessor"`.
-
-### CatalogEntry
-Record describing a purchasable item: `(item Entity, price, enabled, maxStack, bundleQuantity)`.  
-- `getItemName()` → reads `ItemComponent.name`  
-- `getIconActor(Skin)` → builds an **ImageButton** using the item’s texture  
-
-### CatalogService
-Holds the list of `CatalogEntry`.  
-- `get(entry)` returns the same instance if present  
-- `list()` iterates  
-
 ### InventoryOperations
 Returns slot index on success, or a negative error code that maps to `PurchaseError` 
 (via `PurchaseError.fromCode()`).  
@@ -28,7 +14,11 @@ Errors returned include:
 - **UNEXPECTED**
 
 Stacking/Insert logic:  
-- `addOrStack(inventory, itemEntity, amount, maxStack)`  
+- `addOrStack(inventory, itemEntity, amount, maxStack)` 
+
+### InventoryComponent
+Stores 5 item slots + processor (currency).  
+Emits `"add item"`, `"remove item"`, `"updateProcessor"`.
 
 ### ShopManager
 Validates purchases (checks funds, availability, stack limits) 
@@ -45,6 +35,16 @@ via `ServiceLocator.getTimeSource().setPaused(...)`.
 ### ShopInteractComponent
 Press `0` → finds nearest entity with `ShopManager` (within range) and triggers its interact event, 
 which `ShopScreenDisplay` listens to.  
+
+### CatalogEntry
+Record describing a purchasable item: `(item Entity, price, enabled, maxStack, bundleQuantity)`.  
+- `getItemName()` → reads `ItemComponent.name`  
+- `getIconActor(Skin)` → builds an **ImageButton** using the item’s texture  
+
+### CatalogService
+Holds the list of `CatalogEntry`.  
+- `get(entry)` returns the same instance if present  
+- `list()` iterates  
 
 ### ShopFactory Example
 ```java
