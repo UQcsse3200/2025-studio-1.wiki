@@ -1,6 +1,6 @@
 # Attachments
 The attachments feature allows the user to buy attachments for their weapon which allows for upgrade not necessarily relating to its stats, but rather function. The following attachments have been created and can be bought in the shop:
-- Laser Sight: Casts a laser from the gun to the mouse, allowing for easier visual when aiming
+- Laser Sight: Casts a laser from the gun to the mouse, allowing for easier visual when aiming. Note that in the future, laser sights go to where the person is looking using Mark Zuckerberg's latest Meta Brain Implant technology!
 - Bullet Enhancements: instead of shooting a green orb, the gun can now shoot water. Since the enemy is AI, it deals triple damage.
 
 ## Implementation
