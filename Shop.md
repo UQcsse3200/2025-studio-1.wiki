@@ -54,7 +54,7 @@ shop.create();
 ---
 
 ## Testing
-See **link**
+See **[Shop Testing](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-Testing)**
 
 
 ## Events
