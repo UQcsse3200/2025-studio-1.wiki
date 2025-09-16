@@ -13,6 +13,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
 * Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
 * Deals damage of 20 points of health initially which is increased to 30 points when its health is below 20 points. DeepSpin itself has a health of 50 points.
+* Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 ### GhostGPT
 <img width="1000" height="1000" alt="BigGhostGPT" src="https://github.com/user-attachments/assets/ddd1eb3e-239c-44f5-9a46-a790d62da72a" />
@@ -25,6 +26,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
 * Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
 * Deals damage of 20 points of health initially which is increased to 30 points when its health is below 20 points. GhostGPT itself has 100 points of health.
+* Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Vroomba
 <img width="1000" height="1000" alt="VroombaV1" src="https://github.com/user-attachments/assets/2b62856c-6927-455f-8103-75e39379dbe9" />
@@ -48,6 +50,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
 * Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
 * Deals damage of 10 points of health initially which is increased to 20 points when its health is below 20 points. GrokDroid itself has a health of 100 points.
+* Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Turret 
 <img width="1000" height="1000" alt="BigTurret" src="https://github.com/user-attachments/assets/91789fae-2a63-453e-aa49-70ad660f51ce" />
