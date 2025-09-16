@@ -39,29 +39,36 @@ public Entity createEnemy() {
 ```
 
 ## Combat Stats
-The combat stats of the enemy are stored by the [CombatStatsComponent](https://github.com/UQcsse3200/2025-studio-1/wiki/CombatStatComponent) class which extends the `Component` class mentioned above. The stats that an enemy has are the following:
+The health stats of the enemy are stored by the [CombatStatsComponent](https://github.com/UQcsse3200/2025-studio-1/wiki/CombatStatsComponent) class which extends the `Component` class mentioned above. The stats that an enemy has are the following:
 
 | Stat | Explanation |
 |------|-------------|
 |`(int) health`| The health points of the enemy. 100 is the default value of a base enemy. |
 |`(int) maxHealth`| The maximum health an enemy can have. |
-|`(int) baseAttack`| The minimum attack damage that an enemy does. 10 is the default values of a base enemy. |
 |`(int) thresholdForBuff`| The minimum health that an enemy needs to reach to gain a buff. |
+
+The damage stats of the enemy are stored by the [WeaponsStatsComponent](../blob/main/source/core/src/main/com/csse3200/game/components/WeaponsStatsComponent.java) class which extends the `Component` class mentioned above. The damage stats that an enemy has are the following:
+
+| Stat | Explanation |
+|------|-------------|
+|`(int) baseAttack`| The minimum attack damage that an enemy does. 10 is the default values of a base enemy. |
 
 ### Assigning stats
 The stats of an enemy can be set in the following manner:
 ```java
 public Entity createEnemy() {
-  CombatStatsComponent stats = new CombatStatsComponent(config.health, config.baseAttack);
+  CombatStatsComponent healthStats = new CombatStatsComponent(config.health);
+  WeaponsStatsComponent weaponStats = new WeaponStatsComponent(config.baseAttack);
   
   return new Entity()
-    .addComponent(stats);
+    .addComponent(healthStats);
+    .addComponent(weaponStats);
 }
 ```
 The `config.health` needs to be replaced with the health that the enemy should have and the `config.baseAttack` should be replaced by the baseAttack that the enemy should have. At the moment the `maxHealth` stat has not been used for anything and hence does not need to be passed while creation and the `thresholdForBuff` is set to be 20.
 
-## Attack
-There are two kinds of attack that an enemy can have, projectile and melee attacks. 
+## Attack modes
+There are two kinds of attack modes that an enemy can have, projectile and melee attacks. 
 
 | Attack Logic | Explanation |
 |--------------|-------------|
@@ -98,14 +105,16 @@ At the moment the enemy can have more components. These are:
 * [Health Bar](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Health-Bar)
 
 # Current Enemy Types
-## GhostGPT
-The base enemy, it is a slow moving enemy which speeds up when it sees the player. It uses the "ghostGPT" [texture](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-art#ghostgpt) and [config](../blob/main/source/core/assets/configs/NPCs.json). As seen in the config, the inital health of this enemy is 100 and its base attack is 10. Its attack type is only close range, melee attacks. It pushes the player back upon contact (knockback effect) by 1.5f. It also has an attack buff, that is its attack increases by 10 when it reaches a health less than or equal to 20. 
+This is described in detail on the [Enemies Summary and Art](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art) wiki page. 
 
-# Creating Enemies
-The following way can be used to create an enemy and spawn them on the map:
+# Creating and Spawning Enemies
+The following way can be used to create an enemy on the map:
 ```java
-ForestGameArea.spawnGhostGPT();
+NPCFactory.createGhostGPT();
 ```
-At the moment using the function above from the [ForestGameArea](../blob/main/source/core/src/main/com/csse3200/game/areas/ForestGameArea.java) class, will spawn 4 enemies on the map. To change the number of enemies that needs to be spawned on the map, the `private static final int NUM_GHOST_GPTS = 4;` on line 25 needs to be changed to the required number. 
 
-Waves will be implemented next sprint.
+And they can be spawned on the map as follows:
+```java
+GameArea.spawnEnemies();
+```
+At the moment using the function above from the [GameArea](../blob/main/source/core/src/main/com/csse3200/game/areas/GameArea.java) class, will spawn the number of enemies for that given floor which is described [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning).
