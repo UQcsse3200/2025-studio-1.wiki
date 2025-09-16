@@ -1,5 +1,6 @@
 # Overview
 For boss2, we added the AttackProtectionDisplay.
+
 For boss1, we added the cocoon phase when the boss-1 health is 30%.
 # Introduction
 AttackProtectionDisplay:
