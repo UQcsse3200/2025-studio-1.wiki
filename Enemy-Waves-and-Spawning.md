@@ -11,7 +11,7 @@ Once the `waves` command has been entered, enemies will now spawn on the map. Th
 
 ## Wave Composition and Cycles
 ### Floor 1
-There will be 4 [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at the top of room with [turret]() spawning on the floor of the current room. All of these enemies will have their base stats as described in the [config](../blob/main/source/core/assets/configs/NPCs.json) file. 
+There will be 4 [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at the top of room with [turret](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#turret) spawning on the floor of the current room. All of these enemies will have their base stats as described in the [config](../blob/main/source/core/assets/configs/NPCs.json) file. 
 
 ### Floor 2
 There will be 2 [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at _ and two [Vroomba](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#vroomba) enemies spawning at _. All of these enemies will have a scaling factor of 1.4f applied to their base stats. 
