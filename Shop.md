@@ -14,14 +14,11 @@ Record describing a purchasable item: `(item Entity, price, enabled, maxStack, b
 - `getIconActor(Skin)` → builds an **ImageButton** using the item’s texture  
 
 ### CatalogService
-Holds the list of `CatalogEntry`s.  
+Holds the list of `CatalogEntry`.  
 - `get(entry)` returns the same instance if present  
 - `list()` iterates  
 
 ### InventoryOperations
-Stacking/Insert logic:  
-- `addOrStack(inventory, itemEntity, amount, maxStack)`  
-
 Returns slot index on success, or a negative error code that maps to `PurchaseError` 
 (via `PurchaseError.fromCode()`).  
 Errors returned include:  
@@ -30,12 +27,15 @@ Errors returned include:
 - **INVALID_ITEM**  
 - **UNEXPECTED**
 
+Stacking/Insert logic:  
+- `addOrStack(inventory, itemEntity, amount, maxStack)`  
+
 ### ShopManager
 Validates purchases (checks funds, availability, stack limits) 
 and handles transactions (charges the player, updates inventory).
 
 ### ShopScreenDisplay
-Models the shop UI with grid of items, **Close Shop** button centered, and balance bottom-right.  
+Models the shop UI with a grid of items, **Close Shop** button centred, and balance bottom-right.  
 Subscribes to player `updateProcessor` to keep the balance label in sync.  
 
 - `show()` / `hide()` also pause/unpause the game 
@@ -56,6 +56,8 @@ Entity shop = new Entity()
   .addComponent(new ShopScreenDisplay(area, manager));
 shop.create();
 ```
+
+[Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)
 
 ## Events
 - From Inventory: "add item", "remove item", "updateProcessor".
@@ -81,4 +83,3 @@ ServiceLocator.getEntityService().register(shop);
 2. Wrap it in CatalogEntry(item, price, enabled, maxStack, bundleQuantity).
 3. Add to CatalogService’s list.
 
-[Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)
