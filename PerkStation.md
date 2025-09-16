@@ -3,7 +3,7 @@ Perk stations are entities that apply permanent upgrades to the player. This is 
 
 There are currently 2 types of perk stations:
 - Health perk station: Doubles the health of the character (from 100 -> 200)
-- Speed perk station: Doubles the speed of the character.
+- Speed perk station: Increases the speed of the character.
 
 ## Assests
 ### Health Bench (asset from [here](https://www.vecteezy.com/vector-art/35132420-pixel-art-illustration-work-desk-pixelated-work-desk-home-office-work-desk-pixelated-for-the-pixel-art-game-and-icon-for-website-and-video-game-old-school-retro) and [here](https://www.freepik.com/free-vector/flat-design-pixel-art-element-collection_38680436.htm#fromView=keyword&page=1&position=2&uuid=61f40b58-e19d-4509-9349-ff7f08554bef&query=Pixel+knife))
