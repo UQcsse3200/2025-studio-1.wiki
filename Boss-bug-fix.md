@@ -12,6 +12,7 @@ This task fixes several issues in the Boss system in sprint 1. which is no inter
 #### TouchAttackComponent.java give the player attack due to we have a ground boss, which have a collision damage
 
 ## Example
+```java
 Entity robot = new Entity()
                 .addComponent(new PhysicsComponent())
                 .addComponent(new PhysicsMovementComponent(moveSpeed))
@@ -23,6 +24,7 @@ Entity robot = new Entity()
                 .addComponent(new WeaponsStatsComponent(5))
                 .addComponent(new BossStatusDisplay("Boss_1"))
                 .addComponent(new BossDeathComponent())
+```
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/28f175d0-c5d5-4d32-a979-adb11014b4b9" />
 
 
