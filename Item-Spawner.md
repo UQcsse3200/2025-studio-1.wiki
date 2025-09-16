@@ -154,6 +154,6 @@ We tested the system in two ways:
 * Respawns slightly below player for visibility.
 * Focus resets.
 
-# UML
+
 
 
