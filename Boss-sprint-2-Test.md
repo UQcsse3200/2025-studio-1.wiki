@@ -1,6 +1,10 @@
 # Overview
 ## objective: 
+In the boss fix bug, some bug fix is using some Components which has been tested before like the TouchAttackComnponent，so at this time, we do the visble test whether the code good. new component added will be use the Junit test.
+In boss stage and the boss improvement, 
 Verify the correctness and stability of boss-related core components and AI behaviors in this iteration.
+
+
 ## Test list:
 * Damage Reduction (DamageReductionComponent)
 
