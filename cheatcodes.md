@@ -37,7 +37,7 @@ Cheats integrate with existing gameplay via small, focused components and events
 <img width="500" height="400" alt="Screenshot 2025-09-16 at 5 12 45 PM" src="https://github.com/user-attachments/assets/ba0fa0a7-7c97-499c-8b77-ac184eda0e1b" />
 
 ## UML
-<img width="1000" height="4976" alt="CheatCodes" src="https://github.com/user-attachments/assets/ce2345f2-54f9-4b04-88a5-26588bce0fe0" />
+<img width="1000" height="600" alt="CheatCodes" src="https://github.com/user-attachments/assets/ce2345f2-54f9-4b04-88a5-26588bce0fe0" />
 
 
 ## Implementation
