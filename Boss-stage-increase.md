@@ -113,19 +113,6 @@ F. Performance/Idempotence
 G. Resource flags
 * ARC dispose flag preserved
   * When ARC is created by switcher, setDisposeAtlas(false) is called.
-## Suggested Test Method Names
-* swap_createsArcDisablesTrcAndPreservesScale_onFirstTrigger()
-* swap_usesExistingArc_doesNotCreateAnotherArc()
-* apply_skipsWhenAnimationMissing()
-* create_handlesNullAtlas_gracefulNoCrash() (or document limitation)
-* phases_sortingStillTriggersCorrectPhase_whenAddedOutOfOrder()
-* threshold_exactBoundary_triggers()
-* threshold_duplicate_noMultipleTriggers()
-* health_increase_noReverseTransitions()
-* ratio_maxHealthZero_treatedAsFull_noTriggers()
-* create_spawningWellBelowAllThresholds_triggersDeepestPhaseOnly()
-* update_idempotentWithinPhase_noExtraStarts()
-* arc_created_setsDisposeAtlasFalse()
 ## Pass/Fail Criteria
 * Pass: Expected animation(s) started exactly once, correct components toggled, no unexpected starts, and no crashes under edge mocks.
 * Fail: Any missing/extra startAnimation, ARC/TRC not toggled as specified, scale not preserved, or unhandled exception from atlas/animation lookup.
