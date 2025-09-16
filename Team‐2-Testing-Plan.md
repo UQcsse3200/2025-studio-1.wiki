@@ -9,3 +9,12 @@ There have been tests implemented for other features that the enemy has such as 
 For the animation additions, the team visually checked the animations during the game so as to test if they were working or not. This is because it is not possible to check these through JUnit testing. 
 
 There have been thorough in game debugging sessions as well which had resulted in a quite a few bugs which were then immediately fixed, examples being, the game crashing when going to the next room with enemies alive or after defeating all enemies, or the kill enemy button crashing the game. Logger statements are also present at all critical points throughout the code to ensure that the intended branch is being accessed during execution. 
+
+### EnemyHealthDisplayTest explanation
+```java
+private Drawable makeColorDrawable(Color color)
+private ProgressBar.ProgressBarStyle makeBarStyle(Color fill, float barHeight)
+```
+The private methods in EnemyHealthDisplay component above aren’t directly covered in tests because they’re tied to LibGDX graphics and require an OpenGL context, which is really hard to run in normal unit tests.
+
+To get around this, we overrode the create() method in our test to mock the `healthBar` instead of creating a real one. This way we can still test the main logic of `EnemyHealthDisplay `(like `update()` and `dispose()`) without needing actual graphics. That’s why the tests don’t reach 100% code coverage.
