@@ -21,9 +21,11 @@ Ranged damage enemy with 59hp 10 atk
 <img width="1000" height="1000" alt="DroidV1" src="https://github.com/user-attachments/assets/03462933-d151-4c66-8e30-bcafecb34996" />
 Ranged damage enemy with 50hp 20 atk
 
-# Turret
+# Turret 
 <img width="100" height="100" alt="Turret" src="https://github.com/user-attachments/assets/a4b2fc99-0799-41a6-b016-edd6683afa5b" />
 A stationary enemy that can attack in a straight line with 100 hp 10 atk
+
+
 ### Notes
 Inspiration
 https://www.mariowiki.com/Goomba
