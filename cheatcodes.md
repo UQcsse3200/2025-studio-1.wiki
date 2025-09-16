@@ -1,11 +1,12 @@
 # Cheatcodes
 ## Overview
+The Cheat Code System lets testers/tutors/devs quickly reach specific game states for demos and debugging. Players press F1 to open the terminal, type a command (e.g., damageMultiplier on), then press Enter to apply.
+Cheats integrate with existing gameplay via small, focused components and events, keeping production code clean and testable.
 
-
-The **Cheat Code System** extends the in-game terminal to support special developer/debug commands. Players (or testers) can open the terminal with F1, type a predefined command, and press Enter to activate the effect.
-
-Cheat codes reuse the existing terminal input system and follow standard design patterns (Command, Strategy, Observer, Template Method).
-This ensures cheats integrate cleanly with other gameplay systems such as Combat, Inventory, and UI.
+##Goal 
+- Speed up testing (skip grindy steps).
+- Validate combat & UI quickly.
+- Provide consistent, scriptable hooks for demos.
 
 ## Controls
 - **F1** → Toggle terminal open/close
@@ -32,8 +33,8 @@ This ensures cheats integrate cleanly with other gameplay systems such as Combat
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
 
 ## Example
-<img width="1000" height="1200" alt="Screenshot 2025-09-16 at 5 12 26 PM" src="https://github.com/user-attachments/assets/4b977538-a39e-4a5c-ab53-1e77e1a01749" />
-<img width="1000" height="1200" alt="Screenshot 2025-09-16 at 5 12 45 PM" src="https://github.com/user-attachments/assets/ba0fa0a7-7c97-499c-8b77-ac184eda0e1b" />
+<img width="500" height="400" alt="Screenshot 2025-09-16 at 5 12 26 PM" src="https://github.com/user-attachments/assets/4b977538-a39e-4a5c-ab53-1e77e1a01749" />
+<img width="500" height="400" alt="Screenshot 2025-09-16 at 5 12 45 PM" src="https://github.com/user-attachments/assets/ba0fa0a7-7c97-499c-8b77-ac184eda0e1b" />
 
 ## UML
 <img width="1000" height="4976" alt="CheatCodes" src="https://github.com/user-attachments/assets/ce2345f2-54f9-4b04-88a5-26588bce0fe0" />
