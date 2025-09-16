@@ -3,10 +3,11 @@ This page details all background sprites used within the game alongside explanat
 # Sprites
 The following are the backgrounds able to be used in the game right now.
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/SpawnWiki.png" />
-Spawn
+Spawn - 
 _Credit: Made by @Quafan_
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/ShippingWiki.png" />
-
+Shipping -
+_Credit: Made by @Quafan_
 
 
 # How To Use
