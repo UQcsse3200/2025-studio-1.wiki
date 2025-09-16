@@ -16,7 +16,8 @@ Verify the correctness and stability of boss-related core components and AI beha
 
 * Robustness (Boss2HealthPhaseSwitcherComponent)
 
-* defensive behavior correct (BossDeathComponent)
+* Behavior correct (BossDeathComponent)
+
 ## Testing framework: 
 JUnit, Mockito, built-in GameExtension, ServiceLocator, physics/rendering/time service stubs.
 
@@ -63,3 +64,16 @@ branch: boss-fix
 
 ## BossDeathComponent
 * **constructor_clampsInvalidParams_andStillSafeWithoutAtlas:** Correct defensive behavior of BossDeathComponent when no explosion texture/atlas is loaded.
+
+## AttackProtectionComponent
+* **triggersNoDamageAfterLimitHits_andBlocksDamage:** After three consecutive real health losses, AttackProtectionComponent triggers damage reduction, and DamageReductionComponent becomes active; call takeDamage(50) within the damage reduction window, and health no longer decreases.
+
+* **healOrSameHealthDoesNotCountAsHit:** Added or unchanged blood volume does not count towards the combo; only a strict drop counts. When a second real blood loss occurs, the damage immunity is activated.
+
+## BossStageComponent
+* **stage2_enablesCharge_disablesBlackhole:** Reduce the boss's health from 100 to 50 (entering the second stage). Expected: turn off the black hole (blackhole.attack=false) and turn on the charge (charge.crash=true).
+
+* **stage3_disablesFireball_enablesMissile_disablesCharge:** First reach 50 to enter the second stage, then drop to 30 (enter the third stage), expectation: turn off fireball, turn off black hole, turn on missile (missile.attack=true), turn off charge (charge.attack=false)
+
+## MIssueComponent
+* **disabled_timerNotAdvance_noSpawn:** When the Missile component is set to attack=false, the timer does not advance (timer==0) and no missiles are spawned (actives is empty) after calling update().
