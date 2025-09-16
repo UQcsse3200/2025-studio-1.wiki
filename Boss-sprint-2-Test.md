@@ -12,6 +12,11 @@ Verify the correctness and stability of boss-related core components and AI beha
 
 * Fury Enhancement (BossFuryTask)
 
+* AttackDisabled and cancelprep (BossChargeSkillComponent)
+
+* Robustness (Boss2HealthPhaseSwitcherComponent)
+
+* defensive behavior correct (BossDeathComponent)
 ## Testing framework: 
 JUnit, Mockito, built-in GameExtension, ServiceLocator, physics/rendering/time service stubs.
 
@@ -46,3 +51,15 @@ branch: boss-fix
 
 * **doesNotTrigger_WhenAboveThreshold:** Not triggered when above the threshold
 
+## BossChargeSkillComponent
+* **update_doesNothing_whenAttackDisabled:** When attack == false, the boss will not charge
+
+* **prep_isCancelled_whenCrashBecomesFalse:** Let the boss enter PREP first, then set crash to false and advance time to verify that it cancels the charge, returns to PATROL, and triggers the boss2:patrol event
+
+## Boss2HealthPhaseSwitcherComponent
+* **update_withNoArc_doesNotCrash:** When there is no animation component, update() will not report an error.
+
+* **update_withStatsOnly_emitsNoPhaseEvents:** When there is only health and no animation, health reduction will not trigger phase events.
+
+## BossDeathComponent
+* **constructor_clampsInvalidParams_andStillSafeWithoutAtlas:** Correct defensive behavior of BossDeathComponent when no explosion texture/atlas is loaded.
