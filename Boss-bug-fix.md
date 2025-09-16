@@ -29,8 +29,16 @@ Entity robot = new Entity()
 
 ## Damage Pipeline
 
-#### TouchAttackComponent / ranged projectile → CombatStatsComponent.takeDamage → DamageReductionComponent.apply → setHe
+#### On collision, TouchAttackComponent reads the attacker’s damage and calls the target’s CombatStatsComponent.takeDamage; setHealth then updates HP and emits updateHealth/death events, which drive UI updates and death/reward handling for player feedback.
 
+## Boss death explosion flow
+
+#### Death event received: BossDeathComponent listens for the entity’s "death" event.
+#### Asset check: Verifies images/boss_explosion.atlas is loaded; if not, skips the effect safely.
+#### Spawn FX entity: Creates a temporary effect Entity with an AnimationRenderComponent, adds a one-shot (PlayMode.NORMAL) explosion animation, scales if needed.
+#### Register & play: Registers the FX entity with EntityService and starts the explosion animation.
+#### dispose boss: Immediately disables boss rendering; schedules a safe dispose via Gdx.app.postRunnable.
+Self-cleanup: OneShotDisposeComponent waits for the animation to finish, then schedules disposal of the FX entity (also via postRunnable).
 
 
 
