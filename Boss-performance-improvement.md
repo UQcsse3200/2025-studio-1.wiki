@@ -18,11 +18,17 @@ Cocoon Count: 3 cocoons spawn at fixed positions.
 Exit Condition: All cocoons must be destroyed.
 
 **Boss1 Cocoon Flow**
+
 1.Boss health drops to 30%.
+
 2.3 cocoons spawn at predetermined positions.
+
 3.Boss becomes invulnerable (100% damage reduction).
+
 4.Player destroys cocoons one by one.
+
 5.Each cocoon destruction updates Boss defense in real-time.
+
 6.Last cocoon destroyed → Boss becomes vulnerable again.
 
 **Code Logic**
