@@ -9,7 +9,7 @@ The Item Pickup feature lets the player acquire nearby items and manage them thr
 * 1–5 – Focus hotbar slot 1–5 (left→right)
 * R – Drop the currently focused slot (no effect if empty / no focus)
 ### UML 
-<img width="1200" height="1600 alt="ItemPickUpComponent" src="https://github.com/user-attachments/assets/413f176e-c3e7-432e-a9fb-04b3da571476" />
+<img width="1200" height="1600" alt="ItemPickUpComponent" src="https://github.com/user-attachments/assets/413f176e-c3e7-432e-a9fb-04b3da571476" />
 
 
 ### Pictures of Functionality
