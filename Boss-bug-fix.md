@@ -26,6 +26,10 @@ Entity robot = new Entity()
                 .addComponent(new BossDeathComponent())
 ```
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/28f175d0-c5d5-4d32-a979-adb11014b4b9" />
+## Architecture / Event Flow
+####  takeDamage → reduceIncomingDamage → setHealth → updateHealth / death, plus any UI listeners).
+## Damage Pipeline
+#### TouchAttackComponent / ranged projectile → CombatStatsComponent.takeDamage → DamageReductionComponent.apply → setHe
 
 
 
