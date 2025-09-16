@@ -1,4 +1,4 @@
-# GameArea System Architecture Wiki
+# GameArea System Architecture
 
 ---
 
