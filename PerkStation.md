@@ -13,4 +13,4 @@ There are currently 2 types of perk stations:
 The following sequence diagrams show the series of calls made when the player interacts with a bench:
 ### Health Bench:
 
-<img width="874" height="541" alt="healthBenchSeq drawio" src="https://github.com/user-attachments/assets/d67c0073-b82e-407c-942b-a93e9ed66ef9" />
+<img width="700" height="400" alt="healthBenchSeq" src="https://github.com/user-attachments/assets/0dd8676e-2b59-4041-ae04-7b629f9b9601" />
