@@ -18,7 +18,7 @@ Boss3 transitions through three main phases based on its current health ratio (c
 * Animation: phase3
 
 Each phase corresponds to a different animation in the boss3_phase2.atlas file.
-<img width="1536" height="1024" alt="34dbb648-d2ba-4f0c-92e6-eefa3c361023 copy" src="https://github.com/user-attachments/assets/556441eb-34ce-4e83-9471-bac47efca7d7" />
+<img width="1000" height="600" alt="34dbb648-d2ba-4f0c-92e6-eefa3c361023 copy" src="https://github.com/user-attachments/assets/556441eb-34ce-4e83-9471-bac47efca7d7" />
 
 
 # Test plan
