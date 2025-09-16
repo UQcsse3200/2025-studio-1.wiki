@@ -7,15 +7,15 @@
 ### InventoryComponent
 Stores 5 item slots + processor (currency).  
 Emits `"add item"`, `"remove item"`, `"updateProcessor"`.
-
+--
 ### ItemComponent / EntityComponent
 Holds count, texture, name, type, id.
-
+--
 ### CatalogEntry
 Record describing a purchasable item: `(item Entity, price, enabled, maxStack, bundleQuantity)`.  
 - `getItemName()` → reads `ItemComponent.name`  
 - `getIconActor(Skin)` → builds an **ImageButton** using the item’s texture  
-
+--
 ### CatalogService
 Holds the list of `CatalogEntry`s.  
 - `get(entry)` returns the same instance if present  
@@ -24,9 +24,9 @@ Holds the list of `CatalogEntry`s.
 ### InventoryOperations
 Stacking/Insert logic:  
 - `addOrStack(inventory, itemEntity, amount, maxStack)`  
-
-Returns slot index on success, or a negative error code that maps to `PurchaseError` (via `PurchaseError.fromCode()`).  
-
+--
+Returns slot index on success, or a negative error code that maps to `PurchaseError` 
+(via `PurchaseError.fromCode()`).  
 Errors returned include:  
 - **LIMIT_REACHED**  
 - **INVENTORY_FULL**  
