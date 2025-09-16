@@ -2,9 +2,12 @@
 This page details all background sprites used within the game alongside explanations on how to add new backgrounds and apply them to any given game area.
 # Sprites
 The following are the backgrounds able to be used in the game right now.
-<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/source/core/assets/images/Spawn.png" />
-
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/SpawnWiki.png" />
+Spawn
 _Credit: Made by @Quafan_
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/ShippingWiki.png" />
+
+
 
 # How To Use
 The following section will show you how to easily add new backgrounds to TerrainFactory.java for use in Game Areas.
