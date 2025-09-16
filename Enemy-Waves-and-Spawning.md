@@ -14,18 +14,22 @@ Once the `waves` command has been entered, enemies will now spawn on the map. Th
 There will be 4 [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at the top of room with [turret](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#turret) spawning on the floor of the current room. All of these enemies will have their base stats as described in the [config](../blob/main/source/core/assets/configs/NPCs.json) file. 
 
 ### Floor 2
-There will be 2 [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at _ and two [Vroomba](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#vroomba) enemies spawning at _. All of these enemies will have a scaling factor of 1.4f applied to their base stats. 
+There will be 1 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemy spawning at the top right platform and two [Vroomba](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#vroomba) enemies spawning at the bottom platform and the left platform. All of these enemies will have a scaling factor of 1.4f applied to their base stats.
 
 ### Floor 3
-There will be 1 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemy spawning at _ and two [Vroomba](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#vroomba) enemies spawning at _. All of these enemies will have a scaling factor of 2.25f applied to their base stats.
+There will be 2 [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at the top of the room and two [Vroomba](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#vroomba) enemies spawning on the floor of the room. All of these enemies will have a scaling factor of 2.25f applied to their base stats.
 
 ### Floor 4
-There will be 2 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemy spawning at _ and two [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at _. All of these enemies will have a scaling factor of 3.3f applied to their base stats.
+There will be 2 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemies, one spawning on the top right platform and another on the floor and two [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at the top of the room. All of these enemies will have a scaling factor of 3.3f applied to their base stats.
 
 ### Floor 5
-There will be 1 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemy spawning at _, 1 [Vroomba](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#vroomba) enemy spawning at _ and two [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at _. All of these enemies will have a scaling factor of 4.55f applied to their base stats. 
+There will be 1 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemy spawning on the top left platform, 1 [Vroomba](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#vroomba) enemy spawning on the middle platform and two [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at the top of the room. All of these enemies will have a scaling factor of 4.55f applied to their base stats. 
 
-### More floor to be designed soon.
+### Floor 6
+There will be 2 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemies spawning on the floor at the right side of the room and 2 [GrokDroid](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#grokdroid) enemies spawning at the top of the room. All of these enemies will have a scaling factor of 6.75f applied to their base stats. For the second wave, the enemies will spawn at the same spots but with a scaling factor of 7.5f applied to their base stats.
+
+### Floor 7 and above
+There will be 3 [GhostGPT](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#ghostgpt) enemies, two of which will spawn on the floor, one on the right side of the room and another on the left, the last one spawning near the door at the top right platform and 2 [GrokDroid](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#grokdroid) enemies spawning at the top of the room. All of these enemies will have a scaling factor of (1 + (0.4f * floor number - 1)) * (1 + 0.25f * total waves so far)f applied to their base stats. The second wave will have enemies spawning in the same locations but with a different scaling factor which is given by the formula stated before.
 
 ## Spawning
 The spawning logic for the above waves are contained within the [GameArea](../blob/main/source/core/src/main/com/csse3200/game/areas/GameArea.java) class as the following methods:
