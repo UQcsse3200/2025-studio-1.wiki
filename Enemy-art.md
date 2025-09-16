@@ -15,12 +15,15 @@ Contact damage dealing enemy with 50hp 10 atk no knockback
 
 # GrokDroid
 <img width="1000" height="1000" alt="IrobotV1" src="https://github.com/user-attachments/assets/92c2bb0d-7abe-41b4-aa22-ee1600c981cc" />
-Ranged damage enemy with 50hp 10 atk 0.5 attack/sec
+Ranged damage enemy with 59hp 10 atk 
 
 # Deepspin
 <img width="1000" height="1000" alt="DroidV1" src="https://github.com/user-attachments/assets/03462933-d151-4c66-8e30-bcafecb34996" />
-Ranged damage enemy with 50hp 20 atk 1 attack/sec
+Ranged damage enemy with 50hp 20 atk
 
+# Turret
+<img width="100" height="100" alt="Turret" src="https://github.com/user-attachments/assets/a4b2fc99-0799-41a6-b016-edd6683afa5b" />
+A stationary enemy that can attack in a straight line with 100 hp 10 atk
 ### Notes
 Inspiration
 https://www.mariowiki.com/Goomba
