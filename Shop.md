@@ -25,12 +25,7 @@ Validates purchases (checks funds, availability, stack limits)
 and handles transactions (charges the player, updates inventory).
 
 ### ShopScreenDisplay
-Models the shop UI with a grid of items, **Close Shop** button centred, and balance bottom-right.  
-Subscribes to player `updateProcessor` to keep the balance label in sync.  
-
-- `show()` / `hide()` also pause/unpause the game 
-via `ServiceLocator.getTimeSource().setPaused(...)`.  
-- Shows error dialog when `purchaseFailed` fires.  
+See **[Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)**
 
 ### ShopInteractComponent
 Press `0` → finds nearest entity with `ShopManager` (within range) and triggers its interact event, 
@@ -57,9 +52,6 @@ Entity shop = new Entity()
 shop.create();
 ```
 ---
-
-## Shop UI
-See **[Shop UI](https://github.com/UQcsse3200/2025-studio-1/wiki/Shop-UI)**
 
 ## Testing
 See **link**
