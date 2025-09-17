@@ -14,6 +14,10 @@ on the left and traversing to their right to the next progressive room. The curr
 - Shipping
 - Server
 
+UML 
+<img width="1827" height="821" alt="image" src="https://github.com/user-attachments/assets/6a5b2e20-2cfb-4453-b5b9-b950d30cbea0" />
+
+
 ## Spawn Room
 
 This is the left-most room and the room that the player spawns in. The player spawns in at the left-most side of the screen.
