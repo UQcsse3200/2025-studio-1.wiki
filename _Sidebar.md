@@ -88,7 +88,7 @@
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
   * [SavingLoading](Saving-Loading)
-  * [SoundComponent](Entity Sound Component)
+  * [SoundComponent](Entity-Sound-Component)
 </details>
 
 [Service Locator](Service-Locator)
