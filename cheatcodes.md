@@ -3,7 +3,7 @@
 The Cheat Code System lets testers/tutors/devs quickly reach specific game states for demos and debugging. Players press F1 to open the terminal, type a command (e.g., damageMultiplier on), then press Enter to apply.
 Cheats integrate with existing gameplay via small, focused components and events, keeping production code clean and testable.
 
-##Goal 
+**Goal**
 - Speed up testing (skip grindy steps).
 - Validate combat & UI quickly.
 - Provide consistent, scriptable hooks for demos.
@@ -33,8 +33,7 @@ Cheats integrate with existing gameplay via small, focused components and events
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
 
 ## Example
-<img width="696" height="1123" alt="Screenshot 2025-09-16 at 6 09 44 PM" src="https://github.com/user-attachments/assets/9cacec6c-223d-4174-bf59-fe75598d1e6a" />
-
+<img width="691" height="1123" alt="Screenshot 2025-09-16 at 6 24 32 PM" src="https://github.com/user-attachments/assets/33bddaee-64d0-4a13-9aaa-4b9fb117cdf6" />
 
 
 ## UML
