@@ -43,13 +43,13 @@ this is the sixth room and this has a locked door which requires a level 2 key c
 ## Research Room
 This is the seventh room.
 
-## Storage Room
-This is the eighth room.
-
 ## Shipping Room
 
-The ninth room. Contains boxes in the centre of the screen upon which have collision, and these boxes are also integrated in with the background.
-Undecided how many or which enemies are to spawn here.
+The eighth room. Contains boxes in the centre of the screen upon which have collision, and these boxes are also integrated in with the background.
+Collisions also exist for the crane and the conveyor as the player needs to parkour to the top right side of the screen to progress to Storage room.
+
+## Storage Room
+This is the ninth room. The player is spawned atop the conveyor in the top left corner of the screen as this room directly carries on from the Shipping room. It features a weapon pickup under the conveyor and enemy spawns in the bottom right of the screen.
 
 ## Server Room
 
