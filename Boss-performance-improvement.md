@@ -10,6 +10,10 @@ For boss1, we added the cocoon phase when the boss-1 health is 30% and changed t
 AttackProtectionDisplay:
 After taking 6 hits, call TouchAttackComponent to set damage to 0 for 2 seconds. 
 The toughness bar(the gray one under the health point) below decreases by 1/6 with each hit; once it’s fully depleted, it returns to full after 2 seconds.
+## Uml process
+<img width="2120" height="1338" alt="image" src="https://github.com/user-attachments/assets/8f3396aa-22fd-4f08-a215-28ed3e2c9b88" />
+
+
 ## founction flow
 Initialization
 → When created, it sets up a listener on the entity’s "updateHealth" event.
