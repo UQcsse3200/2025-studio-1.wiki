@@ -1,4 +1,4 @@
-# Rooms List  
+# Rooms List along the with the abstraction from ObstacleFactory and TerrainFactory
 
 There are currently 10 rooms implemented in the game, organized linearly from left to right. The player progresses sequentially through these rooms, experiencing incremental gameplay challenges and story progression.
 
