@@ -13,6 +13,7 @@ There are currently 10 rooms implemented in the game, organized linearly from le
 - Shipping  
 - Storage  
 - Server  
+- Tunnel
 
 UML Overview:  
 ![UML Overview](https://github.com/user-attachments/assets/6a5b2e20-2cfb-4453-b5b9-b950d30cbea0)
@@ -87,6 +88,14 @@ UML Overview:
   - `spawnEnemies("GhostGPTs", position="top platform")` — enemy spawning on top platform.  
   - `spawnWeaponPickup("rifle", position="middle platform")` — weapon placed defensively.  
   - `spawnBackgroundSprites("server racks, crates, railings")` — visual ambience objects.  
-- **Gameplay purpose:** Advanced combat zone with strategic enemy and weapon placement.  
+- **Gameplay purpose:** Advanced combat zone with strategic enemy and weapon placement. 
+
+### Tunnel Room  
+- **Functions used:**  
+  - `spawnTunnelSegments()` — spawns sequential tunnel mesh segments forming a continuous pathway.  
+  - `spawnAmbientLighting()` — places lights creating tunnel atmosphere and guiding the player.  
+  - `spawnObstacleHurdles()` — places obstacles/hazards within the tunnel requiring navigation.  
+  - `spawnEnemyPatrols()` — deploys enemies that patrol or chase the player in the tunnel corridor.  
+- **Gameplay purpose:** Creates a linear, atmospheric corridor with obstacles and enemy encounters, emphasizing navigation and tension.   
 
 ---
