@@ -3,12 +3,12 @@
 There are currently 10 rooms implemented in the game, organized linearly from left to right. The player progresses sequentially through these rooms, experiencing incremental gameplay challenges and story progression.
 
 **Rooms in order:**  
-- ForestGameArea.java
+- ForestGameArea.java(Have Keycard Functionality)
 - Reception  
 - Main Hall  
 - Security  
 - Office  
-- Elevator  
+- Elevator(Have Keycard Functionality) 
 - Research  
 - Shipping  
 - Storage  
