@@ -30,7 +30,7 @@ This is the second room, contains a simple parkour section for the player to get
 
 ## Main Hall
 
-Third room, currently only has a background
+Third room, Contains various objects and sprites 
 
 ## Security Room
 
@@ -45,7 +45,7 @@ In progress, just a placeholder at the moment
 this is the sixth room and this has a locked door which requires a level 2 key card to access the next rooms. Currently has the background implemented but no sprites as of yet.
 
 ## Research Room
-This is the seventh room.
+This is the seventh room containing objects and sprites
 
 ## Shipping Room
 
