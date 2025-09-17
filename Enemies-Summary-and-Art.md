@@ -4,7 +4,8 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 
 ## Enemy Types
 ### Deepspin
-<img width="1000" height="1000" alt="DroidV1" src="https://github.com/user-attachments/assets/03462933-d151-4c66-8e30-bcafecb34996" />
+<img width="1000" height="1000" alt="DeepspinDamage" src="https://github.com/user-attachments/assets/f4c10bf7-4e71-4fbb-94bd-3db454dc8056" />
+
 
 * The simplest enemy in the game which flies around the map.
 * Can be encountered on the first floor of the game.
@@ -29,7 +30,8 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Vroomba
-<img width="1000" height="1000" alt="VroombaV1" src="https://github.com/user-attachments/assets/2b62856c-6927-455f-8103-75e39379dbe9" />
+<img width="1000" height="1000" alt="VroombaUpdated" src="https://github.com/user-attachments/assets/b596129d-e1e5-4fec-a93d-1153f846cd3e" />
+
 
 * A suicide bomber enemy aka, it explodes when it comes close to the player.
 * Can be encountered in floors 2 and higher in the game.
