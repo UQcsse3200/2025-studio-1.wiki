@@ -3,7 +3,9 @@
 Boss1 is a Ground Moving Boss that only can do the ground touching attack.
 The initial boss1 has wander, chase, attack three stages. Now there is a fury stage. The fury stage is like an enhanced version of the attack.
 ## Boss-2(Flying Boss):
-
+Boss2 is a Flying Moving Boss that have the Remote attack.
+The first boss has wander task， the second stage has crash task. the third boss stage has missile attack.
+each stage have new boss attack.
 ## Boss-3(Static Ground Boss):
 Boss3 is a powerful enemy that evolves its visual state as the fight progresses.
 When the boss’s health drops below defined thresholds, it visually cracks and changes appearance, signaling increased aggression and difficulty.
