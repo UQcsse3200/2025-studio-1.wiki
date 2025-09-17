@@ -1,4 +1,6 @@
 # Overview
+Added a timed damage-reduction/immunity phase for Bosses.
+
 in this part，we do some logic to improve the boss fight.
 we added the AttackProtectionDisplay as damage reduction 
 
@@ -31,6 +33,78 @@ Check hit limit
 Always update memory
 → Update lastHealth = cur for the next comparison.
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/71aff19a-4379-4b31-9516-051d82b55400" />
+
+## Damage Reduce Performance
+
+* DamageReductionComponent reduces incoming damage by a ratio for a duration.
+
+* BossDefenseComponent is a one-time trigger that starts damage reduction when HP falls below a threshold and (optionally) disables the boss’s own damage while defending.
+
+* CombatStatsComponent integrates via a hook that calls DamageReductionComponent.apply(...) before health deduction.
+
+### Flow
+**Monitoring**
+
+Each frame, BossDefenseComponent.update() checks CombatStatsComponent.getHealth().
+
+**Trigger**
+
+When currentHP ≤ triggerHp and not used before → call DamageReductionComponent.start(reduction, durationSec) and (optionally) WeaponsStatsComponent.setDisableDamage(true).
+
+**During Defense**
+
+Every time damage arrives, combat calls the hook → dr.apply(damage) → returns the rounded reduced value.
+
+**Expiry & Restore**
+
+DamageReductionComponent.update() auto-expires when current time ≥ endAtMs;
+
+If self-damage was disabled, BossDefenseComponent restores it (setDisableDamage(false)).
+
+The defense trigger is one-shot (used = true).
+
+### Code Logic
+DamageReductionComponent
+
+**State:** active, reduction∈[0,1], endAtMs (via ServiceLocator.getTimeSource()).
+
+**Start**
+```java
+void start(float reduction, float durationSec) {
+  active = true;
+  this.reduction = clamp01(reduction);
+  endAtMs = time.getTime() + (long)(durationSec * 1000);
+}
+```
+**Per-frame**
+```java
+void update() { 
+  if (active && time.getTime() >= endAtMs) {
+    stop();
+  }
+}
+```
+**Apply**
+```java
+int apply(int incoming) {
+  if (!active || incoming <= 0) return incoming;
+  return Math.round(incoming * (1f - reduction)); // round to int
+}
+```
+**BossDefenseComponent**
+
+* Trigger once when hp.getHealth() ≤ triggerHp → dr.start(reduction, durationSec) and (optional) w.setDisableDamage(true); mark used = true.
+
+* After DR ends (!dr.isActive()), if attack was disabled → w.setDisableDamage(false).
+
+**Combat integration**
+```java
+private int reduceIncomingDamage(int damage) {
+  if (damage <= 0 || entity == null) return damage;
+  DamageReductionComponent dr = entity.getComponent(DamageReductionComponent.class);
+  return (dr != null) ? dr.apply(damage) : damage;
+}
+```
 
 ## Boss1 ChaseTask (Ground Only)
 This is a ground chasing logic that allows you to only chase targets on the same or lower level, not on the upper level.
