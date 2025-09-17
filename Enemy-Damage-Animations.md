@@ -6,17 +6,12 @@ Enemy animations are handled by the GhostAnimationController and the AnimationRe
 - `playAnimationOnce` plays the specified animation once and returns to the most recent looping animation. 
 
 `GhostAnimationController`.
-- Modified the constructor to automatically make a call to play the damage animation when the message 'damage_taken' is received.
+- Modified the constructor to automatically make a call to play the damage animation when the message 'damageTaken' is received. If no animation has been created for this, it will simply do nothing at all.
 
 # Usage
-In order to use this component you should first instantiate the component and then attach it to the entity before registering any sounds. This requires that
-- all sounds are loaded to the `ResourceService` beforehand.
+In order to make use of the damage animation functionality, the enemy should have the `GhostAnimationController` component attached to it. This controller also depends on the `CombatStatsComponent` component to work as that component makes the calls to 'death' and "damageTaken". 
 
-# Constructor
-The current constructor takes no arguments and is simply instantiated as follows.
-```java
-SoundComponent soundComponent = new SoundComponent();
-```
+To implement this damage animation, the atlas file used to render the enemy should contain a section similar to the following where there are frames defined for the animation "damage_taken". After this is done this animation must be added to the `AnimationRenderComponent` using the same name "damage_taken" and the animation must also have the playMode `PlayMode.NORMAL` or `PlayMode.REVERSE`.
 
 # Methods
 - ```registerSound``` registers the sound to be played whenever the entity which the component is attached to has the specified event triggered.
