@@ -36,6 +36,9 @@ Boss1 goes through four main phases based on its current health ratio (currentHe
 ## Boss2 
 * this boss goes through the Boss stages by 2 stages
 
+### UML
+<img width="2146" height="546" alt="205c3ff593b66ca333ebfbb0b3f62208" src="https://github.com/user-attachments/assets/dfa6670a-4545-4b14-acd6-acda049f0206" />
+
 ### normal stage
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/773b95be-6f1e-412d-8bbe-d8a1a188fa73" />
 in this stage, the boss will use the fireball and blackhole, and has the normal attack
