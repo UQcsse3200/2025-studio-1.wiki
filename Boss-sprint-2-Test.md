@@ -81,3 +81,48 @@ branch: boss-fix
 
 ## MIssueComponent
 * **disabled_timerNotAdvance_noSpawn:** When the Missile component is set to attack=false, the timer does not advance (timer==0) and no missiles are spawned (actives is empty) after calling update().
+
+# Boss 3 Test plan
+## Scope & Objectives
+Validate that Boss3HealthPhaseSwitcher:
+* Computes health ratio correctly and switches phases when thresholds are crossed.
+* Swaps rendering from TextureRenderComponent (TRC) to AnimationRenderComponent (ARC) on the first transition, preserving entity scale.
+* Starts only the correct animation once per phase and never re-triggers the same phase.
+* Behaves safely under edge conditions (missing stats, zero max HP, missing animations/atlas).
+
+## Test Environment
+* JUnit 5 + Mockito (static mocking for ServiceLocator).
+* No LibGDX runtime required; use mocks for ResourceService, TextureAtlas, AnimationRenderComponent, TextureRenderComponent.
+* Deterministic unit tests; no timing dependencies.
+
+## Fixtures & Common Setup
+* Mock ServiceLocator.getResourceService() → mock ResourceService.
+* ResourceService.getAsset(<atlasPath>, TextureAtlas.class) returns a dummy TextureAtlas.
+* Fresh Entity with a known setScale(2f,2f) for tests that verify scale preservation.
+* Helper to build switcher with phases: 0.50 → crack50, 0.40 → crack40, 0.25 → crack25.
+
+## Test Cases (Core)
+Already covered by your tests:
+1. Spawn below 50% triggers correct phase
+  * create_triggersCorrectPhaseWhenSpawningBelow50 — expects crack50 only.
+2. No CombatStats → no animation
+  * createAndUpdate_doNothingWhenNoCombatStats — ratio defaults to 1.0; no start.
+3. Sequential threshold drops trigger in order
+  * update_triggersPhasesAsHealthDropsAcrossThresholds — 50 → 40 → 25 once each.
+4. No re-trigger within same band
+  * update_doesNotRetriggerSamePhaseWhenStayingWithinThreshold.
+
+## Pass/Fail Criteria
+* Pass: Expected animation(s) started exactly once, correct components toggled, no unexpected starts, and no crashes under edge mocks.
+* Fail: Any missing/extra startAnimation, ARC/TRC not toggled as specified, scale not preserved, or unhandled exception from atlas/animation lookup.
+
+## Out of Scope (Unit level)
+* Visual correctness of atlas frames.
+* Integration with other components (e.g., attack frequency changes).
+* Asset loading timing in real LibGDX runtime (covered by integration tests).
+
+# Summary
+Boss3’s stage increase system adds tension, clarity, and pacing to the fight.
+* It’s implemented using the Boss3HealthPhaseSwitcher component.
+* Animations are triggered at health thresholds (50%, 40%, 25%).
+* The system swaps the rendering component seamlessly from static textures to animated cracking states.
