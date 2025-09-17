@@ -146,6 +146,56 @@ if (display != null) {
     display.setPhase("FURY");
 }
 ```
+## boss2
+
+### boss stage switch
+```java
+private void enterStage2() {
+        currentStage = 2;
+        BlackholeComponent balckhole = entity.getComponent(BlackholeComponent.class);
+        balckhole.setAttack(false);
+        BossChargeSkillComponent move = entity.getComponent(BossChargeSkillComponent.class);
+        move.setCrash(true);
+    }
+```
+add each attack task has a attack contoller, though this to control the boss attack
+```java
+  private boolean attack = true;
+  if (!attack ) {
+            return;
+        }
+  public void setAttack(boolean attack)
+    {
+        this.attack = attack;
+    }
+```
+## missile attack
+
+### Setup
+→ Attach this component to a boss entity.
+→ setAttack(true) enables periodic warnings + missiles.
+→ setAttack(false) disables the system.
+
+### Update loop
+→ Each frame, if attack == false, do nothing.
+
+### spawnWarnings()
+→ Randomly choose X position between minX and maxX, with fixed Y.
+→ Create a ground warning entity via BossFactory.createWarning().
+→ Store a WarningEntry with: position, time = 0, and warning visual.
+→ Add entry to actives list.
+
+### Advance warnings
+→ For each active warning:
+  Increase elapsed time t.
+  f t >= warnTime:
+
+### launchMissile()
+→ Spawn a missile entity at (ground.x, ground.y + skyHeight).
+→ Register it so the missile handles its own fall.
+
+### Dispose
+
 
 ## Boss3HealthPhaseSwitcher Component
 * Handles phase transitions dynamically.
