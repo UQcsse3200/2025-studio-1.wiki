@@ -5,6 +5,9 @@ Enemy animations are handled by the GhostAnimationController and the AnimationRe
 `AnimationRenderComponent` new methods.
 - `playAnimationOnce` plays the specified animation once and returns to the most recent looping animation. 
 
+`GhostAnimationController`.
+- Modified the constructor to automatically make a call to play the damage animation when the message 'damage_taken' is received.
+
 # Usage
 In order to use this component you should first instantiate the component and then attach it to the entity before registering any sounds. This requires that
 - all sounds are loaded to the `ResourceService` beforehand.
