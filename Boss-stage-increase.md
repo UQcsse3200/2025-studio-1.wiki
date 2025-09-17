@@ -18,7 +18,6 @@ Boss1 goes through four main phases based on its current health ratio (currentHe
 ### Wonder stage
 * initial form
 * When the player and the boss exceed the specified recognition radius, they will return to the wandering state
-<img width="1919" height="1200" alt="image" src="https://github.com/user-attachments/assets/166c4742-81b5-4ba3-84b3-948cfacb392e" />
 
 ### Chase stage
 * When the player is within the boss's chase range, he will transform into a chase(attack) form.
@@ -30,7 +29,7 @@ Boss1 goes through four main phases based on its current health ratio (currentHe
 
 ### Fury stage
 * When the HP is less than 50%, it transforms into a new form and becomes larger, the chase speed becomes faster, and the single damage becomes bigger.
-<img width="1920" height="1198" alt="image" src="https://github.com/user-attachments/assets/75e4028b-34b4-4eb5-9ecc-799b699de034" />
+<img width="1015" height="751" alt="image" src="https://github.com/user-attachments/assets/cd667423-f4c4-40a4-b499-1d299fe61d1b" />
 
 ## Boss3
 Boss3 transitions through three main phases based on its current health ratio (currentHealth / maxHealth):
