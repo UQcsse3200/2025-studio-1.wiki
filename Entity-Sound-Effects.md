@@ -23,5 +23,8 @@ soundComponent.registerSound("shoot_bullet", "sounds/shoot.mp3"); // Assume the 
 ```
 When the event "shoot_bullet" is triggered on this entity, the sound shoot.mp3 will play once.
 
+# Current Usages
+At the moment, this has been used to play damage and death sound effects for the Deepspin entity, to see the usage visit this [file](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/main/com/csse3200/game/entities/factories/characters/NPCFactory.java)
+
 # Related Components
 - `ResourceService` is used to store and retrieve the sounds in the game.
