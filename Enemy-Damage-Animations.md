@@ -24,7 +24,7 @@ animator.addAnimation("angry_float", 0.1f, Animation.PlayMode.LOOP);
 animator.addAnimation("float", 0.1f, Animation.PlayMode.LOOP);
 animator.addAnimation("damage_taken", 0.1f, Animation.PlayMode.NORMAL);
 ```
-Once this component is added to an entity, it will play the "damage_taken" animation every time it's takes damage.
+Once this component is added to an entity, it will play the "damage_taken" animation every time it's takes damage, provided the entity also has a `GhostAnimationController`, `CombatStatsComponent` and an atlas containing a "damage_taken" animation.
 
 # Current Usages
 At the moment, this has been used to play damage and death sound effects for the Deepspin entity, to see the usage visit this [file](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/main/com/csse3200/game/entities/factories/characters/NPCFactory.java)
