@@ -4,7 +4,7 @@ Item use and display is system specific to the player's inventory so that the pl
 1. When the player spawns in the game, it ensures the player does not have any weapon on its hand/body.
 2. When the player wants to get equip a weapon on its body.
 
-# Implementation
+# Sprint-2 Implementation
 ## 1. player spawning unequipped
 ### unequipPlayer()
 This method(which is later called in PlayerFactory inside createPlayer()):
@@ -37,36 +37,30 @@ This method set the selectedSlot to:
 
 ## 3. Weapon Equipping System
 
-### equipCurrentWeapon()
-
-* Gets the InventoryComponent and PlayerActions from the entity.
-* Checks that a valid slot is selected and contains a weapon.
-* Updates inventory to mark this weapon as equipped.
-* Triggers a "focusItem" event to refresh UI and game logic.
-* Calls PlayerActions.equipWeapon() to visually equip and position the weapon.
-
-### equipWeapon()
-
-* If a weapon is already equipped, unequips it first.
-* Stores the new weapon as currentWeapon.
-* Enables its TextureRenderComponent so it becomes visible.
-* Calls updateWeaponPosition() to place it in the player's hand.
-
-### updateWeaponPosition()
-
-* Updates the weapon's position relative to the player's current position.
-* Works with physics if available, otherwise falls back to direct positioning.
-* If player is facing right, weapon is offset positively.
-* If player is facing left, weapon is mirrored to the other side.
+Currently, equipping a weapon from a selected slot on pressing 'I' prints the message "<message>", allows player to attack with the weapon and unequipping with 'O' prints <message> and doesn't allow to attack with the weapon. 
+(functionality for rendering the weapon so it actually displays in player's hand/body will be added in sprint-3)
 
 # UML
 <img width="1108" height="799" alt="Screenshot 2025-09-17 at 11 03 26 AM" src="https://github.com/user-attachments/assets/2d012f52-eb05-4333-9128-e210c37c30f2" />
 
+# Testing
+We tested the system in 2 ways :
+### Manually 
+* when the game starts the player spawns emty-handed.
+* pressing 1-5 highlights the selected slot.
 
+### PlayerActionsTest verifies that:
+* when a valid key is pressed slot is getting selected.
+* when inventory is empty nothing is selected(returns-1).
+* when pressing invalid number key(other than 1-5) nothing is selected(returns -1).
+
+(Weapon equipping tests will be added in sprint-3)
 
 # User Interface
 
-See below how the how UI currently spawns player at the beginning.
-<img width="207" height="242" alt="Screenshot 2025-09-17 at 9 26 15 AM" src="https://github.com/user-attachments/assets/1c8a85a9-2d7a-424b-9f3f-b6d8c96f7f37" />
+See below how the how UI currently spawns player at the beginning and highlights the selected slot.
+
+<img width="1920" height="1200" alt="Screenshot 2025-09-17 at 11 15 29 AM" src="https://github.com/user-attachments/assets/cdd0f554-44f6-4c96-86df-d054b57b5bbd" />
+
 
 
