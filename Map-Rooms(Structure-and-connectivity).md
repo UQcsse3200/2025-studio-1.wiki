@@ -10,7 +10,7 @@ The GameArea system provides the architecture for all rooms and levels in the ga
 
 GameArea UML Diagram
 
-The diagram shows GameArea as an abstract parent class with 11 room subclasses, each inheriting core functionality while implementing room-specific navigation and spawning logic.
+The diagram shows GameArea as an abstract parent class with 11 room subclasses, each inheriting core functionality while implementing room-specific navigation and spawning logic. In this UML Diagram, blue arrows represent inheritance and green arrows represent association
 
 <img width="990" height="741" alt="Screenshot 2025-09-17 at 3 50 08 am" src="https://github.com/user-attachments/assets/5efc6707-5f58-460f-bd81-a42ce0e4f673" />
 
