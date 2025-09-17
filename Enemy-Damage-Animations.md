@@ -11,7 +11,7 @@ Enemy animations are handled by the GhostAnimationController and the AnimationRe
 # Usage
 In order to make use of the damage animation functionality, the enemy should have the `GhostAnimationController` component attached to it. This controller also depends on the `CombatStatsComponent` component to work as that component makes the calls to 'death' and "damageTaken". 
 
-To implement this damage animation, the atlas file used to render the enemy should contain a section similar to the following where there are frames defined for the animation "damage_taken". After this is done this animation must be added to the `AnimationRenderComponent` using the same name "damage_taken" and the animation must also have the playMode `PlayMode.NORMAL` or `PlayMode.REVERSE`.
+To implement this damage animation, the atlas file used to render the enemy should contain a section similar to the following where there are frames defined for the animation "damage_taken". After this is done this animation must be added to the `AnimationRenderComponent` using the same name "damage_taken" and the animation must also have the a play mode that is NOT looped.
 
 # Methods
 - ```registerSound``` registers the sound to be played whenever the entity which the component is attached to has the specified event triggered.
