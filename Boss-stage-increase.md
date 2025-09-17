@@ -13,16 +13,24 @@ This mechanic increases the tension of the battle and provides clear feedback to
 # stage transition（Health Threshold Phases）
 ## Boss1 
 Boss1 goes through four main phases based on its current health ratio (currentHealth / maxHealth) and recognition range:
+<img width="2048" height="1280" alt="Robot_1" src="https://github.com/user-attachments/assets/8fc97c0e-4253-48e8-b48b-6a4a209a1711" />
+
 ### Wonder stage
 * initial form
 * When the player and the boss exceed the specified recognition radius, they will return to the wandering state
+<img width="1919" height="1200" alt="image" src="https://github.com/user-attachments/assets/166c4742-81b5-4ba3-84b3-948cfacb392e" />
+
 ### Chase stage
 * When the player is within the boss's chase range, he will transform into a chase(attack) form.
+
 ### Attack stage
 * Touch attack
 * Each collision with the player will cause 5 damage
+<img width="658" height="383" alt="image" src="https://github.com/user-attachments/assets/429c3202-481d-4800-8d7c-d57c3478e143" />
+
 ### Fury stage
 * When the HP is less than 50%, it transforms into a new form and becomes larger, the chase speed becomes faster, and the single damage becomes bigger.
+<img width="1920" height="1198" alt="image" src="https://github.com/user-attachments/assets/75e4028b-34b4-4eb5-9ecc-799b699de034" />
 
 ## Boss3
 Boss3 transitions through three main phases based on its current health ratio (currentHealth / maxHealth):
