@@ -38,7 +38,7 @@ Security Room Contains camera sprites, and another simple parkour section with t
 
 ## Office room
 
-In progress, just a placeholder at the moment
+Office room contains related sprites and background
 
 ## Elevator Room
  
