@@ -33,7 +33,8 @@ Cheats integrate with existing gameplay via small, focused components and events
 - **UI Feedback**: Successful or invalid cheats trigger `"cheatUsed"` or `"cheatInvalid"` events, which update the terminal UI (`TerminalDisplay`).
 
 ## Example
-IMG_5085.heic
+<img width="696" height="1123" alt="Screenshot 2025-09-16 at 6 09 44 PM" src="https://github.com/user-attachments/assets/9cacec6c-223d-4174-bf59-fe75598d1e6a" />
+
 
 
 ## UML
