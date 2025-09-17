@@ -5,7 +5,7 @@
 
 * Custom components for pickup, inventory tracking, gate logic, and transitions
 
-* Integration into ForestGameArea with physics, rendering, and gameplay hooks
+* Integration into ForestGameArea along with the ElevatorGameArea with physics, rendering, and gameplay hooks
 
 #UML DIAGRAM
 <img width="1277" height="758" alt="image" src="https://github.com/user-attachments/assets/4e659f3e-27e0-4847-b13e-2e093a0a8811" />
