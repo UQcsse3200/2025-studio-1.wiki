@@ -3,8 +3,6 @@
 
 * Four distinct keycard sprites (levels 1–4)
 
-* A door sprite with locked/unlocked states
-
 * Custom components for pickup, inventory tracking, gate logic, and transitions
 
 * Integration into ForestGameArea with physics, rendering, and gameplay hooks
@@ -87,115 +85,6 @@ spawnEntity(keycard);`
 ### Keycard 1 placed on a platform in Room 1 for challenge
 ### Keycards 2–4 pre-spawned for future integration
 
-## Door Setup
-`java
-Entity door = ObstacleFactory.createDoorTrigger(width, height);
-door.setPosition(x, y);
-door.addComponent(new KeycardGateComponent(1, () -> loadNextLevel()));
-spawnEntity(door);`
-
-### Door is locked until player picks up keycard level 1
-### Transition triggered via loadNextLevel() callback
-
-# Area Integration Details
-### This section covers how doors, borders, UI, and transitions are wired inside the different game areas.
-
-## Door Triggers and Transitions
-
-### Doors are created as physics sensors and trigger scene changes via a DoorComponent callback.
-`java
-Entity door = ObstacleFactory.createDoorTrigger(width, height);
-door.setPosition(x, y);
-door.addComponent(new com.csse3200.game.components.DoorComponent(() -> loadNextLevel()));
-spawnEntity(door);`
-### when: Player collides with the sensor line.
-### then: DoorComponent executes a room/level loader (e.g., loadNextLevel()).
-## Factory Support (Sensors)
-### Door triggers are built by the obstacle factory as non-blocking sensor lines.
-`java
-public static Entity createDoorTrigger(float width, float height) {
-  Entity trigger = new Entity()
-      .addComponent(new PhysicsComponent().setBodyType(BodyType.StaticBody))
-      .addComponent(new ColliderComponent().setLayer(PhysicsLayer.DEFAULT))
-      .addComponent(new SolidColorRenderComponent(Color.BLACK));
-  trigger.getComponent(ColliderComponent.class).setSensor(true);
-  trigger.setScale(width, height);
-  return trigger;
-}`
-## Borders, Gaps, and Door Placement
-### Areas compute camera-aligned borders and split a side into two walls with a gap for the door. Example (right door in Floor 2):
-```// Right border split with a vertical door -> Room 5```
-```float rightDoorHeight = Math.max(1f, viewHeight * 0.2f);```
-```float rightDoorY = camPos.y - rightDoorHeight / 2f;```
-```float rightTopSegHeight = Math.max(0f, (topY) - (rightDoorY + rightDoorHeight));```
-```if (rightTopSegHeight > 0f) {```
-  ```Entity rightTop = ObstacleFactory.createWall(WALL_WIDTH, rightTopSegHeight);```
-  ```rightTop.setPosition(rightX - WALL_WIDTH, rightDoorY + rightDoorHeight);```
-  ```spawnEntity(rightTop);```
-```}```
-```float rightBottomSegHeight = Math.max(0f, (rightDoorY - bottomY));```
-```if (rightBottomSegHeight > 0f) {```
-  ```Entity rightBottom = ObstacleFactory.createWall(WALL_WIDTH, rightBottomSegHeight);```
-  ```rightBottom.setPosition(rightX - WALL_WIDTH, bottomY);```
-  ```spawnEntity(rightBottom);```
-```}```
-```Entity rightDoor = ObstacleFactory.createDoorTrigger(WALL_WIDTH, rightDoorHeight);```
-```rightDoor.setPosition(rightX - WALL_WIDTH - 0.001f, rightDoorY);```
-```rightDoor.addComponent(new com.csse3200.game.components.DoorComponent(this::loadRoom5));```
-```spawnEntity(rightDoor);```
-### pattern: compute leftX/rightX/topY/bottomY from camera; split one edge; place a sensor in the gap.
-## Area-by-Area Notes
-### ForestGameArea
-### Spawns camera-aligned borders and a bottom-center door to Floor 2.
-Transition via loadNextLevel() which disposes entities and creates Floor2GameArea.
-Also sets up trees, ghosts, player, music, and a simple UI label.
-### Floor2GameArea
-Multiple doors:
-Top door → Room 3
-Bottom door → back to Floor 1
-Left door → Room 4
-Right door → Room 5
-Uses a dedicated spawnWallsAndDoor() method to split edges and place sensors.
-### Floor4/6/7GameArea
-Each area splits an edge (usually left or right) to create a vertical door sensor and returns to a prior floor/room via DoorComponent callbacks (e.g., loadBackToFloor3, loadBackToFloor4).
-
-## Transition Methods
-### Each area’s transition method disposes the current entities, clears the area, and instantiates the target area.
-`private void loadNextLevel() {`
-  `for (Entity entity : areaEntities) entity.dispose();`
-  `areaEntities.clear();`
-  `Floor2GameArea next = new Floor2GameArea(terrainFactory, cameraComponent);`
-  `next.create();`
-`}`
-`safety: fully clears before constructing the next area.`
-`DoorComponent`
-`The DoorComponent is a simple but crucial sensor trigger that handles player-door interactions.`
-`public class DoorComponent extends Component {`
-  `private final Runnable onEntered;`
-  `private boolean triggered = false;`
-
-  `public DoorComponent(Runnable onEntered) {`
-    `this.onEntered = onEntered;`
-  `}`
-
-  `@Override`
-  `public void create() {`
-    `entity.getEvents().addListener("collisionStart", this::onCollisionStart);`
-  `}`
-
-  `private void onCollisionStart(Fixture ownFixture, Fixture otherFixture) {`
-    `if (triggered) return;`
-    
-    `short otherLayer = otherFixture.getFilterData().categoryBits;`
-    `if (PhysicsLayer.contains(otherLayer, PhysicsLayer.PLAYER)) {`
-      `triggered = true;`
-      `if (onEntered != null) {`
-        `// Defer to next frame to avoid disposing bodies/entities during a physics callback`
-        `Gdx.app.postRunnable(onEntered);`
-      `}`
-    `}`
-  `}`
-`}`
 ## Key Features:
 ### One-time trigger: triggered flag prevents multiple activations
 ### Player-only detection: Checks if colliding entity is on PhysicsLayer.PLAYER
