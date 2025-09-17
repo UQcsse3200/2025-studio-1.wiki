@@ -42,6 +42,25 @@ Each phase corresponds to a different animation in the boss3_phase2.atlas file.
 # Implementation Details
 ## Boss1
 ### BossFuryTask
+**Configuration Parameters**
+
+thresholdRatio (float): Health ratio threshold for activation (e.g., 0.5 = 50%).
+
+speedMultiplier (float): Multiplier applied to base movement speed.
+
+damageBonus (int): Additional attack damage granted.
+
+newCooldown (Float): Optional new attack cooldown (seconds).
+**BossFactory**
+```java
+ robot.addComponent(new BossFuryTask(
+                0.5f,
+                1.5f,
+                5,
+                0.25f
+                ));
+```
+
 **Trigger Condition**
 * Activated when current health ≤ max health × thresholdRatio.
 * Trigger occurs only once per battle and lasts until the end.
@@ -59,6 +78,48 @@ Each phase corresponds to a different animation in the boss3_phase2.atlas file.
     }
 ```
 
+**Behavior**
+Event
+```java
+entity.getEvents().trigger("boss:enraged");
+```
+**Animation**
+```java
+AnimationRenderComponent animator = entity.getComponent(AnimationRenderComponent.class);
+if (animator != null && animator.hasAnimation("fury")) {
+    animator.startAnimation("fury");
+}
+```
+**Combat Changes**
+```java
+WeaponsStatsComponent weapon = entity.getComponent(WeaponsStatsComponent.class);
+if (weapon != null) {
+    weapon.setBaseAttack(weapon.getBaseAttack() + damageBonus);
+    if (newCooldown != null) {
+        weapon.setCoolDown(newCooldown);
+    }
+}
+```
+**Movement**
+```java
+PhysicsMovementComponent move = entity.getComponent(PhysicsMovementComponent.class);
+if (move != null) {
+    move.setSpeed(new Vector2(2.5f * speedMultiplier, 2.5f * speedMultiplier));
+}
+```
+**Size**
+```java
+final float furyScale = 1.5f;
+Vector2 sc = entity.getScale();
+entity.setScale(sc.x * furyScale, sc.y * furyScale);
+```
+**UI Phase Lable**
+```java
+BossStatusDisplay display = entity.getComponent(BossStatusDisplay.class);
+if (display != null) {
+    display.setPhase("FURY");
+}
+```
 
 ## Boss3HealthPhaseSwitcher Component
 * Handles phase transitions dynamically.
