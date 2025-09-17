@@ -2,8 +2,8 @@
 
 There are currently 10 rooms implemented in the game, organized linearly from left to right. The player progresses sequentially through these rooms, experiencing incremental gameplay challenges and story progression.
 
-**Rooms from left to right:**  
-- Spawn Room (`ForestGameArea.java`)  
+**Rooms in order:**  
+- ForestGameArea.java
 - Reception  
 - Main Hall  
 - Security  
@@ -21,7 +21,7 @@ UML Overview:
 
 ## Room Details and Core Functions  
 
-### Spawn Room  
+### Forest Game Area  
 - **Functions used:**  
   - `spawnPlayer()` — places the player at the left-most position.  
   - `spawnPlatform(x, y)` — creates four marble platforms in fixed positions.  
