@@ -34,18 +34,20 @@ Boss1 goes through four main phases based on its current health ratio (currentHe
  this boss goes through the Boss stages by 2 stages
 
 ### normal stage
-
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/773b95be-6f1e-412d-8bbe-d8a1a188fa73" />
 in this stage, the boss will use the fireball and blackhole, and has the normal attack
 ### Attack stage
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/95cc8f27-355a-48a5-9922-82ddc4b16ac3" />
 
 in this stage, after the boss stage's health has 50% health, the blackhole attack removed, add a new crash attack, 
 ### angry stage
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7f5536b3-5195-45ff-b30f-34b99fdc051a" />
 
 in this stage, after the boss stage's health has 30% health, the fireball attack removed, add a new missue attack. 
 and the boss a
 
 ### missile attack
-
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3105ef52-e952-461e-a844-5250d4a516cd" />
 the missle attack is randonly attack, before the attack, there will be a warning to remind the olayer.
 
 ## Boss3
