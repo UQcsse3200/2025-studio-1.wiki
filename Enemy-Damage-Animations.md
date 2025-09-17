@@ -16,20 +16,20 @@ To implement this damage animation, the atlas file used to render the enemy shou
 ## Other usages
 The `playAnimationOnce` method in the `AnimationRenderComponent` class can also be used by itself. As long as a non-looping animation has been created, that method can be used to play the specified animation once and return to the most recent looping animation afterward.
 
-# Methods
-- ```registerSound``` registers the sound to be played whenever the entity which the component is attached to has the specified event triggered.
-
 # Example
 ```java
-Entity entity = new Entity();
-SoundComponent soundComponent = new SoundComponent();
-entity.addComponent(soundComponent);
-soundComponent.registerSound("shoot_bullet", "sounds/shoot.mp3"); // Assume the sound shoot.mp3 has been registered
+AnimationRenderComponent animator = new AnimationRenderComponent(ServiceLocator.getResourceService().getAsset("images/Deepspin.atlas",TextureAtlas.class));
+
+animator.addAnimation("angry_float", 0.1f, Animation.PlayMode.LOOP);
+animator.addAnimation("float", 0.1f, Animation.PlayMode.LOOP);
+animator.addAnimation("damage_taken", 0.1f, Animation.PlayMode.NORMAL);
 ```
-When the event "shoot_bullet" is triggered on this entity, the sound shoot.mp3 will play once.
+Once this component is added to an entity, it will play the "damage_taken" animation every time it's takes damage.
 
 # Current Usages
 At the moment, this has been used to play damage and death sound effects for the Deepspin entity, to see the usage visit this [file](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/main/com/csse3200/game/entities/factories/characters/NPCFactory.java)
 
+The Deepspin enemy has 3 animations, the bottom of which is the damage animation. That is the animation that plays when it is damaged. To see the animation in action, run the game and shoot a Deepspin enemy.
+
 # Related Components
-- `ResourceService` is used to store and retrieve the sounds in the game.
+- `CombatStatsComponent` triggers the "damageTaken" event and is required for the damage animation to work.
