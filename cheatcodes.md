@@ -41,7 +41,12 @@ Cheats integrate with existing gameplay via small, focused components and events
 
 
 ## Implementation
-### Example Cheat
+### Registration(In Terminal)
+
+// com.csse3200.game.ui.terminal.Terminal
+addCommand("disableDamage",   new DisableDamageCommand());
+addCommand("damageMultiplier", new DamageMultiplierCommand());
+addCommand("pickupAll",        new PickupAllCommand());
 
 ## Testing
 ### Unit Tests: Verify cheats toggle the correct boolean flags in components (damageBoostEnabled, disableDamage).
