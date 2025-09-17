@@ -12,5 +12,16 @@ SoundComponent soundComponent = new SoundComponent();
 ```
 
 # Methods
+- ```registerSound``` registers the sound to be played whenever the entity which the component is attached to has the specified event triggered.
 
 # Example
+```java
+Entity entity = new Entity();
+SoundComponent soundComponent = new SoundComponent();
+entity.addComponent(soundComponent);
+soundComponent.registerSound("shoot_bullet", "sounds/shoot.mp3"); // Assume the sound shoot.mp3 has been registered
+```
+When the event "shoot_bullet" is triggered on this entity, the sound shoot.mp3 will play once.
+
+# Related Components
+- `ResourceService` is used to store and retrieve the sounds in the game.
