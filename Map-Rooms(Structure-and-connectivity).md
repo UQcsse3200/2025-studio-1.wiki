@@ -17,6 +17,10 @@ The diagram shows GameArea as an abstract parent class with 11 room subclasses, 
 
 ---
 
+### Room creation sequence diagram
+
+<img width="1108" height="978" alt="Interaction Sequence diagram" src="https://github.com/user-attachments/assets/87f288e9-6446-4fdb-8a2e-1576fb77c584" />
+
 ## GameArea Abstract Class
 
 ### Core Architecture
@@ -110,10 +114,6 @@ protected void spawnObjectDoors(GridPoint2 leftDoorPos, GridPoint2 rightDoorPos)
 ---
 
 ## Room Navigation System
-
-### Room creation sequence diagram
-
-<img width="1108" height="978" alt="Interaction Sequence diagram" src="https://github.com/user-attachments/assets/87f288e9-6446-4fdb-8a2e-1576fb77c584" />
 
 ### **Room Sequence Flow**
 **Forest** → **Reception** → **MainHall** → **Security** → **Office** → **Elevator** → **Research** → **Shipping** → **Storage** → **Server** → **Tunnel**
