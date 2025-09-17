@@ -7,6 +7,7 @@
 
   * [Death Animation](Death-Animation)
   * [Enemy Summary art](Enemies-Summary-and-Art)
+  * [Enemy Damage Animations](Enemy-Damage-Animations)
 </details>
 
 ## Features
