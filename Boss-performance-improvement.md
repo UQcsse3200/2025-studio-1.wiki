@@ -2,7 +2,8 @@
 in this part，we do some logic to improve the boss fight.
 we added the AttackProtectionDisplay as damage reduction 
 
-For boss1, we added the cocoon phase when the boss-1 health is 30%.
+For boss1, we added the cocoon phase when the boss-1 health is 30% and changed the chase logic to achieve the function of only walking on the ground without leaving the ground and tracking upwards.
+
 # Introduction
 AttackProtectionDisplay:
 After taking 6 hits, call TouchAttackComponent to set damage to 0 for 2 seconds. 
@@ -30,6 +31,84 @@ Check hit limit
 Always update memory
 → Update lastHealth = cur for the next comparison.
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/71aff19a-4379-4b31-9516-051d82b55400" />
+
+## Boss1 ChaseTask (Ground Only)
+This is a ground chasing logic that allows you to only chase targets on the same or lower level, not on the upper level.
+
+It will not start or continue chasing if the player is above the boss (by more than ABOVE_EPS = 1f).
+Chasing also requires line-of-sight and the target to be within configured distances.
+
+### Flow
+**Start**
+On start, the task creates and starts a MovementTask toward the target and fires the event "chaseStart".
+
+**Update**
+Each frame it retargets the MovementTask to the target’s current position and keeps it active.
+
+**Priority rules (drives start/stop)**
+
+Inactive → Active:
+
+* start chasing whentarget not above
+
+* distance < viewDistance
+
+* isTargetVisible() (line-of-sight) is true.
+
+Active → Stop: 
+* drop priority (task stops) whentarget becomes above
+
+* distance > maxChaseDistance
+
+* visibility lost.
+
+### Code Logic
+**Parameters**
+
+target: entity to chase
+
+priority: scheduler priority while chasing
+
+viewDistance: distance threshold to start chasing
+
+maxChaseDistance: distance threshold to stop chasing
+
+ABOVE_EPS: 1f (built-in), tolerance for “above” check
+
+**Integration**
+```java
+AITaskComponent ai = new AITaskComponent()
+    .addTask(new BossChaseTask(
+        target,
+        10,
+        12f,
+        18f 
+    ));
+robot.addComponent(ai);
+```
+
+**Ground-only logic**
+```java
+private boolean isTargetAbove() {
+  float myY = owner.getEntity().getCenterPosition().y;
+  float ty  = target.getCenterPosition().y;
+  return ty > myY + ABOVE_EPS; // ABOVE_EPS = 1f
+}
+```
+Uses center Y comparison with a small epsilon so the boss won’t chase upward onto higher platforms.
+
+**Line-of-sight check**
+```java
+if (physics.raycast(from, to, PhysicsLayer.OBSTACLE, hit)) {
+  debugRenderer.drawLine(from, hit.point);
+  return false;
+}
+debugRenderer.drawLine(from, to);
+return true;
+```
+Raycasts from boss center to target center against PhysicsLayer.OBSTACLE.
+If blocked, the boss won’t start/continue chasing. Debug lines are drawn for visualization.
+
 
 # Boss-1 Cocoon phase:
 When Boss1's health drops to 30%, three cocoons will spawn on the map. While the cocoons exist, the boss will be in an invincible state; only when the cocoons are destroyed will the boss exit the invincible state.
