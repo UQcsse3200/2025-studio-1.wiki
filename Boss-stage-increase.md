@@ -30,6 +30,23 @@ Boss1 goes through four main phases based on its current health ratio (currentHe
 ### Fury stage
 * When the HP is less than 50%, it transforms into a new form and becomes larger, the chase speed becomes faster, and the single damage becomes bigger.
 <img width="1015" height="751" alt="image" src="https://github.com/user-attachments/assets/cd667423-f4c4-40a4-b499-1d299fe61d1b" />
+## Boss2 
+ this boss goes through the Boss stages by 2 stages
+
+### normal stage
+
+in this stage, the boss will use the fireball and blackhole, and has the normal attack
+### Attack stage
+
+in this stage, after the boss stage's health has 50% health, the blackhole attack removed, add a new crash attack, 
+### angry stage
+
+in this stage, after the boss stage's health has 30% health, the fireball attack removed, add a new missue attack. 
+and the boss a
+
+### missile attack
+
+the missle attack is randonly attack, before the attack, there will be a warning to remind the olayer.
 
 ## Boss3
 Boss3 transitions through three main phases based on its current health ratio (currentHealth / maxHealth):
