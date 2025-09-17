@@ -1,4 +1,5 @@
 # Overview
+in this part，we do some logic to improve the boss fight.
 we added the AttackProtectionDisplay as damage reduction 
 
 For boss1, we added the cocoon phase when the boss-1 health is 30%.
