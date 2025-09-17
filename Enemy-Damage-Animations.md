@@ -1,5 +1,9 @@
 # Overview
-Enemy Animations
+Enemy animations are handled by the GhostAnimationController and the AnimationRenderComponent. There was no way to render a damage animation by playing a specific animation once and returning to the previous animation. This has been revised to allow for it and utilised in the GhostAnimationController.
+
+# Changes
+`AnimationRenderComponent` new methods.
+- `playAnimationOnce` plays the specified animation once and returns to the most recent looping animation. 
 
 # Usage
 In order to use this component you should first instantiate the component and then attach it to the entity before registering any sounds. This requires that
