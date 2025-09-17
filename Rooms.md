@@ -73,24 +73,6 @@ if (playerCollidesWithDoor) {
 
 This component is the final trigger. Once the door is unlocked and the player walks into it, it runs a function like loadNextLevel() to move the player to the next area.
 
-# Integration: ForestGameArea
-
-## Keycard Spawning
-
-`java
-Entity keycard = KeycardFactory.createKeycard(level);
-keycard.setPosition(new Vector2(x, y));
-spawnEntity(keycard);`
-
-### Keycard 1 placed on a platform in Room 1 for challenge
-### Keycards 2–4 pre-spawned for future integration
-
-## Key Features:
-### One-time trigger: triggered flag prevents multiple activations
-### Player-only detection: Checks if colliding entity is on PhysicsLayer.PLAYER
-### Safe execution: Uses Gdx.app.postRunnable() to defer callback execution, preventing physics engine crashes when disposing entities mid-frame
-### Event-driven: Listens for collisionStart events from the physics system
-
 # Testing & Validation
 
 * Verified keycard pickup updates inventory correctly
