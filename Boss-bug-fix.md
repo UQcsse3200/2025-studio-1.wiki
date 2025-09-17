@@ -40,6 +40,8 @@ Entity robot = new Entity()
 #### dispose boss: Immediately disables boss rendering; schedules a safe dispose via Gdx.app.postRunnable.
 Self-cleanup: OneShotDisposeComponent waits for the animation to finish, then schedules disposal of the FX entity (also via postRunnable).
 
+## UML process
+<img width="882" height="1178" alt="image" src="https://github.com/user-attachments/assets/2e94c518-69af-483f-82a1-a0fc3dbb5447" />
 
 
 
