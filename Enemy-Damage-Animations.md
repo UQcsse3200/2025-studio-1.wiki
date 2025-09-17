@@ -13,6 +13,8 @@ In order to make use of the damage animation functionality, the enemy should hav
 
 To implement this damage animation, the atlas file used to render the enemy should contain a section similar to the following where there are frames defined for the animation "damage_taken". After this is done this animation must be added to the `AnimationRenderComponent` using the same name "damage_taken" and the animation must also have the a play mode that is NOT looped.
 
+## Other usages
+
 # Methods
 - ```registerSound``` registers the sound to be played whenever the entity which the component is attached to has the specified event triggered.
 
