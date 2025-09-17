@@ -60,7 +60,8 @@ We tested the system in 2 ways :
 
 See below how the how UI currently spawns player at the beginning and highlights the selected slot.
 
-<img width="1920" height="1200" alt="Screenshot 2025-09-17 at 11 15 29 AM" src="https://github.com/user-attachments/assets/cdd0f554-44f6-4c96-86df-d054b57b5bbd" />
+<img width="697" height="275" alt="Screenshot 2025-09-17 at 11 15 33 AM" src="https://github.com/user-attachments/assets/563412c6-22ec-4d91-8a52-85f0c95dac69" />
+
 
 
 
