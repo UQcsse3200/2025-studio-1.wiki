@@ -16,7 +16,7 @@
   <summary>Player</summary>
 
   * [item-pickup](Item-Pickup)
-    * [ItemFactory](Item-Factory)
+  * [ItemFactory](Item-Factory)
   * [item-use-and-display](Item-Use-And-Display)
   * [item-spawner](Item-Spawner)
   * [Player-inventory](Inventory)
