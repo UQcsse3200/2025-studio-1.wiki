@@ -12,7 +12,7 @@ After taking 6 hits, call TouchAttackComponent to set damage to 0 for 2 seconds.
 The toughness bar(the gray one under the health point) below decreases by 1/6 with each hit; once it’s fully depleted, it returns to full after 2 seconds.
 
 ## Uml process
-<img width="2062" height="1340" alt="image" src="https://github.com/user-attachments/assets/d6f8273e-c5af-4b81-95e2-052a89c2fb44" />
+<img width="2072" height="1326" alt="image" src="https://github.com/user-attachments/assets/2da117a6-60b8-4de0-9ead-fafc3263a21e" />
 
 
 ## founction flow
