@@ -7,12 +7,8 @@
 
 * Integration into ForestGameArea with physics, rendering, and gameplay hooks
 
-# Sprite Assets
-![keycard_lvl1](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/source/core/assets/images/keycard_lvl1.png)
-![keycard_lvl2](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/source/core/assets/images/keycard_lvl2.png)
-![keycard_lvl3](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/source/core/assets/images/keycard_lvl3.png)
-![keycard_lvl4](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/source/core/assets/images/keycard_lvl4.png)
-![Door](https://github.com/UQcsse3200/2025-studio-1/blob/Team-3-Map/source/core/assets/images/door.png)
+#UML DIAGRAM
+<img width="1277" height="758" alt="image" src="https://github.com/user-attachments/assets/4e659f3e-27e0-4847-b13e-2e093a0a8811" />
 
 # Component Breakdown
 ## 1. InventoryComponent
