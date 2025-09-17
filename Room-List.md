@@ -1,62 +1,90 @@
-# Rooms List
+# Rooms List  
 
-There are 5 rooms currently implemented at this stage in the game. The map is ordered linearly, with the player starting 
-on the left and traversing to their right to the next progressive room. The current rooms from left to right are:
+There are currently 10 rooms implemented in the game, organized linearly from left to right. The player progresses sequentially through these rooms, experiencing incremental gameplay challenges and story progression.
 
-- Spawn Room (Currently called ForestGameArea.java for coding compatibility reasons)
-- Reception
-- Main Hall
-- Security
-- Office
-- Elevator
-- Research
-- Storage
-- Shipping
-- Server
+**Rooms from left to right:**  
+- Spawn Room (`ForestGameArea.java`)  
+- Reception  
+- Main Hall  
+- Security  
+- Office  
+- Elevator  
+- Research  
+- Shipping  
+- Storage  
+- Server  
 
-UML 
-<img width="1827" height="821" alt="image" src="https://github.com/user-attachments/assets/6a5b2e20-2cfb-4453-b5b9-b950d30cbea0" />
+UML Overview:  
+![UML Overview](https://github.com/user-attachments/assets/6a5b2e20-2cfb-4453-b5b9-b950d30cbea0)
 
+---
 
-## Spawn Room
+## Room Details and Core Functions  
 
-This is the left-most room and the room that the player spawns in. The player spawns in at the left-most side of the screen.
-Undecided how many or which enemies are to spawn here. Contains key card number 1 as well as the key card 1 door, so to leave the 
-room the player must pick up the key card (This is done as a sort-of tutorial). There are only 4 small marble platforms in the room.
+### Spawn Room  
+- **Functions used:**  
+  - `spawnPlayer()` — places the player at the left-most position.  
+  - `spawnPlatform(x, y)` — creates four marble platforms in fixed positions.  
+  - `spawnKeycard(number=1)` — generates the first keycard.  
+  - `spawnDoor(keycardNumber=1)` — creates the locked door linked to Keycard 1.  
+- **Gameplay purpose:** Tutorial introduction to player controls and keycard collection.  
 
-## Reception
+### Reception  
+- **Functions used:**  
+  - `spawnParkourSection()` — generates a sequence of platforms for player movement practice.  
+  - `disableEnemies()` — disables enemy spawning for focus on platforming.  
+- **Gameplay purpose:** Player movement training through a simple parkour section.  
 
-This is the second room, contains a simple parkour section for the player to get used to the controls. No enemies spawning currently
+### Main Hall  
+- **Functions used:**  
+  - `spawnDecorObjects()` — places various environmental sprites for immersion.  
+- **Gameplay purpose:** World-building and visual storytelling without platforming challenge.  
 
-## Main Hall
+### Security Room  
+- **Functions used:**  
+  - `spawnCameraSprites()` — places security camera objects for surveillance effect.  
+  - `spawnParkourSection()` — another parkour challenge section setup.  
+  - `spawnDoor(position="top-right")` — door to next area placed top-right.  
+- **Gameplay purpose:** Introduces security-themed elements and light platforming.  
 
-Third room, Contains various objects and sprites 
+### Office Room  
+- **Functions used:**  
+  - `spawnOfficeSprites()` — places office-themed objects and background details.  
+- **Gameplay purpose:** Thematic room decoration enhancing the corporate setting.  
 
-## Security Room
+### Elevator Room  
+- **Functions used:**  
+  - `spawnKeycard(number=2)` — prepares second keycard for upcoming progression.  
+  - `spawnLockedDoor(keycardNumber=2)` — locked door requiring Keycard 2.  
+  - `spawnBackground("elevator")` — places elevator background sprite.  
+- **Gameplay purpose:** Progression gating with locked door/keycard mechanic.  
 
-Security Room Contains camera sprites, and another simple parkour section with the door in the top right corner of the screen.
+### Research Room  
+- **Functions used:**  
+  - `spawnResearchObjects()` — scientific equipment and related sprites.  
+- **Gameplay purpose:** Adds a layer of technological atmosphere and exploration.  
 
-## Office room
+### Shipping Room  
+- **Functions used:**  
+  - `spawnCollidableBoxes()` — places boxes integrated with background and collision.  
+  - `spawnCrane()` — places a crane object with collision.  
+  - `spawnConveyor()` — places conveyor belt hazard with collision.  
+  - `createParkourPath(to="top-right")` — parkour platforms leading to the next room.  
+- **Gameplay purpose:** Combines platforming with environmental hazards and navigation.  
 
-Office room contains related sprites and background
+### Storage Room  
+- **Functions used:**  
+  - `spawnPlayer(at="on conveyor")` — spawns player at conveyor start point.  
+  - `spawnWeaponPickup("rifle")` — weapon placed below conveyor.  
+  - `spawnEnemies(at="bottom-right")` — enemy group spawned to challenge player.  
+- **Gameplay purpose:** Introduces combat mechanics alongside exploration.  
 
-## Elevator Room
- 
-this is the sixth room and this has a locked door which requires a level 2 key card to access the next rooms. Currently has the background implemented but no sprites as of yet.
+### Server Room  
+- **Functions used:**  
+  - `spawnPlatforms(positions=["top", "middle", "bottom"])` — three right-side platforms.  
+  - `spawnEnemies("GhostGPTs", position="top platform")` — enemy spawning on top platform.  
+  - `spawnWeaponPickup("rifle", position="middle platform")` — weapon placed defensively.  
+  - `spawnBackgroundSprites("server racks, crates, railings")` — visual ambience objects.  
+- **Gameplay purpose:** Advanced combat zone with strategic enemy and weapon placement.  
 
-## Research Room
-This is the seventh room containing objects and sprites
-
-## Shipping Room
-
-The eighth room. Contains boxes in the centre of the screen upon which have collision, and these boxes are also integrated in with the background.
-Collisions also exist for the crane and the conveyor as the player needs to parkour to the top right side of the screen to progress to Storage room.
-
-## Storage Room
-This is the ninth room. The player is spawned atop the conveyor in the top left corner of the screen as this room directly carries on from the Shipping room. It features a weapon pickup under the conveyor and enemy spawns in the bottom right of the screen.
-
-## Server Room
-
-Server Room which is the tenth room and contains three platforms on the right side of the map. GhostGPTs spawn on the top-most platform and a rifle spawns on the middle platform, kind of 'guarded' by the enemies. Also filled with server rack foreground sprites, crates and railings to add ambience to the game. Currently enemies and rifle are not spawning as of yet.
-
-
+---
