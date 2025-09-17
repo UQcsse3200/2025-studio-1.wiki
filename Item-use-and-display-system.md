@@ -60,8 +60,8 @@ This method set the selectedSlot to:
 * If player is facing left, weapon is mirrored to the other side.
 
 # UML
+<img width="1108" height="799" alt="Screenshot 2025-09-17 at 11 03 26 AM" src="https://github.com/user-attachments/assets/2d012f52-eb05-4333-9128-e210c37c30f2" />
 
-<img width="5708" height="3756" alt="UML" src="https://github.com/user-attachments/assets/37bdb188-8306-4df7-942f-547a82d52b8e" />
 
 
 # User Interface
