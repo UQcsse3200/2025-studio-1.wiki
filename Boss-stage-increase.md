@@ -32,8 +32,9 @@ Boss1 goes through four main phases based on its current health ratio (currentHe
 ### Fury stage
 * When the HP is less than 50%, it transforms into a new form and becomes larger, the chase speed becomes faster, and the single damage becomes bigger.
 <img width="1015" height="751" alt="image" src="https://github.com/user-attachments/assets/cd667423-f4c4-40a4-b499-1d299fe61d1b" />
+
 ## Boss2 
- this boss goes through the Boss stages by 2 stages
+* this boss goes through the Boss stages by 2 stages
 
 ### normal stage
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/773b95be-6f1e-412d-8bbe-d8a1a188fa73" />
