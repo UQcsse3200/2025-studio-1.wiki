@@ -50,6 +50,8 @@ UML Overview:
 ### Office Room  
 - **Functions used:**  
   - `spawnOfficeSprites()` — places office-themed objects and background details.  
+  - `spawnPlatforms()` — creates four office platforms in fixed positions.
+  - `spawnOfficeProps()` — places office furniture and decorative elements.
 - **Gameplay purpose:** Thematic room decoration enhancing the corporate setting.  
 
 ### Elevator Room  
