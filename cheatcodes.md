@@ -41,7 +41,7 @@ Cheats integrate with existing gameplay via small, focused components and events
 
 
 ## Implementation
-### Registration(In Terminal)
+### 1. Registration(In Terminal)
 
     //com.csse3200.game.ui.terminal.Terminal
     addCommand("disableDamage", new DisableDamageCommand());
@@ -49,7 +49,7 @@ Cheats integrate with existing gameplay via small, focused components and events
     addCommand("pickupAll", new PickupAllCommand());
 
 
-### Disable Damage
+### 2. Disable Damage
 
 File: ui/terminal/commands/DisableDamageCommand.java
 
@@ -62,7 +62,7 @@ Behavior: disableDamage on|off → sets a boolean flag to detect the cheat code 
 
 This implementation depends on the current Health System changes.
 
-### Damage Multiplier
+### 3. Damage Multiplier
 
 File: ui/terminal/commands/DamageMultiplierCommand.java
 
@@ -85,7 +85,7 @@ Typical Integration
     damageMultiplier on       // enable default boost (baseAttack × 10)
     damageMultiplier off      // disable boost
 
-### Pickup All Item
+### 4. Pickup All Item
 
 File: ui/terminal/commands/PickupAllCommand.java
 
@@ -125,24 +125,26 @@ ItemPickUpComponent listens to "pickupAll" and collects all pick-up-able items i
     pickupAll
 
 ## Testing
-### Unit Tests: Verify cheats toggle the correct boolean flags in components (damageBoostEnabled, disableDamage).
-### Integration Tests: 
-    1.Spawn player + enemy, enable cheat, confirm expected damage/health outcomes.
+### 1. Unit Tests: 
+**Parsing & Dispatch**
 
-    2.Validate terminal input parsing (damageMultiplier on, disableDamage off).
+	•Terminal.processMessage() correctly routes damageMultiplier on/off, disableDamage on/off, pickupAll.
+
+### 2. Integration Tests: 
+    **Damage Multiplier**
+	•Spawn player + dummy enemy. Record base damage, enable damageMultiplier, confirm damage scales (e.g., ×10).
+	•Disable and confirm return to base.
+    
+    **Disable Damage**
+	•	Enemy hits player. With disableDamage on, player HP unchanged; with off, HP decreases.
+
+    **Pickup All**
+	•Spawn N items. Call pickupAll. Assert:
+	•Inventory contains min(N, capacity) new entries.
+	•Corresponding world entities are disposed/removed.
+	•No dupes/overflow/exceptions.
 
 ## Known Limitations & Follow-ups
-- Cheats are **one-way** (e.g., `godmode` cannot be disabled once enabled).
+- Cheats reset on game restart (no persistence).
 - No built-in cooldown or rate limiting → players can spam cheats.
-- Cheat effects reset when the game restarts (no persistence).
 - Currently only accessible through the terminal — direct key-combo cheats could be added later.
-
-
-## Usage
-1. Press F1 to open the terminal.
-
-2. Type a cheat code (e.g. damageMultiplier on).
-
-3. Press Enter to apply.
-
-4. Observe changes in combat or UI feedback.
