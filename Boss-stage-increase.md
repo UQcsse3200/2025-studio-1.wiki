@@ -16,6 +16,8 @@ This mechanic increases the tension of the battle and provides clear feedback to
 ## Boss1 
 Boss1 goes through four main phases based on its current health ratio (currentHealth / maxHealth) and recognition range:
 <img width="2048" height="1280" alt="Robot_1" src="https://github.com/user-attachments/assets/8fc97c0e-4253-48e8-b48b-6a4a209a1711" />
+### UML
+<img width="2432" height="662" alt="image" src="https://github.com/user-attachments/assets/9ffce095-ee72-467e-aeb8-b73845eff322" />
 
 ### Wonder stage
 * initial form
