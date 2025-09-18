@@ -43,10 +43,86 @@ Cheats integrate with existing gameplay via small, focused components and events
 ## Implementation
 ### Registration(In Terminal)
 
-// com.csse3200.game.ui.terminal.Terminal
-addCommand("disableDamage",   new DisableDamageCommand());
-addCommand("damageMultiplier", new DamageMultiplierCommand());
-addCommand("pickupAll",        new PickupAllCommand());
+    //com.csse3200.game.ui.terminal.Terminal
+    addCommand("disableDamage", new DisableDamageCommand());
+    addCommand("damageMultiplier", new DamageMultiplierCommand());
+    addCommand("pickupAll", new PickupAllCommand());
+
+
+### Disable Damage
+
+File: ui/terminal/commands/DisableDamageCommand.java
+
+Behavior: disableDamage on|off → sets a boolean flag to detect the cheat code is on
+
+**Usage**
+
+    disableDamage on   // player becomes invulnerable
+    disableDamage off  // back to normal
+
+This implementation depends on the current Health System changes.
+
+### Damage Multiplier
+
+File: ui/terminal/commands/DamageMultiplierCommand.java
+
+Behavior: Sets damageBoostEnabled = true.
+
+    public int getBaseAttack() {
+        if (damageBoostEnabled) {
+            return baseAttack * 10;
+        }
+        return baseAttack;
+    }
+
+By default it’s ×10, but can be extended to configurable multipliers.
+
+Typical Integration
+	•In WeaponsStatsComponent#getBaseAttack(), apply the multiplier when enabled
+
+**Usage**
+ 
+    damageMultiplier on       // enable default boost (baseAttack × 10)
+    damageMultiplier off      // disable boost
+
+### Pickup All Item
+
+File: ui/terminal/commands/PickupAllCommand.java
+
+Behavior: Finds the local player and triggers player.getEvents().trigger("pickupAll").
+ItemPickUpComponent listens to "pickupAll" and collects all pick-up-able items in the current level (inventory capacity rules still apply).
+
+    private void onPickupAll() {
+        if (inventory == null) {
+            logger.warn("pickupAll: inventory not found on player");
+            return;
+        }
+        //pickup all entities at once
+        var entities = ServiceLocator.getEntityService().getEntities();
+        int picked = 0;
+
+        for (Entity candidate : entities) {
+            if (candidate == entity) continue;
+            //only pickup ItemComponet
+            if (candidate.getComponent(ItemComponent.class) == null) continue;
+
+            // If the bag is full, then return false
+            boolean added = inventory.addItem(candidate);
+            if (added) {
+                candidate.dispose();
+                picked++;
+            } else {
+                logger.info("pickupAll: inventory full after picking {} item(s)", picked);
+                break;
+            }
+        }
+
+        logger.info("pickupAll: finished, picked {} item(s)", picked);
+    }
+
+**Usage**
+
+    pickupAll
 
 ## Testing
 ### Unit Tests: Verify cheats toggle the correct boolean flags in components (damageBoostEnabled, disableDamage).
