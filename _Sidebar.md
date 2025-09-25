@@ -27,8 +27,8 @@
 <details>
   <summary>Enemy</summary>
 
-  * [Summary and Art](Enemies-Summary-and-Art)
-  * [Core Functionality](Enemy---Core-Functionality)
+  * [Summary and Art](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art)
+  * [Core Functionality](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-%E2%80%90-Core-Functionality)
   * [Movement](Enemy-AI)
   * [Damage Animations](Enemy-Damage-Animations)
   * [Reward Component](Reward-Component)
