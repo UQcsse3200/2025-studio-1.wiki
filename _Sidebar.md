@@ -27,9 +27,15 @@
 <details>
   <summary>Enemy</summary>
 
+  * [Summary and Art](Enemies-Summary-and-Art)
+  * [Core Functionality](Enemy---Core-Functionality)
+  * [Movement](Enemy-AI)
+  * [Damage Animations](Enemy-Damage-Animations)
   * [Reward Component](Reward-Component)
   * [Particle Spawner Component](Particle-Spawner-Component)
   * [Health Bar](Enemy-Health-Bar)
+  * [Waves and Spawning](Enemy-Waves-and-Spawning)
+
 </details>
 
 <details>
