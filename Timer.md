@@ -1,0 +1,1 @@
+Timer is a simple utility for tracking countdowns during the game. It integrates with GameTime to measure elapsed time and can be paused, resumed, or queried for remaining time. It is designed to work with the game’s UI and screen systems, such as the end screen, to display elapsed or remaining time.
