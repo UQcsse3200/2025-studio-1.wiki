@@ -9,7 +9,7 @@ These are both handled through the following dedicated services:
 
 # Usage
 
-For **music**, once the player has launched into the main menu, the music will automatically start playing. If the player would like the music to stop, they can go into the settings menu and untick the box next to the music button. Clicking apply after unticking will then make the music stop playing
+For **music**, once the player has launched the game and entered the main menu, the music will automatically start playing. If the player would like the music to stop, they can go into the settings menu and untick the box next to the music button. Clicking apply after unticking will then make the music stop playing
 
 <img width="625" height="550" alt="Screenshot 2025-09-29 165750" src="https://github.com/user-attachments/assets/d128916b-9077-49e1-94b2-2e7ad904c168" />
 <img width="559" height="498" alt="Screenshot 2025-09-29 165917" src="https://github.com/user-attachments/assets/daddc7e9-6f31-4ef1-8066-019fdf172ecb" />
