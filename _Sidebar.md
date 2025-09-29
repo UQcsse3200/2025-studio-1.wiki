@@ -74,7 +74,7 @@
   * [Pausemenu](PauseMenu)
   * [GameScreen](GameScreen)
   * [MainMeny](MainMenu)
-
+  * [Leaderboard](Leaderboard)
 
 </details>
 
@@ -131,7 +131,6 @@
   * [Game Screens](Game-Screens)
   * [HUD Elements](HUD-Elements)
   * [Game Area](Game-Areas)
-  * [Leaderboard](Leaderboard)
 </details>
 
 
