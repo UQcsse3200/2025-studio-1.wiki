@@ -131,6 +131,7 @@
   * [Game Screens](Game-Screens)
   * [HUD Elements](HUD-Elements)
   * [Game Area](Game-Areas)
+  * [Leaderboard](Leaderboard)
 </details>
 
 
