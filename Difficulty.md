@@ -9,7 +9,7 @@ The difficulty was designed so that the enemies get harder as the game progresse
 - Hard
 - Insane
 
-A Difficulty class is used to hold the difficulty type throughout the game, and has a method where a room area would invoke it with the room area's room number, and gets returned a float ready to call NPC Factory.
+A Difficulty class is used to hold the difficulty type throughout the game, and has a method where a room area would invoke it with the room area's room number, and gets returned a float ready to call NPC Factory. It has been designed so that the room numbers are expected between 1 and 15.
 
 ## Diagrams
 
@@ -25,3 +25,19 @@ This sequence diagram displays the sequence of events:
 
 ### Sequence Diagram
 
+<img width="997" height="1003" alt="DifficultySequencediagram" src="https://github.com/user-attachments/assets/c770a7dd-d605-4515-a44a-1ee0cfffef70" />
+
+## Adding / Changing Difficulties
+
+In order to add a difficulty, need to:
+- Add another enum option in DifficultyType.java with a specified float constant
+- Creating another button in DifficultyMenuDisplay.java that applies the difficulty
+
+In order to change the scaling, need to:
+
+- Change the getRoomDifficulty function in Difficulty.java
+- Can also change the 'baseline' difficulty for the already set difficulties by changing their float in DifficultyType.java
+
+## Testing
+Refer to this wiki page for testing:
+...
