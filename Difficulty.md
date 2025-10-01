@@ -5,7 +5,7 @@ The functionality for the difficulty setting is outlined in this wiki page. It m
 The difficulty was designed so that the enemies get harder as the game progresses. Furthermore, there is an option at the start of the game for the player to choose a preset difficulty, which would affect the 'baseline' difficulty for the enemies. The 4 following difficulties are present in the game so far:
 
 - Easy
-- Medium
+- Normal
 - Hard
 - Insane
 
