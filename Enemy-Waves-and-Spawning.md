@@ -9,6 +9,15 @@ As of the writing of this page, enemies no longer spawn on the map when the game
 
 Once the `waves` command has been entered, enemies will now spawn on the map. The number and type of enemies are decided based on the floor the player is in which is described in more detail [below](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning#wave-composition-and-cycles). The difficulty of the enemies also scales with the floor that the player is in so as to keep the game challenging as the player progresses through the game (more about this, [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning#wave-composition-and-cycles)). The enemies will always spawn at the same location on the map so as to reduce variability in the early game. Also, floors 4 and higher will have two waves of enemies spawning with a delay of 5 seconds after the player has defeated all the enemies in the first wave.
 
+To improve the player's situational awareness during enemy waves, a wave info display has been added to the game UI. This display shows the following information:
+- Current wave number (waves spawned)
+- Maximum waves
+- Delay between waves in seconds (e.g., Next wave in: 4s)
+
+The wave info display can be seen at the top-left corner of the screen once the first wave is spawned. It disappears after all sets of waves of the `waves` command are cleared.
+
+<img height="500" alt="Screenshot 2025-10-02 13-51-50" src="https://github.com/user-attachments/assets/15af5f6a-50aa-4a50-add8-0e31d8374d3d" />
+
 ## Wave Composition and Cycles
 ### Floor 1
 There will be 4 [Deepspin](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#deepspin) enemies spawning at the top of room with [turret](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemies-Summary-and-Art#turret) spawning on the floor of the current room. All of these enemies will have their base stats as described in the [config](../blob/main/source/core/assets/configs/NPCs.json) file. 
