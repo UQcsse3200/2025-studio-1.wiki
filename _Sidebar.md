@@ -54,6 +54,7 @@
   * [Pistol](Pistol)
   * [Rifle](Rifle)
   * [Dagger](Dagger)
+  * [RocketLauncher](RocketLauncher)
   * [Projectiles](Projectiles)
   * [ProjectileLauncherComponent](ProjectileLauncherComponent)
   * [Attachments](Attachments)
