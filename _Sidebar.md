@@ -35,6 +35,7 @@
   * [Particle Spawner Component](Particle-Spawner-Component)
   * [Health Bar](Enemy-Health-Bar)
   * [Waves and Spawning](Enemy-Waves-and-Spawning)
+  * [Flying Enemy Obstacle Avoidance and Stuck Detection](Flying-Enemy-Obstacle-Avoidance-and-Stuck-Detection)
 
 </details>
 
