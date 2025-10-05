@@ -1,6 +1,10 @@
 # Rocker Launcher Weapon
 The rocket launcher is a weapon that launches a homing rocket at the enemy that deals high damage and leaves an explosion in its wake
 
+## Stats
+- **Damage**: 80
+- **Magazine Capacity**: 1 rocket
+- **Reload Time**: 2 seconds
 ## Description
 
 ## Assets
