@@ -5,7 +5,6 @@ The rocket launcher is a weapon that launches a homing rocket at the enemy that 
 - **Damage**: 80
 - **Magazine Capacity**: 1 rocket
 - **Reload Time**: 2 seconds
-## Description
 
 ## Assets
 ### Rocket Launcher
