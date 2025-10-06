@@ -5,13 +5,13 @@ The pause menu is a visual overlay that appears on top of gameplay, providing th
 ## Paused Screen
 Pressing the `ESC` key during the game brings up the pause menu.
 <p align="left">
-<img src="https://raw.githubusercontent.com/UQcsse3200/2025-studio-1/5b961855a04042369926ca74af960ce196caf71c/assets/wiki/paused_screen.png" width="800"><br>
+<img src="https://github.com/UQcsse3200/2025-studio-1/blob/31f8efa8c43c670350b98f8d2fe3b7fc39528e33/assets/wiki/paused_screen.png" width="800"><br>
 </p>
 
 ## Resumed Screen
 Clicking the `Resume` button resumes the game.
 <p align="left">
-<img src="https://raw.githubusercontent.com/UQcsse3200/2025-studio-1/5b961855a04042369926ca74af960ce196caf71c/assets/wiki/resume_screen.png" width="800"><br>
+<img src="https://github.com/UQcsse3200/2025-studio-1/blob/31f8efa8c43c670350b98f8d2fe3b7fc39528e33/assets/wiki/resume_screen.png" width="800"><br>
 </p>
 
 # Implementation
