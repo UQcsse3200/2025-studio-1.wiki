@@ -7,7 +7,8 @@ First, the `InteractableStationFactory` creates a base station which contains th
 To specify which type of station this is, the `Benches` enum is used, along with `Config` files. For example, the `HealthBenchConfig` will be used to create the Health Bench Station.
 
 ## Example
-<img width="1278" height="895" alt="image" src="https://github.com/user-attachments/assets/fa2a1140-9c9b-43c8-9dc8-4e71c61222d1" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/fa2a1140-9c9b-43c8-9dc8-4e71c61222d1" />
+
 The player can walk up the the table, and it will display text in the middle of the screen prompting the user. When they interact with the bench, it will play the sound and update the text.
 
 ## UML 
