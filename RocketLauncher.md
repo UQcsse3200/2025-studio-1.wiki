@@ -15,9 +15,12 @@ This was generated from ChatGPT
 <img width="400" height="400" alt="Rocket Asset" src="https://github.com/user-attachments/assets/13d8147d-9f5b-459c-a624-cd64afdf5903" />
 
 ### Rocket Explosion Animation
-[Source](https://www.freepik.com/free-vector/video-game-explosion-animation-pixel-art-explosion-animation-frames_13437690.htm#fromView=keyword&page=1&position=0&uuid=a1303aff-33a2-4279-8e6a-c3965b45c6e8&query=Pixel+art+explosion)
+
 <img width="400" height="400" alt="Explosion SpriteSheet" src="https://github.com/user-attachments/assets/ea815b6d-471b-401c-9965-7741fc15756b" />
 
+![sprite-animation](https://github.com/user-attachments/assets/0e3edf43-c7db-452d-9c51-48e1e47df863)
+
+[Source](https://www.freepik.com/free-vector/video-game-explosion-animation-pixel-art-explosion-animation-frames_13437690.htm#fromView=keyword&page=1&position=0&uuid=a1303aff-33a2-4279-8e6a-c3965b45c6e8&query=Pixel+art+explosion)
 ## Testing Plan
 | File | Testing Done|
 |----------|----------|
