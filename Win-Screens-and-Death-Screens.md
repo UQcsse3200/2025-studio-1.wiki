@@ -11,7 +11,7 @@ The Death Screen UI includes:
 * Two buttons:
     * Try Again -> restarts the game
     * Main Menu -> returns to the main menu
-<img width="720" alt="Screenshot 2025-08-31 at 8 22 29 PM" src="https://github.com/user-attachments/assets/87b32720-d572-4cee-bf7b-d75317d7412d" />
+<img width="720" alt="Screenshot 2025-08-31 at 8 22 29 PM" src="https://github.com/UQcsse3200/2025-studio-1/blob/f80b69c447a889f9cb1083750790ebba84023f51/assets/wiki/death_screen.png" />
 
 ## Win Screen
 The Win Screen can be triggered manually through the in-game terminal:
@@ -23,7 +23,7 @@ The Win Screen UI includes:
 * Two buttons:
     * Continue -> (currently unimplemented)
     * Main Menu -> returns to the main menu
-<img width="720" alt="win_screen" src="https://github.com/user-attachments/assets/1fbd5b19-5bd0-4cba-819e-17b783bd065c" />
+<img width="720" alt="win_screen" src="https://github.com/UQcsse3200/2025-studio-1/blob/f80b69c447a889f9cb1083750790ebba84023f51/assets/wiki/win_screen.png" />
 
 # Death Screen Implementation
 ## MainGameScreen
