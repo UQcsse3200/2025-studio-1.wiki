@@ -6,7 +6,7 @@ Only one screen is shown at a time and `GDXGame.java` contains functionality for
 The game includes five primary screens: the Main Menu Screen, Main Game Screen, Settings Screen, Tutorial Screen, and Difficulty Screen.
 
 ## Main Menu Screen
-The Main Menu Screen is the starting screen of the game.
+The Main Menu Screen is the starting screen of the game, providing navigation to all other primary screens. 
 <p align="left">
 <img src="https://github.com/UQcsse3200/2025-studio-1/blob/8d806cb5aaf0419670e1d02ca55a7abb3a5f8cc5/assets/wiki/main_screen.png" width="500">
 </p>
