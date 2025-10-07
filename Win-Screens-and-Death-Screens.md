@@ -1,13 +1,10 @@
 # Overview
-The `DeathScreenDisplay` and `WinScreenDisplay`class classes show the game's end screens. 
-The Death Screen is responsible displaying the "defeated" screen from main game screen when the player dies. It displays game status information such as current round and elapsed time, and provides options for user to either restart the game or return to main menu. The Win Screen appears when the player wins, displaying "Victory" message with similar information and options to continue or return to main menu.
+The `DeathScreenDisplay` and `WinScreenDisplay`classes show the game's end screens. The Death Screen is responsible displaying the "defeated" screen from main game screen when the player dies. It displays game status information such as current round and elapsed time, and provides options for user to either restart the game or return to main menu. The Win Screen appears when the player wins, displaying "Victory" message with similar information and options to continue or return to main menu.
 
-# Example
 ## Death Screen
-When player dies (player's health reaches 0), the Main Game Screen switches to the Death Screen
-The Death Screen UI includes:
+When player dies (player's health reaches 0 or timer counts down to 0), the Main Game Screen switches to the Death Screen. The Death Screen UI includes:
 * "Defeated" title in red
-* Labels for Round and Time (currently hardcoded as `Round: 1` and `Time: 00:00`
+* Labels for Round and Time
 * Two buttons:
     * Try Again -> restarts the game
     * Main Menu -> returns to the main menu
@@ -19,9 +16,9 @@ The Win Screen can be triggered manually through the in-game terminal:
 * Enter the command: `winscreen`
 The Win Screen UI includes:
 * "Victory" title in green
-* Labels for Round and Time (currently hardcoded as `Round: 1` and `Time: 00:00`
+* Labels for Round and Time
 * Two buttons:
-    * Continue -> (currently unimplemented)
+    * Continue -> starts a new game
     * Main Menu -> returns to the main menu
 <img width="720" alt="win_screen" src="https://github.com/UQcsse3200/2025-studio-1/blob/f80b69c447a889f9cb1083750790ebba84023f51/assets/wiki/win_screen.png" />
 
