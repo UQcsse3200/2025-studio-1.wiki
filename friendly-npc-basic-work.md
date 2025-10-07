@@ -12,9 +12,6 @@ Built using the Entity Component System (ECS) architecture, it ensures modularit
 ### NpcDialogueDataComponent — Stores dialogue content (speaker name, portrait path, and text lines).
 ### DialogueDisplay — Displays dialogue UI and manages user input (click to continue).
 
-Blue arrows represent composition (attached to same Entity).
-Green arrows represent runtime dependencies (e.g., player reference, services, factories).
-
 ## Interaction Flow
 
 ### 1. Tip Display Flow
@@ -137,40 +134,7 @@ ServiceLocator.getEntityService().register(npc);
 - Fonts are instantiated once per UI creation.
 - Tips and dialogues only spawn/unspawn when necessary.
 
-## Testing Strategy
 
-### Unit Tests
-#### TipComponent
-- Spawns tip when player enters range.
-- Removes and disposes tip when player leaves range.
-
-#### NpcInterationComponent
-- [F] shows dialogue and triggers "npcDialogueStart".
-- [ESC] hides dialogue and triggers "npcDialogueEnd".
-
-#### NpcDialogueDataComponent
-- Verifies null safety and defensive copying.
-
-#### DialogueDisplay
-- showFirst() displays first line correctly.
-- nextOrHide() cycles through all lines and hides properly.
-
-### Integration Tests
-- Combined behavior: tip appears → [F] starts dialogue → clicking advances → [ESC] closes.
-- Verifies correct event flow (npcDialogueStart → npcDialogueEnd).
-
-## Known Limitations
-- Portrait rendering is stored but not yet drawn in dialogue UI.
-- No localization system (currently hardcoded English strings).
-- Accessibility (font size, color contrast) improvements planned.
-- Input system only supports keyboard (Input.Keys.F).
-
-## Future Extensions
-- Add branching dialogues and quest integration.
-- Display portrait images inside dialogue box.
-- Add voice or sound feedback for interactions.
-- Enable controller or mouse interaction.
-- Expand companion behavior system using similar structure.
 
 ## Conclusion
 The Friendly NPC subsystem establishes the foundation for all interactive non-hostile characters.
