@@ -49,6 +49,8 @@ Branch: npc-improved
 * Safe no-op when player is null, lacks CombatStatsComponent, or is dead.
 
 * Multiple ends → multiple heals (unless cooldown blocks).
+## **AssistorTaskComponentTest**
+
 # Pass / Fail criteria
 ## Pass criteria:
 * No test throws; expected event (npcDialogueEnd) is emitted exactly once at the end；
