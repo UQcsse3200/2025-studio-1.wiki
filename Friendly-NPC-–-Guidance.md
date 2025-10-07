@@ -85,7 +85,7 @@ source/core/src/test/com/csse3200/game/components/friendlynpc/*.java
 
 ## Run
 ```java
-./gradlew clean test
+./gradlew clean build run
 ```
 
 # Known Limitations
