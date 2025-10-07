@@ -4,7 +4,7 @@ It provides follow, assist, and remote‑control functionalities, enabling compa
 The system is implemented using modular ECS components for flexibility and ease of integration across different maps or missions.
 
 # UML 
-<img width="1350" height="1562" alt="image" src="https://github.com/user-attachments/assets/9e96e191-7dbf-4d8b-8b2d-2bb3c1b14f67" />
+<img src="https://github.com/user-attachments/assets/9e96e191-7dbf-4d8b-8b2d-2bb3c1b14f67" width="600" alt="image" />
 
 The UML diagram shows how each component interacts within the system:
 
