@@ -9,6 +9,8 @@ When player dies (player's health reaches 0 or timer counts down to 0), the Main
     * Try Again -> restarts the game
     * Main Menu -> returns to the main menu
 <img width="720" alt="Screenshot 2025-08-31 at 8 22 29 PM" src="https://github.com/UQcsse3200/2025-studio-1/blob/f80b69c447a889f9cb1083750790ebba84023f51/assets/wiki/death_screen.png" />
+<br>
+<sub><sup>Background image generated with ChatGPT</sup></sub>
 
 ## Win Screen
 The Win Screen can be triggered manually through the in-game terminal:
@@ -21,6 +23,8 @@ The Win Screen UI includes:
     * Continue -> starts a new game
     * Main Menu -> returns to the main menu
 <img width="720" alt="win_screen" src="https://github.com/UQcsse3200/2025-studio-1/blob/f80b69c447a889f9cb1083750790ebba84023f51/assets/wiki/win_screen.png" />
+<br>
+<sub><sup>Background image generated with ChatGPT</sup></sub>
 
 # Death Screen Implementation
 ## MainGameScreen
