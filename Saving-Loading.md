@@ -34,3 +34,5 @@ For testing these functions (future implementation ) adjust the valid savefile o
 ## Testing 
 loading tests will be added in sprint 4 (i ran out of time i have no idea how it takes me so long to make file loading and saving) As far as testing goes at the moment it is a manual check of looking at the json file and comparing if it can save and load in the proper information thats been parsed through it. 
 
+Currently due to the setbacks from small errors the testing is not implemented properly and as of [07/10] is causing a test case failure this will be refactored out in the next sprint. The errors recieved were due to a small minor change in the fileloader class that went completely unoticed (changed a value to Object in json.fromjson()) and problems stemming from the way the saved files were written where some were public and so were getting written in but not being able to be accessed. 
+
