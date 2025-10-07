@@ -83,7 +83,7 @@ flowchart LR
 ### UML
 <img width="3840" height="646" alt="Untitled diagram | Mermaid Chart-2025-10-07-042832" src="https://github.com/user-attachments/assets/19f3d5f1-206c-49c0-a1a9-e274deed9527" />
 
-
+### Testing
 
 ### Dependencies
 Score Tracking System → provides round completion data (time + currency).
