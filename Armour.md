@@ -10,3 +10,13 @@ The following is a UML diagram which shows the relationships between the various
 <img width="510" height="450" alt="armour-uml (1)" src="https://github.com/user-attachments/assets/6a4dae5f-241c-4955-ab0f-f43004f7376e" />
 </p>
 
+# Sequence Diagram
+
+The following is a UML diagram which shows the relationships between the various armour classes:
+<p align = "center">
+<img width="451" height="236" alt="armour-seq-diagram" src="https://github.com/user-attachments/assets/e25f508c-23ad-4c01-81eb-2947de416439" />
+</p>
+
+
+
+
