@@ -83,6 +83,10 @@ flowchart LR
 ### UML
 <img width="3840" height="646" alt="Untitled diagram | Mermaid Chart-2025-10-07-042832" src="https://github.com/user-attachments/assets/19f3d5f1-206c-49c0-a1a9-e274deed9527" />
 
+### Sequence Diagram
+<img width="1704" height="737" alt="Screenshot 2025-10-07 at 4 24 14 PM" src="https://github.com/user-attachments/assets/1af06b6c-8f60-406e-bb17-1c5493f04d1c" />
+
+
 ### Testing
 
 ### Dependencies
