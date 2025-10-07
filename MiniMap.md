@@ -10,4 +10,4 @@ The mini-map can be brought up by pressing `TAB` while in game (after pressing p
 TBA
 
 # Backend
-TBA
+The backend is composed of the Minimap class, which handles all the logic behind positioning, scaling and representing the mini map. It runs independent of the front end and the documentation for the class can be found here: [MiniMap Backend](url)
