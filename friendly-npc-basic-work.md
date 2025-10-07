@@ -118,23 +118,6 @@ npc.setPosition(10f, 5f);
 ServiceLocator.getEntityService().register(npc);
 ```
 
-## Assets and Integration
-
-### Required Assets
-- images/NpcDialogue.png — Dialogue box background.
-- images/portraits/*.png — NPC portraits (optional).
-- images/tip/*.png — Tip icons (optional).
-
-### Dependencies
-- RenderService.getStage() must be initialized before DialogueDisplay.create().
-- ResourceService preloads dialogue and tip textures.
-
-### Performance
-- Components are lightweight.
-- Fonts are instantiated once per UI creation.
-- Tips and dialogues only spawn/unspawn when necessary.
-
-
 
 ## Conclusion
 The Friendly NPC subsystem establishes the foundation for all interactive non-hostile characters.
