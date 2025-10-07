@@ -6,8 +6,16 @@ The mini-map can be brought up by pressing `TAB` while in game (after pressing p
 # Class Diagram
 ![MinimapUML](https://github.com/user-attachments/assets/14ae550b-fce5-4936-9024-716afd89fc9d)
 
-# Complete Mini-map Image
-TBA
+# Mini-map Images
+Each room's image separately can be found [here](../blob/main/source/core/assets/images/minimap-images).
+
+## Complete mini map image
+<img width="19200" height="720" alt="Full_minimap" src="https://github.com/user-attachments/assets/d7e2ffc0-3652-4bc7-9d61-aceed4f99075" />
+
+## Locked image
+<img width="1280" height="720" alt="Locked" src="https://github.com/user-attachments/assets/59f5835f-d8a6-41f9-a87e-11ebb85d0f6f" />
+
+In the case where the player has not yet visited a room, the room images as seen in the complete image will be replaced by the lock image above.
 
 # Backend
 The backend is composed of the Minimap class, which handles all the logic behind positioning, scaling and representing the mini map. It runs independent of the front end and the documentation for the class can be found here: [MiniMap Backend](https://github.com/UQcsse3200/2025-studio-1/wiki/MiniMap-Backend)
