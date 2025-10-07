@@ -1,10 +1,13 @@
 The Casino contains minigames which the player can play and gamble money.
 
-## Casino Room
+## CasinoGameArea
+[**Casino Room**](https://github.com/UQcsse3200/2025-studio-1/wiki/CasinoGameArea)
 
 ## Minigames
 
 [**Blackjack**](https://github.com/UQcsse3200/2025-studio-1/wiki/Black-Jack)
+
+[**WhackAMole**](https://github.com/UQcsse3200/2025-studio-1/wiki/Whack%E2%80%90A%E2%80%90Mole)
 
 TODO: link each games wiki page
 
