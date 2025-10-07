@@ -45,6 +45,6 @@ Has the following unit tests:
 - ```RoomProgression()```: Tests that increasing the float argument in ```getRoomDifficulty``` returns a higher float number (testing that rooms progress throughout the game) as well as tests that the return number is in a reasonable float factor (between 0f and 5f)
 - ```diffProgression()```: Tests that increasing the difficulty set (i.e. choosing Easy vs Insane) makes ```getRoomDifficulty``` return a higher number as well as tests that the return number is in a reasonable float factor (between 0f and 5f)
 - ```testExtremes()```: tests the easiest possible difficulty is at least more than 0f, and tests that the most hardest difficulty is at most 5f (to test that the progression doesn't go outside what is expected)
-- ```testGameStartsWithDifficulty()```: tests that when the game is started, that a difficulty is always set
+- Logging is used as well to show what difficulty is applied on button pressing, difficulty switching, as well as on game start, when the game is played.
 
 If more difficulties that are easier or harder are added, it's important to update these unit tests with additional float scaling. The current unit tests are made with a bit of room (Insane only goes up a little over 4f) so that there is still 'room' to add more difficulties. Furthermore, if the start game functionality is changed, making sure that a difficulty is set is imperative because the functionality and would crash the game if ServiceLocator does not have a difficulty.
