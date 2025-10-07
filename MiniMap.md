@@ -10,7 +10,7 @@ The mini-map can be brought up by pressing `TAB` while in game (after pressing p
 Each room's image separately can be found [here](../blob/main/source/core/assets/images/minimap-images).
 
 ## Complete mini map image
-<img width="19200" height="720" alt="Full_minimap" src="https://github.com/user-attachments/assets/d7e2ffc0-3652-4bc7-9d61-aceed4f99075" />
+![minimap_gif](https://github.com/user-attachments/assets/e3c89f4c-30fa-4493-b1b2-6375928cec95)
 
 ## Locked image
 <img width="1280" height="720" alt="Locked" src="https://github.com/user-attachments/assets/59f5835f-d8a6-41f9-a87e-11ebb85d0f6f" />
