@@ -60,6 +60,7 @@
   * [Attachments](Attachments)
   * [Reload‐system](Reload‐system)
   * [Active Projectiles](ActiveProjectiles)
+  * [Knockback Resistance System](Knockback‐Resistance‐System)
 
 </details>
 <details>
