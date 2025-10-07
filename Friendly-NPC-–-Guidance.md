@@ -23,6 +23,46 @@ A floating “Guidance NPC” that gives story hints and micro-objectives. It ho
 * images/guidance_npc.atlas containing animation robot_fire.
 
 # Code Samples
+## Spawning of npc
+```java
+private void spawnGuidanceNpc() {
+        var waypoints = List.of(new Vector2(12f, 7f), new Vector2(18f, 7f), new Vector2(25f, 12f));
+        Entity guide = FriendlyNPCFactory.createGuidanceNpc(player, waypoints);
+
+        spawnEntityAt(guide, new GridPoint2((int) player.getPosition().x + 2, (int) player.getPosition().y), true, true);
+
+        AnimationRenderComponent arc = guide.getComponent(AnimationRenderComponent.class);
+        arc.startAnimation("robot_fire");   // start anim
+        guide.setScale(1.2f, 1.2f);       // pick a size you like
+    }
+```
+## What the factory attaches
+```java
+TextureAtlas atlas = ServiceLocator.getResourceService()
+                .getAsset("images/guidance_npc.atlas", TextureAtlas.class);
+
+AnimationRenderComponent arc = new AnimationRenderComponent(atlas);
+arc.addAnimation("robot_fire", 0.12f, Animation.PlayMode.LOOP);
+
+Entity npc = new Entity()
+        .addComponent(arc)
+        .addComponent(new HoverBobComponent(0.08f, 2.0f))
+        .addComponent(new NpcTwoOptionMenuComponent())
+        .addComponent(new NpcLeadComponent(List.of(
+               new Vector2(12f, 7f),
+               new Vector2(18f, 7f),
+               new Vector2(25f, 12f)
+        ), 2.2f, 0.6f))
+        .addComponent(new NpcProximityGateComponent(player, 3f))
+        .addComponent(new NpcDebugKeyInteractionComponent())
+        .addComponent(new NpcDialogueDataComponent(
+                 "Guide!", "", new String[]{
+                 "Welcome, pilot.",
+                 "Follow the beacons to reach the safe zone.",
+                 "Ping me if you need directions again."
+        }))
+        .addComponent(new DialogueDisplay());
+```
 
 # Test
 
