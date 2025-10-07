@@ -77,6 +77,7 @@
   * [GameScreen](GameScreen)
   * [MainMeny](MainMenu)
   * [Leaderboard](Leaderboard)
+  * [Selecting Character](Selecting Character)
 
 </details>
 
