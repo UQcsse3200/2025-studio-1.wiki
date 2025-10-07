@@ -7,12 +7,10 @@ A simple Whack-A-Mole mini-game inside the CasinoGameArea, accessing the game by
 **Mole sprite**  
 <img width="253" height="200" alt="mole" src="https://github.com/user-attachments/assets/cbe970f5-842e-439d-a334-9b2a59712b57" />
 
+[Source](https://www.vhv.rs/viewpic/hwwohxJ_transparent-whack-a-mole-clipart-diglett-png-png/)
+
 **In-game UI (modal)**  
 <img width="452" height="332" alt="ui" src="https://github.com/user-attachments/assets/34b0c199-c090-4565-a9f2-1f64251d6d19" />
-
-## Reference
-Mole png: https://www.vhv.rs/viewpic/hwwohxJ_transparent-whack-a-mole-clipart-diglett-png-png/
-
 
 ## What’s Included
 
