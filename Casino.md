@@ -9,6 +9,8 @@ The Casino contains minigames which the player can play and gamble money.
 
 [**WhackAMole**](https://github.com/UQcsse3200/2025-studio-1/wiki/Whack%E2%80%90A%E2%80%90Mole)
 
+[**Slots**](https://github.com/UQcsse3200/2025-studio-1/wiki/Slots)
+
 TODO: link each games wiki page
 
 ## BettingComponent
