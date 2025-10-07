@@ -1,8 +1,8 @@
 # Manual UI Test Plan
 ## Death Screen
 Objective: Verify Screen loads correctly when player dies
-* Setup: Start the main game and allow player character to lose all health
-* Execution: Let player character dies by getting ghosts' attack
+* Setup: Start the main game
+* Execution: Let player character die by getting attacked by enemies or let timer counts down to 0
 * Expected Outcomes:
     * Death Screen is displayed
     * Background image (death_screen_background.png) is shown
@@ -12,7 +12,7 @@ Objective: Verify Screen loads correctly when player dies
 
 Objective: Verify "Try Again" button restarts the game
 * Setup: Load the Death Screen
-* Execution: Click "Try Again" button
+* Execution: Click the "Try Again" button
 * Expected Outcomes:
     * Debug log: "Try Again Button clicked" is recorded    
     * Screen switches to Main Game screen
@@ -20,7 +20,7 @@ Objective: Verify "Try Again" button restarts the game
 
 Objective: Verify "Main Menu" button switches to Main Menu screen
 * Setup: Load the Death Screen
-* Execution: Click "Main Menu" button
+* Execution: Click the "Main Menu" button
 * Expected Outcomes:
     * Debug log: "Main Menu Button clicked" is recorded    
     * Screen switches to Main Menu screen
@@ -40,7 +40,7 @@ Objective: Verify Win Screen loads correctly
 
 Objective: Verify "Main Menu" button restarts the game
 * Setup: Load the Win Screen
-* Execution: Click "Main Menu" button
+* Execution: Click the "Main Menu" button
 * Expected Outcomes:
     * Debug log: "Main Menu Button clicked" is recorded    
     * Screen switches to Main Menu screen
@@ -55,7 +55,7 @@ Objective: Verify Pause Screen loads correctly
     * Debug log: "ESC pressed" is recorded   
     * Pause Screen overlay is displayed
     * Player character, enemies, and timer stop moving
-    * Player character cannot move using W, A, S, D keys
+    * Player character cannot be moved
     * Buttons ("Resume", "Restart" and "Main Menu") are visible and clickable
 
 Objective: Verify "Resume" button continues the game
@@ -64,7 +64,7 @@ Objective: Verify "Resume" button continues the game
 * Expected Outcomes:
     * Debug log: "Resume button clicked" is recorded
     * Pause Screen overlay is removed
-    * Game resumes from paused state (player character, enermies, and timer start moving again)
+    * Game resumes from paused state (enemies and timer start moving again; player character can be moved)
 
 Objective: Verify "Restart" button restarts the game
 * Setup: Load the Pause Screen overlay
