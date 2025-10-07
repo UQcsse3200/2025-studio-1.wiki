@@ -14,7 +14,20 @@ This Sprint introduced the core foundations and classes necessary for the saving
 The Save file is in json format and is outputted like above allowing the future implementation of libgdx json code methods to manipulate the classes that will need to be loaded.
 
 # Sprint 3
-This sprint refactored the entire saving and loading system to streamline, allow easy reading and address some of the bugs that were in place 
+This sprint refactored the entire saving and loading system to streamline, allow easy reading and address some of the bugs that were in the code. This included a redesign and adjusted the code to be in proper Json format to allow easy reading. The creation of a SaveGame file and its 3 nested classes improves the readability of the json file and allows easier manipulation for future extension. 
+
+## UML 
+<img width="813" height="596" alt="image" src="https://github.com/user-attachments/assets/98bff52c-a6f4-4794-8c38-c135acf016f8" />
+
+## sequence diagram 
+see below for a sequence diagram up to the point of creating a entity at which point it gets far too hard to follow as it goes into the components unique to each item type <br>
+<img width="716" height="712" alt="image" src="https://github.com/user-attachments/assets/6cdf4162-c049-4a16-802f-5f0c7d7fe4b0" /> <br>
+
+## example of inventory
+the current example of the inventory when saved<br>
+
+<img width="297" height="875" alt="image" src="https://github.com/user-attachments/assets/c408e819-25fe-470b-a0a9-e244b73ca84f" />
 
 ## Testing 
-loading tests will be added in sprint 3
+loading tests will be added in sprint 4 (i ran out of time i have no idea how it takes me so long to make file loading and saving) As far as testing goes at the moment it is a manual check of looking at the json file and comparing if it can save and load in the proper information thats been parsed through it. 
+
