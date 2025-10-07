@@ -41,16 +41,45 @@ The initial scope is limited to local session storage only: leaderboard entries 
 ### 3. Score Submission Flow
 
 * Automatically records player data (time + currency) when a round ends.
-* Appends new entries in chronological order (e.g., Run 1, Run 2, Run 3).
+* Appends new entries in highest order of score(e.g., Round 1, Round 3, Round 2).
+* On death/win screen, the player can access the leaderboard using a dedicated button.
+* Upon exiting the game, all leaderboard data is cleared from memory.
 
+**Example Flow:**
+
+1. Start the game: leaderboard is empty.
+2. High score is set to 0. 
+3. Complete Round 1: data stored as Round 1 (time + currency).
+4. High score updates as we play rounds.
+5. Click “Leaderboard”: see all recorded runs (Round 1, Round 2…).
+6. Exit Game: leaderboard resets to empty state.
+```mermaid
+---
+---
+config:
+  layout: fixed
+---
+flowchart LR
+    A(("Game Start")) --> B(("Play one game: Win/Lose"))
+    B --> C(("Death Screen"))
+    B --> J(("Win Screen"))
+    C --> D(("Leaderboard Button Clicked"))
+    J --> D
+
+    subgraph horizontal_flow [ ]
+        direction LR
+        D --> E(("Leaderboard Screen"))
+        E --> F(("Highest Score + Round Data visible"))
+        F --> G{"Player Action Buttons"}
+    end
+
+    G -- Try again --> B
+    G -- Main Menu --> H(("Returns to Main Menu"))
+    G -- Exit Game --> I(("Leaves the game and clears all the round scores"))
+```
 
 ***
 
-### Example flow:
-Start of game: You cannot see the leaderboard.
-After Round 1: Leaderboard button shows on the exit screen.
-Click leaderboard button: Shows the currency and time of the game (and previous ones if played).
-Upon exit: All stored data is cleared.
 
 ### Dependencies
 Score Tracking System → provides round completion data (time + currency).
