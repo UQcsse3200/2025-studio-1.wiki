@@ -63,5 +63,51 @@ See below how the how UI currently spawns player at the beginning and highlights
 <img width="697" height="275" alt="Screenshot 2025-09-17 at 11 15 33 AM" src="https://github.com/user-attachments/assets/563412c6-22ec-4d91-8a52-85f0c95dac69" />
 
 
+# Sprint-3 Implementation
+## Weapon Equipping System
+The updated weapon equipping system allows player to hold all weapons in its hands with the press of a number key. Now the player can equip or unequip a selected weapon from the inventory by pressing the number key instead of 'I' or 'O'. The first click would select the slot, 2nd will equip a weapon on the player's body, and 3rd will unequip a weapon.
+
+1. equipItem(String tex)
+Creates an item from texture, sets its Z-index above the player, makes it static, spawns it, and attaches it to the player using its offset.
+
+2. setItem(Entity item, Vector2 offset)
+* Disposes of any existing item.
+* Saves the new item and offset.
+* Updates item’s position = player’s position + offset.
+
+3. getZIndex() & setZIndex(Float value)
+* Returns custom Z-index if set. Otherwise returns -entity.position.y (lower Y = front).
+* Sets custom Z-index value. Higher value = drawn in front. Used so equipped items render above the player.
+
+4. unequipItem()
+* Calls setItem(null, null) to unequip.
+* Clears item and offset in PlayerEquipComponent.
+* Disposes of the old item automatically.
 
 
+# UML
+
+
+# Sequence Diagram
+
+
+# Testing
+We tested the system in 2 ways:
+
+### Manually
+While playing the game, the num key functionality can be verified visually
+
+## Unit Testing 
+### PlayerEquipComponentTest verifies the following :
+* A new PlayerEquipComponent starts with no item (item == null) and zero offset (offset == (0,0)).
+* Assigning an item and offset via setItem() correctly stores both values.
+* Passing null to setItem() unequips the current item and clears the reference.
+* Calling update() with no item equipped causes no errors or movement.
+* Equipping an item positions it relative to the player and offset.
+* Equipping a new item disposes of the previously equipped one.
+* During updates, the equipped item follows the player’s position with the correct offset.
+
+### KeyboardPlayerInputComponentTest verifies the following :
+* Selecting an inventory slot with checkSlot(0) equips the item if none is equipped.
+* Calling equipCurrentItem() sets equipped = true and keeps the same focused slot.
+* Calling unequipCurrentItem() sets equipped = false and resets focusedItem = -1.
