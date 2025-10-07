@@ -64,7 +64,29 @@ Entity npc = new Entity()
         .addComponent(new DialogueDisplay());
 ```
 
+## Tuning knobs
+* Hover: HoverBobComponent(amplitude, speed) – increase amplitude for a more obvious float.
+* Interaction: NpcProximityGateComponent(..., radius) – change 3f if you want tighter/looser gating.
+* Leading: NpcLeadComponent(waypoints, speed, arriveRadius) – raise speed for a snappier escort; adjust arriveRadius for waypoint tolerance.
+
 # Test
+## Minimal, headless-safe tests live under:
+```java
+source/core/src/test/com/csse3200/game/entities/factories/characters/FriendlyNPCFactoryTest.java
+source/core/src/test/com/csse3200/game/components/friendlynpc/*.java
+```
+
+## What they cover
+* Factory attaches expected components and scales.
+* Proximity logic math (NpcProximityGateComponent).
+* Menu actions safe without UI; chooseLead() calls NpcLeadComponent.begin().
+* Debug keys call menu actions when gated (Gdx input mocked).
+* Hover/Lead sanity without real time or rendering (no engine boot needed).
+
+## Run
+```java
+./gradlew clean test
+```
 
 # Known Limitations
 * UI dependency: NpcTwoOptionMenuComponent.open()/chooseInstructions() expect DialogueDisplay on the same entity; without it they safely no-op (console log).
