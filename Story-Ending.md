@@ -23,7 +23,7 @@ using the existing terminal and door systems.
 
 ### **Implement details**
 
-1. Password Logic
+**1. Password Logic**
 
 Inside Terminal.java → processMessage():
 
@@ -39,7 +39,7 @@ When the player types 0000, the right door in the Tunnel area unlocks.
 
 Incorrect inputs are ignored.
 
-2. Door setup:
+**2. Door setup:**
 
     private DoorComponent rightDoorComp;
     public static volatile DoorComponent exposedRightDoor;
@@ -52,14 +52,14 @@ Incorrect inputs are ignored.
         TunnelGameArea.exposedRightDoor = rightDoorComp;
     }
 
-3. Password Terminal:
+**3. Password Terminal:**
 
 A small hint station is placed above the door to teach players to use the terminal:
 
     private void spawnPasswordTerminal(GridPoint2 pos);
     private BenchConfig makeTerminalHintConfig();
 
-4. Secret Room
+**4. Secret Room:**
 
 A new game area: SecretRoomGameArea.java
 Uses the Office background but contains only:
