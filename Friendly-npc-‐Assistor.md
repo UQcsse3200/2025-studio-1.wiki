@@ -3,8 +3,8 @@ The Friendly Companion System introduces autonomous and semi‑autonomous partne
 It provides follow, assist, and remote‑control functionalities, enabling companions to track player movement, fire projectiles, and toggle between manual or automatic behaviors. 
 The system is implemented using modular ECS components for flexibility and ease of integration across different maps or missions.
 
-# UML Class Diagram
-**Companion System UML Diagram**
+# UML 
+<img width="1350" height="1562" alt="image" src="https://github.com/user-attachments/assets/9e96e191-7dbf-4d8b-8b2d-2bb3c1b14f67" />
 
 The UML diagram shows how each component interacts within the system:
 
