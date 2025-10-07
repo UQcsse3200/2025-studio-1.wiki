@@ -3,7 +3,7 @@ The game contains several screen which which each implement libgdx's [ScreenAdap
 
 Only one screen is shown at a time and `GDXGame.java` contains functionality for transitioning between screens. Screen transitions are triggered by the current screen. 
 
-Within the base game, there are five main screens: Main Menu Screen, Main Game Screen, Settings Screen, Tutorial Screen, and Difficulty Screen. 
+The game includes five primary screens: the Main Menu Screen, Main Game Screen, Settings Screen, Tutorial Screen, and Difficulty Screen.
 
 ## Main Menu Screen
 The Main Menu Screen is the starting screen of the game.
@@ -12,6 +12,9 @@ The Main Menu Screen is the starting screen of the game.
 </p>
 <sub><sup>Background image generated with ChatGPT</sup></sub>
 
+## Main Game Screen
+The Main Game Screen is split into different Game Areas which are used to create different levels and areas. Read more [here](./Game-Areas).
+
 ## Settings Screen
 The Settings Screen allow players to adjust game settings.
 <p align="left">
@@ -19,14 +22,11 @@ The Settings Screen allow players to adjust game settings.
 </p>
 <sub><sup>Background image generated with ChatGPT</sup></sub>
 
-## Main Game Screen
-Main Game Screen is split into different Game Areas which are used to create different levels and areas. Read more [here](./Game-Areas).
-
 ## Tutorial Screen
-Read [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Tutorial-Page).
+The Tutorial Screen provides instructions for playsers on how to play the game. Read more [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Tutorial-Page).
 
 ## Difficulty Screen
-Read [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Difficulty).
+The Difficulty Screen allows player to choose a difficulty level for the game. Read more [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Difficulty).
 
 <br>
 
