@@ -1,8 +1,11 @@
 # Manual UI Test Plan
 ## Death Screen
-Objective: Verify Screen loads correctly when player dies
+Objective: Verify Screen loads correctly
 * Setup: Start the main game
-* Execution: Let player character die by getting attacked by enemies or let timer counts down to 0
+* Execution (Any of the following): 
+  1. Let player character die by getting attacked by enemies 
+  2. Let timer counts down to 0
+  3. Load terminal by clicking `fn+f1` and type `deathScreen` to terminal
 * Expected Outcomes:
     * Death Screen is displayed
     * Background image (death_screen_background.png) is shown
@@ -25,7 +28,7 @@ Objective: Verify "Main Menu" button switches to Main Menu screen
     * Debug log: "Main Menu Button clicked" is recorded    
     * Screen switches to Main Menu screen
 
-[▶ Death Screen Demo](https://github.com/UQcsse3200/2025-studio-1/raw/4fab57da4a5c2599b76ec4770b51cb38cd0c1cff/assets/wiki/death_screen_recording.mp4)
+[▶ Death Screen Demo](https://github.com/UQcsse3200/2025-studio-1/raw/ba76c21a52979d4770c2116e2bd6eda7b58934ee/assets/wiki/death_screen_recording.mp4)
 
 ## Win Screen
 Objective: Verify Win Screen loads correctly
@@ -45,7 +48,7 @@ Objective: Verify "Main Menu" button restarts the game
     * Debug log: "Main Menu Button clicked" is recorded    
     * Screen switches to Main Menu screen
 
-[▶ Win Screen Demo](https://github.com/UQcsse3200/2025-studio-1/raw/4fab57da4a5c2599b76ec4770b51cb38cd0c1cff/assets/wiki/win_screen_recording.mp4)
+[▶ Win Screen Demo](https://github.com/UQcsse3200/2025-studio-1/raw/ba76c21a52979d4770c2116e2bd6eda7b58934ee/assets/wiki/win_screen_recording.mp4)
 
 ## Pause Screen
 Objective: Verify Pause Screen loads correctly
@@ -81,4 +84,4 @@ Objective: Verify "Main Menu" button switches to Main Menu screen
     * Debug log: "Main Menu button clicked" is recorded    
     * Screen switches to Main Menu screen
 
-[▶ Pause Screen Demo](https://github.com/UQcsse3200/2025-studio-1/raw/4fab57da4a5c2599b76ec4770b51cb38cd0c1cff/assets/wiki/pause_screen_recording.mp4)
+[▶ Pause Screen Demo](https://github.com/UQcsse3200/2025-studio-1/raw/ba76c21a52979d4770c2116e2bd6eda7b58934ee/assets/wiki/pause_screen_recording.mp4)
