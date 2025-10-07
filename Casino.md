@@ -1,0 +1,19 @@
+The Casino contains minigames which the player can play and gamble money.
+
+## Casino Room
+
+## Minigames
+
+TODO: link each games wiki page
+
+## BettingComponent
+
+A `BettingComponent` class along with `BettingLogic` has been created. This component can be attached to games to easily add gambling.
+
+### Usage
+
+The constructor requires a winning multiplier (ie. double if the player earns back what they gambled for winning) and the player so the inventory can be accessed. 
+
+The component opens from the "interact" event which is triggered by the `InteractComponent`. Once a bet has been placed, a "betPlaced" event is triggered so any games which use the component should start upon receiving this event. The component listens for "win", "lose" and "tie" events. It displays a dialog box telling the player how much money they won/lost for that round of the game. The component has a close button so the game should exit and display the betting component upon completion for the player to decide if they will play again or exit. 
+
+BlackJack can be looked at as example usage. 
