@@ -82,6 +82,8 @@
 
 [Cheatcodes](cheatcodes)
 
+[Casino](https://github.com/UQcsse3200/2025-studio-1/wiki/Casino)
+
 ## Game Engine
 
 ***
