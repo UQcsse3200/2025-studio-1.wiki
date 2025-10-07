@@ -6,5 +6,8 @@ The mini-map can be brought up by pressing `TAB` while in game (after pressing p
 # Class Diagram
 ![MinimapUML](https://github.com/user-attachments/assets/14ae550b-fce5-4936-9024-716afd89fc9d)
 
+# Complete Mini-map Image
+TBA
+
 # Backend
 TBA
