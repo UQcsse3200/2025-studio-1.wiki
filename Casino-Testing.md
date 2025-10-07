@@ -12,6 +12,22 @@ Each game has individual tests which are outlined below
 * +/- 10 buttons work
 * Shows and hides at appropriate times
 
+# CasinoGameArea
+`CasinoGameAreaTest` tests `CasinoGameArea`
+
+### Player spawn uses factory
+* Verifies `PlayerFactory.createPlayer()` is called and the player entity is placed with `spawnEntityAt(...)`.
+
+### Traversal to Forest
+* Invokes the private `loadSpawnFromCasino()` and asserts it calls `clearAndLoad(()` -> new `ForestGameArea(...)`).
+
+### Asset lifecycle
+* Confirms `unloadAssets(...)` is called during traversal (textures/sounds are released)
+
+### Manual Visual Testing
+* Room overlay and tint are applied on load.
+* Left wall and right-door geometry spawn correctly; door transitions to Forest on interact.
+
 # BlackJack
 `BlackJackGameTest` tests `BlackJackGame`
 * Dealer and player are dealt 2 cards each at game start
