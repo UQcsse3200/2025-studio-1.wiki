@@ -5,12 +5,13 @@ The Friendly NPC subsystem provides the foundation for all non-hostile character
 It introduces core components for player–NPC interaction, dialogue display, and proximity-based tips.
 Built using the Entity Component System (ECS) architecture, it ensures modularity, scalability, and clear separation between logic, data, and UI.
 
-## UML Class Diagram
+## UML 
 
 ### TipComponent — Handles proximity hints for interaction.
 ### NpcInterationComponent — Detects player proximity and manages input to trigger dialogues.
 ### NpcDialogueDataComponent — Stores dialogue content (speaker name, portrait path, and text lines).
 ### DialogueDisplay — Displays dialogue UI and manages user input (click to continue).
+<img width="1998" height="1560" alt="image" src="https://github.com/user-attachments/assets/d45fc222-bc8c-4160-9ccb-13d3b649814c" />
 
 ## Interaction Flow
 
@@ -117,6 +118,12 @@ Entity npc = new Entity()
 npc.setPosition(10f, 5f);
 ServiceLocator.getEntityService().register(npc);
 ```
+## Visble Game images
+### tip
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/123bc909-4df0-402f-9d53-96bd05a16162" />
+### diague
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/1b15164e-c4c7-4f72-a1d5-b73505c66d09" />
+
 
 
 ## Conclusion
