@@ -86,9 +86,11 @@ Creates an item from texture, sets its Z-index above the player, makes it static
 
 
 # UML
+<img width="1466" height="740" alt="Screenshot 2025-10-07 at 1 21 18 PM" src="https://github.com/user-attachments/assets/f44a0e0a-870e-48e7-bfd7-439acc0d8c93" />
 
 
 # Sequence Diagram
+<img width="1052" height="730" alt="Screenshot 2025-10-07 at 1 19 13 PM" src="https://github.com/user-attachments/assets/9da5e823-3ef3-49ef-b422-f41d76197524" />
 
 
 # Testing
@@ -96,6 +98,9 @@ We tested the system in 2 ways:
 
 ### Manually
 While playing the game, the num key functionality can be verified visually
+
+<img width="607" height="248" alt="Screenshot 2025-10-07 at 1 56 03 PM" src="https://github.com/user-attachments/assets/a649898b-cfdc-4bdc-8039-30560b3461e0" />
+
 
 ## Unit Testing 
 ### PlayerEquipComponentTest verifies the following :
