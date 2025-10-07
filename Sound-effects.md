@@ -10,7 +10,7 @@ These are both handled through the following dedicated services:
 # UML
 
 <img width="1264" height="936" alt="musicServiceuml" src="https://github.com/user-attachments/assets/228fa322-b996-4fc7-b28b-06ef349b7bd6" />
-<img width="2690" height="1236" alt="buttonservice uml" src="https://github.com/user-attachments/assets/014b3435-4a11-4e9e-9e1f-c2949f32cc47" />
+<img width="1099" height="894" alt="buttonservice uml" src="https://github.com/user-attachments/assets/00e2bda0-2ead-42df-94d8-ac00b4ce8479" />
 
 # Usage
 
