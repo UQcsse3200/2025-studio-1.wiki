@@ -86,8 +86,7 @@ Creates an item from texture, sets its Z-index above the player, makes it static
 
 
 # UML
-<img width="1466" height="740" alt="Screenshot 2025-10-07 at 1 21 18 PM" src="https://github.com/user-attachments/assets/f44a0e0a-870e-48e7-bfd7-439acc0d8c93" />
-
+<img width="1427" height="764" alt="Screenshot 2025-10-07 at 2 48 13 PM" src="https://github.com/user-attachments/assets/dcab5ec6-b1e9-4020-99ff-2f019df78d45" />
 
 # Sequence Diagram
 <img width="1052" height="730" alt="Screenshot 2025-10-07 at 1 19 13 PM" src="https://github.com/user-attachments/assets/9da5e823-3ef3-49ef-b422-f41d76197524" />
