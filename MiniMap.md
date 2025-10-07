@@ -10,4 +10,4 @@ The mini-map can be brought up by pressing `TAB` while in game (after pressing p
 TBA
 
 # Backend
-The backend is composed of the Minimap class, which handles all the logic behind positioning, scaling and representing the mini map. It runs independent of the front end and the documentation for the class can be found here: [MiniMap Backend](url)
+The backend is composed of the Minimap class, which handles all the logic behind positioning, scaling and representing the mini map. It runs independent of the front end and the documentation for the class can be found here: [MiniMap Backend](https://github.com/UQcsse3200/2025-studio-1/wiki/MiniMap-Backend)
