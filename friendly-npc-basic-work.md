@@ -11,7 +11,7 @@ Built using the Entity Component System (ECS) architecture, it ensures modularit
 ### NpcInterationComponent — Detects player proximity and manages input to trigger dialogues.
 ### NpcDialogueDataComponent — Stores dialogue content (speaker name, portrait path, and text lines).
 ### DialogueDisplay — Displays dialogue UI and manages user input (click to continue).
-<img width="1998" height="1560" alt="image" src="https://github.com/user-attachments/assets/d45fc222-bc8c-4160-9ccb-13d3b649814c" />
+<img src="https://github.com/user-attachments/assets/d45fc222-bc8c-4160-9ccb-13d3b649814c" alt="image" width="800" />
 
 ## Interaction Flow
 
