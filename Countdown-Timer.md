@@ -8,6 +8,16 @@ The Countdown Timer provides:
 * Elapsed time in seconds _(via `(duration - remaining) / 1000)`_
 * A flag to check if time is up
 * Pause/ Resume functionality that hooks into to the game state _(pausing during the main game also pauses the timer)_
+* The timer becomes red in color in the last 10 seconds
+
+Timer in game:
+<img width="1920" height="194" alt="timer_example" src="https://github.com/user-attachments/assets/7d0d4dcf-75f9-407c-8960-5b08d7615e12" />
+
+Timer in game (last 10 seconds):
+<img width="1920" height="192" alt="timer_10s_example" src="https://github.com/user-attachments/assets/33f5f68a-aa44-4ecb-880e-09f95e6304b0" />
+
+## UML
+<img width="833" height="374" alt="timer_uml" src="https://github.com/user-attachments/assets/4456cb6e-d10c-4c62-b89c-d79f04645cbc" />
 
 ## Usage
 ### Creating a Timer
