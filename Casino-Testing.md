@@ -93,7 +93,7 @@ SlotsGame (entity) tested with lightweight interaction check
 
 * Interacting with the slots entity toggles the UI (shown flag flips each time)
 
-## SlotsDisplay
+### SlotsDisplay
 
 SlotsDisplay is UI so tested visually
 
