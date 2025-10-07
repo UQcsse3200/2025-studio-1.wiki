@@ -90,15 +90,6 @@ Responsible for creating and rendering the dialogue box UI.
 - hide() / show() — Manage visibility.
 - enableClickToNext() — Registers click listener for advancing text.
 
-## Design Patterns Used
-1. **Component Pattern (ECS)**  
-   Each behavior (dialogue, tip, interaction) is implemented as an independent component attached to the NPC entity.
-2. **Factory Pattern**  
-   FriendlyNPCFactory.createTip() centralizes creation of the tip entity, ensuring consistency and reusability.
-3. **Observer Pattern**  
-   Events ("npcDialogueStart", "npcDialogueEnd") allow other systems (e.g., quests, sounds) to react dynamically.
-4. **Defensive UI Design**  
-   DialogueDisplay includes internal error handling and ensures safe operation even when assets or stages are missing.
 
 ## Usage Example
 ```java
