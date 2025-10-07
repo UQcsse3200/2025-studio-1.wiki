@@ -13,5 +13,8 @@ This Sprint introduced the core foundations and classes necessary for the saving
 
 The Save file is in json format and is outputted like above allowing the future implementation of libgdx json code methods to manipulate the classes that will need to be loaded.
 
+# Sprint 3
+This sprint refactored the entire saving and loading system to streamline, allow easy reading and address some of the bugs that were in place 
+
 ## Testing 
 loading tests will be added in sprint 3
