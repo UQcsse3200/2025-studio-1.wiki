@@ -4,6 +4,8 @@ The Casino contains minigames which the player can play and gamble money.
 
 ## Minigames
 
+[**Blackjack**](https://github.com/UQcsse3200/2025-studio-1/wiki/Black-Jack)
+
 TODO: link each games wiki page
 
 ## BettingComponent
