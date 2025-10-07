@@ -14,12 +14,13 @@ A `BettingComponent` class along with `BettingLogic` has been created. This comp
 
 ### Usage
 
-The constructor requires a winning multiplier (ie. double if the player earns back what they gambled for winning) and the player so the inventory can be accessed. 
+The constructor requires a winning multiplier (ie. double if the player earns back what they gambled for winning) and the player's inventory so currency can be accessed. 
 
 The component opens from the "interact" event which is triggered by the `InteractComponent`. Once a bet has been placed, a "betPlaced" event is triggered so any games which use the component should start upon receiving this event. The component listens for "win", "lose" and "tie" events. It displays a dialog box telling the player how much money they won/lost for that round of the game. The component has a close button so the game should exit and display the betting component upon completion for the player to decide if they will play again or exit. 
 
 BlackJack can be looked at as example usage. 
-`blackjack.addComponent(new BettingComponent(2, player.getComponent(InventoryComponent.class)));`
+
+```blackjack.addComponent(new BettingComponent(2, player.getComponent(InventoryComponent.class)));```
 
 ### Sequence Diagram
 <img width="896" height="1151" alt="GameSequence" src="https://github.com/user-attachments/assets/debd96dc-e886-4536-8f8e-5f5a25305db3" />
