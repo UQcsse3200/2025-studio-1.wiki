@@ -7,14 +7,15 @@ These are both handled through the following dedicated services:
 
 **ButtonSoundService** - plays consistent click sounds for UI buttons
 
+# UML
+
+<img width="1264" height="936" alt="MusicServiceUML" src="https://github.com/user-attachments/assets/1a25b948-3ebb-44ab-af83-3e5fa6a0dc73" />
+
 # Usage
 
 For **music**, once the player has launched the game and entered the main menu, the music will automatically start playing. If the player would like the music to stop, they can go into the settings menu and untick the box next to the music button. Clicking apply after unticking will then make the music stop playing
 
 <img width="625" height="550" alt="Screenshot 2025-09-29 165750" src="https://github.com/user-attachments/assets/d128916b-9077-49e1-94b2-2e7ad904c168" />
 <img width="559" height="498" alt="Screenshot 2025-09-29 165917" src="https://github.com/user-attachments/assets/daddc7e9-6f31-4ef1-8066-019fdf172ecb" />
-
-<img width="1038" height="710" alt="MusicService UML" src="https://github.com/user-attachments/assets/c67cc985-f0a4-4a56-9584-cd976ec3010f" />
-<img width="1038" height="710" alt="ButtonSoundService UML" src="https://github.com/user-attachments/assets/b2cd5473-ee52-4d15-b3f3-ee8c5ca993a1" />
 
 For **buttons sounds**, the player will notice that all UI buttons (besides the ones in the actual game), will generate a clicking sound once clicked on. 
