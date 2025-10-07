@@ -26,3 +26,39 @@ Each game has individual tests which are outlined below
 * Screen showing and hiding appropriately in game
 * Main game pausing whilst playing blackjack
 
+# WhackAMole
+`WhackAMoleTest` tests `WhackAMoleGame`
+
+### Bet Gate
+* `wm:start` without "betPlaced" → shows “Place a Bet” dialog and does not start.
+* `wm:start` after "betPlaced" → game starts.
+
+### Interact toggles UI
+* First `interact` → opens UI and prepares (score reset, not running yet).
+* Second `interact` → hides UI and stops the game.
+
+### Start/Stop lifecycle
+* `wm:start` → sets running state and resets runtime state.
+* `wm:stop` → cancels timers, hides all moles, sets running = false.
+* `wm:hit` while stopped → ignored.
+
+### Scoring & win condition
+* `wm:hit` below target (score < 20) while running → continues running.
+* Score ≥ 20 then `wm:hit` → stops, score resets, triggers "win", shows “You Win!”.
+
+### Misses & lose condition
+* First miss → still running.
+* Second miss → stops, score resets, triggers "lose", shows “You Lose”.
+
+### Bet state reset
+* After win/lose, bet gate resets (must place a new bet to start again).
+
+
+`WhackAMoleDisplay` does not have unit tests but has instead been tested visually. This includes:
+* Score label updates as moles are clicked.
+* Start/Stop button text toggles correctly.
+* “Place a Bet” / “You Win!” / “You Lose” dialogs appear with expected text.
+* Grid shows one mole at a time; moles hide when timer elapses or on Stop.
+* Screen shows/hides appropriately and the main game pauses while the UI is open.
+
+
