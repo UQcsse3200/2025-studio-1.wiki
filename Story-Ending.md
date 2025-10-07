@@ -10,6 +10,7 @@ using the existing terminal and door systems.
 
 ### **ULM**
 
+
 ### **Main components**
 
 * Terminal.java: Handles terminal input and command processing, including password check.
