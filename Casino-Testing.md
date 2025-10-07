@@ -77,4 +77,46 @@ Each game has individual tests which are outlined below
 * Grid shows one mole at a time; moles hide when timer elapses or on Stop.
 * Screen shows/hides appropriately and the main game pauses while the UI is open.
 
+# Slots
 
+SlotsTest tests SlotsText
+
+* Returns null if message list is null
+
+* Returns null if message list is empty
+
+* Returns only element if there is one
+
+* Always returns a value contained in the list when multiple exist
+
+SlotsGame (entity) tested with lightweight interaction check
+
+* Interacting with the slots entity toggles the UI (shown flag flips each time)
+
+## SlotsDisplay
+
+SlotsDisplay is UI so tested visually
+
+* Balance label reflects the player’s inventory before and after spins
+
+* Bet validation: cannot spin with bet ≤ 0
+
+* Bet validation: cannot spin with bet greater than balance
+
+* Payouts update balance correctly for:
+
+* Triple match (uses symbol’s triple multiplier)
+
+* Adjacent pair match (0–1 or 1–2, uses symbol’s pair multiplier)
+
+* No match (only bet is deducted)
+
+* Reel images change on each spin
+
+* Result text uses green on win, red on loss, and white for neutral prompts
+
+* “Bet” +/- 10 buttons update the input field correctly
+
+* UI opens centered with dim background and “Close” hides the overlay
+
+* Main game pauses while the slots UI is open and resumes after closing
