@@ -48,3 +48,28 @@ Setup:
 * Objective: Verify that the duration returned by getDuration() matches the initialized value
 * Setup: Initialise timer with duration 5000 ms
 * Assert: getDuration() equals 5000 ms
+
+# Manual Test Plan
+### Objective: Verify Timer displays correctly in game
+* Execution: Start a new game
+* Expected Outcomes: 
+    * Timer starts counting from 4 minutes
+    * On-screen timer decreases accurately with elapsed time
+
+### Objective: Pause and Resume Functionality
+* Setup: Start a new game
+* Execution: Pause the game, wait a few seconds, then resume
+* Expected Outcomes: 
+    * Timer freezes during pause and continues correctly after resuming
+
+### Objective: Timer reaches zero
+* Setup: Start a new game
+* Execution: Let the timer run out.
+* Expected: 
+    *  Game ends and triggers the Death Screen that shows 'Time: 4:00'
+
+### Objective: Timer reaches zero
+* Setup: Start a new game
+* Execution: Wait a few seconds and enter 'Winscreen' in Terminal to simulate the game ending.
+* Expected: 
+    *  The Win Screen correctly displays the time used — for example: Time: 00:08 (if 8 seconds have passed since the start).
