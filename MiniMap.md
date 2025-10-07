@@ -1,1 +1,10 @@
-# Mini map
+# Description
+The mini-map is a visual representation of all the rooms in the order that they can be traversed in. The mini-map shows the rooms that the player has been to while the rooms that player has not visited are shown as locked. The images of these are provided below.
+
+The mini-map can be brought up by pressing `TAB` while in game (after pressing play in the main menu screen). The player can zoom in using the `-` key or by scrolling up on the mouse wheel. The player can zoom out using the `=` key or by scrolling down on the mouse wheel. The mini-map is also draggable that is, the player can hold down `Mouse 1` and drag it to see all the different rooms that are present.
+
+# Class Diagram
+TBA
+
+# Backend
+TBA
