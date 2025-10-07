@@ -22,3 +22,6 @@ BlackJack can be looked at as example usage.
 
 ### Sequence Diagram
 <img width="896" height="1151" alt="GameSequence" src="https://github.com/user-attachments/assets/debd96dc-e886-4536-8f8e-5f5a25305db3" />
+
+# Testing
+[See testing page](https://github.com/UQcsse3200/2025-studio-1/wiki/Casino-Testing)
