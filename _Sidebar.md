@@ -84,6 +84,15 @@
 
 [Casino](https://github.com/UQcsse3200/2025-studio-1/wiki/Casino)
 
+<details>
+  <summary>Armour</summary>
+
+  * [Armour](Armour)
+  * [Chestplate](Chestplate)
+  * [Hood](Hood)
+
+</details>
+
 ## Game Engine
 
 ***
