@@ -12,6 +12,18 @@ Validate core correctness and stability of Friendly NPC components created by Fr
 
 * Tip proximity UI ( TipComponent )
 
+* AssistorTaskComponentTest
+
+* AutoCompanionShootComponentTest
+
+* CompanionControlPanelTest
+
+* CompanionFollowShootComponentTest
+
+* PartnerFollowComponentTest
+
+* RemoteOpenComponentTest
+
 # Testing framework
 JUnit 5, Mockito, headless LibGDX (if Scene2D is touched), ServiceLocator stubs (render/resource/time).
 
