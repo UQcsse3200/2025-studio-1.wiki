@@ -12,6 +12,8 @@ Each room's image separately can be found [here](../blob/main/source/core/assets
 ## Complete mini map image
 ![minimap_gif](https://github.com/user-attachments/assets/e3c89f4c-30fa-4493-b1b2-6375928cec95)
 
+The entire image is too big to be shown together, so here's the rooms in a continuous order from start to finish (left to right in traversal).
+
 ## Locked image
 <img width="1280" height="720" alt="Locked" src="https://github.com/user-attachments/assets/59f5835f-d8a6-41f9-a87e-11ebb85d0f6f" />
 
