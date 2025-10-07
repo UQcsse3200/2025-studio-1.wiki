@@ -12,7 +12,7 @@ The following is a UML diagram which shows the relationships between the various
 
 # Sequence Diagram
 
-The following is a UML diagram which shows the relationships between the various armour classes:
+The following is a sequence diagram which shows the interactions that occur when armour is picked up:
 <p align = "center">
 <img width="451" height="236" alt="armour-seq-diagram" src="https://github.com/user-attachments/assets/e25f508c-23ad-4c01-81eb-2947de416439" />
 </p>
