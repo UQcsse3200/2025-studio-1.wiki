@@ -13,7 +13,7 @@ The Main Menu Screen is the starting screen of the game, providing navigation to
 <sub><sup>Background image generated with ChatGPT</sup></sub>
 
 ## Main Game Screen
-The Main Game Screen is split into different Game Areas which are used to create different levels and areas. Read more [here](./Game-Areas).
+The Main Game Screen is split into different Game Areas which are used to create different levels and areas. Read more [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Map-Rooms(Structure-and-connectivity)).
 
 ## Settings Screen
 The Settings Screen allow players to adjust game settings.
