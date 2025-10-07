@@ -7,7 +7,7 @@ The following are three images for each of the already included options for the 
 <img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/58b4ba4f-22d1-47cf-a4f3-47632697bd2a" />
 <img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/0fbbedf6-9f79-4766-b019-350750935481" />
 
-## How to add a new avatar
+## How to add a new avatar to the game
 Steps:
 1. Include the avatar in the avatar.json file;
 2. Add it's atlas, and png file's to the project;
