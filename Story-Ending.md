@@ -21,6 +21,10 @@ using the existing terminal and door systems.
 
 * SecretRoomGameArea.java: New minimal area loaded after the door unlocks, using the Office background.
 
+* GoodWinAnimation.java: Animation with explosion animations and player running animation in front of factory background.
+
+* BadWinAnimation.java: Animation with explosion animations in front of factory background.
+
 ### **Implement details**
 
 **1. Password Logic**
