@@ -58,6 +58,19 @@ minimap.zoom(2f); // zooms in by 2%
 ```
 ## getScale
 This method returns the current scale of the images in the minimap to assist with drawing it on the screen. All images should be multiplied by the scaling factor before being displayed on the screen.
+```java
+minimap.getScale() // returns the scale factor to apply to the images
+```
 ## pan
 This method pans the minmap by the vector provided, which is a vector contaning x and y coordinates which represent how many screen coordinates to pan by. 
+minimap.pan(new Vector2(-2, 5); // pans the minimap 2 pixels to the left and and 5 pixels up
 ## reset
+Resets the centre and zoom on the minimap. The minimap will centre on the current room the player is in and reset to 100% zoom.
+```java
+minmap.reset();
+```
+## close
+This method marks the minimap as closed, not allowing any render operations to be made.
+```java
+minimap.close()
+```
