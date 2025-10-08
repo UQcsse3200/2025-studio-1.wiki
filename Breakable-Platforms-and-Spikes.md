@@ -28,7 +28,7 @@ When a player stands on a breakable platform, it triggers a sequence where the p
 - Physics toggling enables/disables player collision.
 
 ### Code Snippet
-
+```
 private void onCollision(Fixture platformFixture, Fixture otherFixture) {
 Object data = otherFixture.getBody().getUserData();
 Entity other = (data instanceof BodyUserData userData) ? userData.entity : null;
@@ -47,8 +47,7 @@ shake();
 }
 }
 }
-
-text
+```
 
 *Additional shake, fade, and respawn methods handle the rest of the platform lifecycle.*
 
@@ -81,7 +80,7 @@ Spikes are static hazards that deal damage upon player contact and are found in 
 ### Implementation Details
 
 Created with the following factory method:
-
+```
 public static Entity createSpikes2() {
 return new Entity()
 .addComponent(new TextureRenderComponent("foreg_sprites/extras/Spikes2.png"))
@@ -91,8 +90,7 @@ return new Entity()
 .addComponent(new TouchAttackComponent(PhysicsLayer.PLAYER, 10f))
 .addComponent(new WeaponsStatsComponent(30));
 }
-
-text
+```
 
 ### Manual Testing
 
