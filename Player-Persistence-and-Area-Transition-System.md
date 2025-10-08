@@ -150,3 +150,4 @@ classDiagram
 ```
 
 UML Diagram was created in GitHub wiki editor, SOLID LINES MEAN AGGREGATION, DOTTED LINES MEAN ASSOCIATION
+There were supposed to be Rectangles in between processes to depict the processes taking place , but since this was done using Mermaid , it didn't allow me to add them 
