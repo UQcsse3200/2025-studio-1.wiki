@@ -92,11 +92,17 @@ return new Entity()
 }
 ```
 
+The spikes use the ```TouchAttackComponent(...)``` which attacks the player as well as applies knockback in the opposite direction upon which the player fell. This component also requires the ```WeaponStatsComponent(30)``` which registers the amount of damage the spikes do.
+
 ### Manual Testing
 
 1. Move the player onto spikes.
 2. Verify damage is applied.
 3. Confirm spikes remain active across multiple contacts.
+
+There is already extensive unit testing for the components added to the spike. For example, in:
+
+```TouchAttackComponentTest.java```.
 
 ---
 
