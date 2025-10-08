@@ -159,12 +159,12 @@ classDiagram
   }
 
   %% Relationships
-  ServiceLocator <.. GameArea : resolves services
-  ServiceLocator <.. PlayerFactory : resource/input access
-  GameArea --> Entity : spawns / manages
-  GameArea --> ServiceLocator : transitions
-  DoorComponent ..> GameArea : triggers clearAndLoad()
-  PlayerFactory --> Entity : builds
+  ServiceLocator "1" <.. "0..*" GameArea : resolves services
+  ServiceLocator "1" <.. "0..*" PlayerFactory : resource/input access
+  GameArea "1" --> "0..*" Entity : spawns / manages
+  GameArea "1" --> "1" ServiceLocator : transitions
+  DoorComponent "1" ..> "1" GameArea : triggers clearAndLoad()
+  PlayerFactory "1" --> "0..1" Entity : builds
 ```
 
 UML Diagram was created in GitHub wiki editor, SOLID LINES MEAN AGGREGATION, DOTTED LINES MEAN ASSOCIATION
