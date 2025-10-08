@@ -13,7 +13,7 @@ The Casino contains minigames which the player can play and gamble money.
 
 [**Pool**](https://github.com/UQcsse3200/2025-studio-1/wiki/8%E2%80%90Ball-Pool-Game)
 
-TODO: link each games wiki page
+[**Clanker Royale**](https://github.com/UQcsse3200/2025-studio-1/wiki/Clanker-Royale)
 
 ## BettingComponent
 
