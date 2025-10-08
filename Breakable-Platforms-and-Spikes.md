@@ -114,4 +114,6 @@ There is already extensive unit testing for the components added to the spike. F
 
 ### Sequence Diagram
 
-*Insert sequence diagram here illustrating lifecycle and damage event flows.*
+This sequence diagram outlines what happens when a player steps on a breakable platform:
+
+<img width="534" height="661" alt="BreakablePlatformComponent sequence diagram" src="https://github.com/user-attachments/assets/f3608376-05d8-4b10-9ff1-b060f981f59d" />
