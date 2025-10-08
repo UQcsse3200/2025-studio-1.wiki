@@ -29,7 +29,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Vroomba
-![Vroomba](https://github.com/user-attachments/assets/5b3f16a4-0844-4771-b633-ddd81ffa247f)
+![Vroomba](https://github.com/user-attachments/assets/bc12cbe1-7121-42a7-baf5-252e095d68bd)
 
 * A suicide bomber enemy aka, it explodes when it comes close to the player.
 * Can be encountered in floors 2 and higher in the game.
