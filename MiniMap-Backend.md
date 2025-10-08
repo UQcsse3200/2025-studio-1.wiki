@@ -10,7 +10,8 @@ The minimap can be constructed using a config file. One already exists in the co
 ```java
 room_name, x, y
 ```
-Each line contains the name of the room and it's x and y coordinates in the grid of map rooms. The x and y coordinates are integers and are measured relative to the spawn room which is given coordinates (0, 0). For example, if a room was added directly above the spawn room called "Upstairs". The file should be changed to include the following:
+Each line contains the name of the room and it's x and y coordinates in the grid of map rooms. The x and y coordinates are integers and are measured relative to the spawn room which is given coordinates (0, 0). 
+For example, if a room was added directly above the spawn room called "Upstairs". The file should be changed to include the following:
 ```java
 Upstairs, 0, 1
 ```
