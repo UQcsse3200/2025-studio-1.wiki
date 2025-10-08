@@ -179,3 +179,26 @@ Unit tests verify collision detection, rule logic, and coordinate transformation
 * Ensures safe stepping and locking detection for deferred physics operations.
 * Serves as the foundation for `BallFactory`, `PocketContactSystem`, and `TableBuilder` tests.
 
+# Robot Fighting Game
+
+## Encouragement & Multiplier
+* `"robotFighting:encourage"` event increases the encouragement multiplier.
+* Multiplier growth is capped at 2× to prevent infinite scaling.
+* `loseCourage()` smoothly reduces the multiplier but never below 1×.
+
+## Determining Winners
+* `determineWinner()` correctly evaluates health points:
+   * Player wins if chosen fighter HP > opponent HP.
+   * Player loses if chosen fighter HP < opponent HP.
+   * Draw if both reach 0 HP.
+* Calls `fightOver(status)` with the appropriate result string (`"won"`, `"lost"`, `"drew"`).
+
+## Fight Lifecycle
+* `startFight()` resets both fighters’ HP to 100 and schedules timed attack/animation tasks.
+* Timers and coroutines are cleared between rounds to prevent overlap.
+
+## UI Integration
+* Interaction events (`robotFighting:encourage`, etc.) trigger `RobotFightingDisplay` methods:
+   * `encourageFighter()` receives and displays motivational messages.
+   * `fightOver()` executes on result to show end-of-round UI.
+* UI show/hide toggling verified indirectly via the `TestDisplay` mock (no LibGDX dependencies).
