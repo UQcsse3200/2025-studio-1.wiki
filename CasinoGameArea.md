@@ -42,6 +42,8 @@ A self-contained room that loads casino assets, builds walls/doors/floor, spawns
 ## Casino Room Background
 <img width="452" height="395" alt="Picture 1" src="https://github.com/user-attachments/assets/0caf8700-08cd-4198-9627-0fe124e490ad" />
 
+Source: ChatGPT
+
 ## Testing
 See **[Casino Testing](https://github.com/UQcsse3200/2025-studio-1/wiki/Casino-Testing)**
 
