@@ -11,6 +11,8 @@ The Casino contains minigames which the player can play and gamble money.
 
 [**Slots**](https://github.com/UQcsse3200/2025-studio-1/wiki/Slots)
 
+[**Pool**](https://github.com/UQcsse3200/2025-studio-1/wiki/8%E2%80%90Ball-Pool-Game)
+
 TODO: link each games wiki page
 
 ## BettingComponent
