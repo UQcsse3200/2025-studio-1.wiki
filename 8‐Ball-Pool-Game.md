@@ -12,8 +12,10 @@ This game integrates Box2D physics for realistic ball motion, collision response
 All scoring, fouls, and turn changes are handled by the in-game rules engine, while the UI displays scores, current turn, and cue controls.
 
 ---
+## Pool Table:
 
 <img width="240" height="136" alt="table" src="https://github.com/user-attachments/assets/dc7b2e7d-88a1-441d-9c0f-cdb323414459" />
+
 Source: https://chasersgaming.itch.io/asset-pack-8-ball-pool-sms
 
 ---
@@ -33,8 +35,6 @@ The Pool Game features a fully interactive UI that includes a cue control interf
   - **Reset:** Restarts the match from the beginning.  
   - **Close:** Exits the Pool UI and returns to free exploration.
 
-The visual layout uses stylized billiard textures, realistic ball sprites, and smooth cue animations.  
-A transparent aiming guide helps players line up shots and visually see trajectory limits based on table collisions.
 ---
 
 ### Physics and Rules
