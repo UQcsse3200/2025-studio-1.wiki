@@ -14,4 +14,9 @@ Each line contains the name of the room and it's x and y coordinates in the grid
 
 For example, if a room was added directly above the spawn room called "Upstairs". The file should be changed to include the following:
 
-'Upstairs, 0, 1`
+`Upstairs, 0, 1`
+
+# Constructor
+This class has three constructors.
+
+
