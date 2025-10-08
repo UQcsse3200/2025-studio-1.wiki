@@ -63,7 +63,9 @@ minimap.getScale() // returns the scale factor to apply to the images
 ```
 ## pan
 This method pans the minmap by the vector provided, which is a vector contaning x and y coordinates which represent how many screen coordinates to pan by. 
+```java
 minimap.pan(new Vector2(-2, 5); // pans the minimap 2 pixels to the left and and 5 pixels up
+```
 ## reset
 Resets the centre and zoom on the minimap. The minimap will centre on the current room the player is in and reset to 100% zoom.
 ```java
