@@ -16,7 +16,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 ### GhostGPT
-![GhostGPT](https://github.com/user-attachments/assets/7a5a50f5-8161-431e-acf8-08e1bca24a99)
+![GhostGPT](https://github.com/user-attachments/assets/04147b79-484d-4746-a3e2-b1b2385162be)
 
 * A tank enemy that has an increase in attack when it reaches low health.
 * Can be encountered on floors 3 and higher in the game.
