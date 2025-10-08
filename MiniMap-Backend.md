@@ -19,14 +19,28 @@ For example, if a room was added directly above the spawn room called "Upstairs"
 # Constructor
 This class has three constructors.
 ## Basic constructor
-The basic constructor simply initialises all required values. All rooms would need to be added manually with the addRoom method.
+The basic constructor simply initialises all required values and takes in parameters of the minimap screen width and height. All rooms would need to be added manually with the addRoom method.
 ```java
-Minimap minimap = new Minimap();
+Minimap minimap = new Minimap(1080, 1920);
 minimap.addRoom(new Vector2(0, 0), "spawn");
 ```
 
 ## Constructor with initialisation form a map
+This constructor initialises the minimap using the map passed in that contains key value pairs of grid coordinates and room names.
+```java
+Map<Vector2, String> map = new HashMap<>();
+map.put(new Vector2(0, 0), "spawn);
+Minimap minimap = new Minimap(1080, 1920, map);
+```
 
 ## Constructor with initialisation from a config file
-
+This constructure initialises the minimap from a given valid config file.
+```java
+Minimap minimap = new Minimap(1080, 1920, "configs/room_layout.txt");
+```
 # Methods
+## render
+## zoom
+## getScale
+## pan
+## reset
