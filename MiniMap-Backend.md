@@ -80,3 +80,4 @@ This method marks the minimap as closed, not allowing any render operations to b
 minimap.close()
 ```
 # Related Components
+This component is currently only used by the [MinimapDisplay](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/main/com/csse3200/game/components/screens/MinimapDisplay.java)
