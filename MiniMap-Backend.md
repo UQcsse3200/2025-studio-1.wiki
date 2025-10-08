@@ -79,3 +79,4 @@ This method marks the minimap as closed, not allowing any render operations to b
 ```java
 minimap.close()
 ```
+# Related Components
