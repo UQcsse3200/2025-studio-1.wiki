@@ -41,7 +41,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Deals damage of 20 points of health when it explodes which is increased to 40 points when its health is below 20 points. Vroomba itself has 50 points of health.
 
 # GrokDroid
-![GrokDroid](https://github.com/user-attachments/assets/e5a65628-e9af-41c5-8833-c861378825fb)
+![GrokDroid](https://github.com/user-attachments/assets/23cf6e83-7a05-4275-830e-dc9e40ac6f0c)
 
 * A flying enemy which has the same health stats as GhostGPT.
 * Can be encountered in floors 6 and higher in the game.
@@ -53,7 +53,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Turret 
-![Turret](https://github.com/user-attachments/assets/a16f3e83-64e4-44f1-bd33-87c2ee35240e)
+![Turret](https://github.com/user-attachments/assets/162d624d-51da-46aa-8df5-4463ed238035)
 
 * A stationary enemy that can attack with projectiles in a straight line 
 * Can be encountered from floor 1 onwards in the game.
