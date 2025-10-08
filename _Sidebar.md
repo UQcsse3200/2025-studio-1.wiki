@@ -77,6 +77,7 @@
   * [Pausemenu](PauseMenu)
   * [GameScreen](GameScreen)
   * [MainMeny](MainMenu)
+  * [Minimap](MiniMap)
   * [Leaderboard](Leaderboard)
   * [Selecting Character](SelectingCharacter)
 
