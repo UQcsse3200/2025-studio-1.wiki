@@ -2,6 +2,9 @@
 The minimap backend handles all the logic associated with the creation, configuration and rendering of the in game minimap.
 This class holds all the data related to the positioning, scale and image paths for all images in the minimap. In order to use it it must be constructed and in some capacity passed the information about the room layout, after which, it can be opened and have transformations applied. Upon calling the render method, it will return the necessary data to directly generate the UI representation of the minimap.
 
+The java class can be found here: [Minimap](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/main/com/csse3200/game/components/screens/Minimap.java)
+The tests for the class can be found here: [MinimapTest](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/test/com/csse3200/game/components/screens/MinimapTest.java)
+
 # Usage
 The minimap depends on the discovery service and current game area. You will have to ensure that all rooms you intend exist as a `GameArea` with a `toString` method that returns the name of the area. Each room also must be registered with the `DiscoveryService` and have have a corresponding image in the `images/minimap-images` folder named "{room_name}.png"
 
