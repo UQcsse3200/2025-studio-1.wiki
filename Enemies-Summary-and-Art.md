@@ -4,7 +4,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 
 ## Enemy Types
 ### Deepspin
-<img width="1000" height="1000" alt="DeepspinDamage" src="https://github.com/user-attachments/assets/f4c10bf7-4e71-4fbb-94bd-3db454dc8056" />
+![Deepspin](https://github.com/user-attachments/assets/5e81a528-c6f4-4d1c-947f-eec99d9b31fd)
 
 
 * The simplest enemy in the game which flies around the map.
@@ -17,7 +17,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 ### GhostGPT
-<img width="1000" height="1000" alt="BigGhostGPT" src="https://github.com/user-attachments/assets/ddd1eb3e-239c-44f5-9a46-a790d62da72a" />
+![GhostGPT](https://github.com/user-attachments/assets/7a5a50f5-8161-431e-acf8-08e1bca24a99)
 
 * A tank enemy that has an increase in attack when it reaches low health.
 * Can be encountered on floors 3 and higher in the game.
@@ -30,8 +30,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Vroomba
-<img width="1000" height="1000" alt="VroombaUpdated" src="https://github.com/user-attachments/assets/b596129d-e1e5-4fec-a93d-1153f846cd3e" />
-
+![Vroomba](https://github.com/user-attachments/assets/5b3f16a4-0844-4771-b633-ddd81ffa247f)
 
 * A suicide bomber enemy aka, it explodes when it comes close to the player.
 * Can be encountered in floors 2 and higher in the game.
@@ -43,7 +42,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Deals damage of 20 points of health when it explodes which is increased to 40 points when its health is below 20 points. Vroomba itself has 50 points of health.
 
 # GrokDroid
-<img width="1000" height="1000" alt="IrobotV1" src="https://github.com/user-attachments/assets/92c2bb0d-7abe-41b4-aa22-ee1600c981cc" />
+![GrokDroid](https://github.com/user-attachments/assets/e5a65628-e9af-41c5-8833-c861378825fb)
 
 * A flying enemy which has the same health stats as GhostGPT.
 * Can be encountered in floors 6 and higher in the game.
@@ -55,7 +54,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Turret 
-<img width="1000" height="1000" alt="BigTurret" src="https://github.com/user-attachments/assets/91789fae-2a63-453e-aa49-70ad660f51ce" />
+![Turret](https://github.com/user-attachments/assets/a16f3e83-64e4-44f1-bd33-87c2ee35240e)
 
 * A stationary enemy that can attack with projectiles in a straight line 
 * Can be encountered from floor 1 onwards in the game.
