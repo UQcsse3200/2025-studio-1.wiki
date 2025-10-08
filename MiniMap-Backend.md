@@ -18,5 +18,15 @@ For example, if a room was added directly above the spawn room called "Upstairs"
 
 # Constructor
 This class has three constructors.
+## Basic constructor
+The basic constructor simply initialises all required values. All rooms would need to be added manually with the addRoom method.
+```java
+Minimap minimap = new Minimap();
+minimap.addRoom(new Vector2(0, 0), "spawn");
+```
 
+## Constructor with initialisation form a map
 
+## Constructor with initialisation from a config file
+
+# Methods
