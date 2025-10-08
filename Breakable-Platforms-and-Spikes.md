@@ -108,8 +108,7 @@ There is already extensive unit testing for the components added to the spike. F
 
 ### UML Diagram
 
-![Screenshot_2025-10-08_at_2 07 20_pm](https://github.com/user-attachments/assets/596add28-e5af-48a1-9614-8db6639738e0)
-
+<img width="534" height="661" alt="BreakablePlatformComponent UML diagram" src="https://github.com/user-attachments/assets/596add28-e5af-48a1-9614-8db6639738e0" />
 
 ### Sequence Diagram
 
