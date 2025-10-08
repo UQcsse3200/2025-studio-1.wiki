@@ -39,8 +39,25 @@ This constructure initialises the minimap from a given valid config file.
 Minimap minimap = new Minimap(1080, 1920, "configs/room_layout.txt");
 ```
 # Methods
+## open
+This method is sent to the minimap when it is opened, it determines where to centre the minimap and allows the map to be rendered. It checks and updates what rooms that have been been discovered. If a room is discovered, it is replaced by it's actual image in the render method rather than the default locked image.
+```java
+minimap.open(); // opens and updates the minimap
+```
 ## render
+This method returns a map from Vector2 to String, this maps the coordinates of each image on the picture to the path to the image that should be shown at that position. The position specifies where the centre of the image should be placed on the screen with the coordinate (0, 0) being the bottom left of the screen with x and y increasing as you go right and up.
+
+The render method is dynamic, and will thus only return the entries in the map that would be currently visible on the screen. As calls are made to zoom and or pan, the data returned by the render method will change, possibly including or removing entries.
+```java
+minimap.render() // returns all images and their positions
+```
 ## zoom
+This method changes the zoom on the minimap by the percentage specified by the argument, i.e if 2 is passed into the method, the map will zoom in by 10%. The zoom will be handled and reflected in the next render call.
+```java
+minimap.zoom(2f); // zooms in by 2%
+```
 ## getScale
+This method returns the current scale of the images in the minimap to assist with drawing it on the screen. All images should be multiplied by the scaling factor before being displayed on the screen.
 ## pan
+This method pans the minmap by the vector provided, which is a vector contaning x and y coordinates which represent how many screen coordinates to pan by. 
 ## reset
