@@ -1,5 +1,3 @@
-# Breakable Platforms and Spikes
-
 ## Overview
 
 This page documents two interactive environmental hazards implemented in the game: **Breakable Platforms** and **Spikes**. Both features add dynamic gameplay challenges in various rooms like Security, Research, and Tunnel.
@@ -110,7 +108,8 @@ There is already extensive unit testing for the components added to the spike. F
 
 ### UML Diagram
 
-*Insert UML diagram here showing component relationships.*
+![Screenshot_2025-10-08_at_2 07 20_pm](https://github.com/user-attachments/assets/596add28-e5af-48a1-9614-8db6639738e0)
+
 
 ### Sequence Diagram
 
