@@ -2,11 +2,17 @@
 This page details all background sprites used within the game alongside explanations on how to add new backgrounds and apply them to any given game area.
 # Sprites
 The following are the backgrounds able to be used in the game right now.
-<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/SpawnWiki.png" />
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/SpawnWiki.png" />
 Spawn - 
 _Credit: Made by @Quafan_
-<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/ShippingWiki.png" />
-Shipping -
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/ReceptionWiki.png" />
+Reception -
+_Credit: Made by @Quafan_
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/MainHallWiki.png" />
+Main Hall -
+_Credit: Made by @Quafan_
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/SecurityWiki.png" />
+Security -
 _Credit: Made by @Quafan_
 
 
