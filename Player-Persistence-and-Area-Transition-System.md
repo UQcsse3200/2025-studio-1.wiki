@@ -148,3 +148,5 @@ classDiagram
   DoorComponent ..> GameArea : triggers clearAndLoad()
   PlayerFactory --> Entity : builds
 ```
+
+UML Diagram was created in GitHub wiki editor, SOLID LINES MEAN AGGREGATION, DOTTED LINES MEAN ASSOCIATION
