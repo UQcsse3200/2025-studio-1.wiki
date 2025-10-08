@@ -29,7 +29,7 @@ minimap.addRoom(new Vector2(0, 0), "spawn");
 This constructor initialises the minimap using the map passed in that contains key value pairs of grid coordinates and room names.
 ```java
 Map<Vector2, String> map = new HashMap<>();
-map.put(new Vector2(0, 0), "spawn);
+map.put(new Vector2(0, 0), "spawn");
 Minimap minimap = new Minimap(1080, 1920, map);
 ```
 
