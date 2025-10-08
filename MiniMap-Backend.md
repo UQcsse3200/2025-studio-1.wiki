@@ -52,7 +52,7 @@ The render method is dynamic, and will thus only return the entries in the map t
 minimap.render() // returns all images and their positions
 ```
 ## zoom
-This method changes the zoom on the minimap by the percentage specified by the argument, i.e if 2 is passed into the method, the map will zoom in by 10%. The zoom will be handled and reflected in the next render call.
+This method changes the zoom on the minimap by the percentage specified by the argument, i.e if 10 is passed into the method, the map will zoom in by 10%. The zoom will be handled and reflected in the next render call.
 ```java
 minimap.zoom(2f); // zooms in by 2%
 ```
