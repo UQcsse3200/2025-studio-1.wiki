@@ -4,8 +4,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 
 ## Enemy Types
 ### Deepspin
-![Deepspin](https://github.com/user-attachments/assets/5e81a528-c6f4-4d1c-947f-eec99d9b31fd)
-
+![Deepspin](https://github.com/user-attachments/assets/2860bfe4-baa0-40a0-a74b-79077f8fdd0b)
 
 * The simplest enemy in the game which flies around the map.
 * Can be encountered on the first floor of the game.
