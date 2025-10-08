@@ -120,3 +120,62 @@ SlotsDisplay is UI so tested visually
 * UI opens centered with dim background and “Close” hides the overlay
 
 * Main game pauses while the slots UI is open and resumes after closing
+
+# Pool Game Test Summary
+
+The Pool minigame includes both logic and physics-driven systems.  
+Unit tests verify collision detection, rule logic, and coordinate transformations, while visual testing confirms UI and rendering correctness.
+
+
+## TableSpace
+`TableSpaceTest` validates world-to-normalised coordinate conversions.
+
+* `toNorm()` correctly maps the table’s center to `(0.5, 0.5)`.
+* `fromNorm()` acts as the inverse of `toNorm()`.
+* Coordinates are properly clamped to the `[0, 1]` range.
+* Ensures stable conversions for consistent UI representation.
+
+## BallFactory
+`BallFactoryTest` ensures correct ball spawning and reset behaviour.
+
+* Cue and rack balls are created with expected IDs and counts.
+* The cue ball is assigned ID 0; 15 object balls are spawned sequentially.
+* `resetRack()` restores the standard triangular rack formation.
+* Object ball positions remain consistent after resets.
+
+
+## TableBuilder
+`TableBuilderCollisionTest` checks physical boundaries and collision accuracy.
+
+* Rails are successfully built using Box2D `ChainShape`.
+* Balls collide with and bounce off the rails (velocity inversion confirmed).
+* Pocket sensors are created in six valid pocket positions.
+* Ensures collision filters and category bits are correctly configured.
+
+## PocketContactSystem
+`PocketContactSystemTest` verifies pocket detection and event handling.
+
+* Detects and queues pocket contact events for cue and object balls.
+* `onScratch()` triggered for cue ball entering a pocket.
+* `onPotted()` triggered for object balls; removes their bodies from world.
+* Deduplication prevents multiple events for the same ball.
+* Validates correct ID and pocket index propagation to listeners.
+
+
+## BasicTwoPlayerRules
+`BasicTwoPlayerRulesTest` covers scoring, fouls, and turn management logic.
+
+* `onNewRack()` resets state and starts with Player 1’s turn.
+* `onShoot()` activates the shot state with applied impulse.
+* Potting a ball increases the current player’s score.
+* Successful pots allow the player to retain the turn.
+* Scratches and fouls correctly switch control to the opposing player.
+* `isShotActive()` accurately reflects shot lifecycle status.
+
+## PoolWorld
+`PoolWorld` is validated implicitly through integration tests.
+
+* Provides consistent access to the underlying Box2D `World`.
+* Ensures safe stepping and locking detection for deferred physics operations.
+* Serves as the foundation for `BallFactory`, `PocketContactSystem`, and `TableBuilder` tests.
+
