@@ -9,7 +9,7 @@ The following are three images for each of the already included options for the 
 
 
 ## UML 
-<img width="1610" height="2843" alt="image" src="https://github.com/user-attachments/assets/9ea63626-2b79-479b-8279-0a6c04410556" />
+<img width="800" height="1400" alt="image" src="https://github.com/user-attachments/assets/9ea63626-2b79-479b-8279-0a6c04410556" />
 
 ## How to add a new avatar to the game
 Steps:
