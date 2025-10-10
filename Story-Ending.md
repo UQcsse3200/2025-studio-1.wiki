@@ -8,7 +8,8 @@ leading to a new Secret Room that concludes the story.
 This implementation combines UI, gameplay logic, and world transitions
 using the existing terminal and door systems.
 
-### **ULM**
+### **UML**
+<img width="1866" height="472" alt="image" src="https://github.com/user-attachments/assets/bf25ed52-8583-4a93-b114-7964dfdea6dd" />
 
 
 ### **Main components**
