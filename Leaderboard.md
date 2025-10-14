@@ -2,6 +2,18 @@
 The Leaderboard feature introduces a way for players to track and compare their in-game performance across multiple runs within a single session. It provides visibility into currency earned and time survived for each completed round, allowing players to measure improvement over time.
 The initial scope is limited to local session storage only: leaderboard entries reset when the player exits the game. Future tickets could extend this to include persistence across sessions or online/global leaderboards.
 
+The high score of the leaderboard is calculated like this;
+- If the player looses, no time bonus so only based on currency remaining.
+- If the player wins, the remaining seconds of the timer is added as time bonus to the currency to calculate the high score.
+
+
+
+**Example;**
+
+Player loose; 5600 currency left + 0 time bonus = 5600 total score for that game.
+
+Player win; 8315 currency left + 73 time bonus = 8388 total score for that game (73 comes from 1min 13sec remaining on timer).
+
 <img width="800" height="500" alt="Screenshot 2025-10-08 at 9 46 00 am" src="https://github.com/user-attachments/assets/8749438e-c6c1-40d4-8c59-da2eb2fa8540" />
 
 ## Feature Summary
@@ -36,7 +48,7 @@ The leaderboard feature is made of a few small parts that work together. As you 
 
 ### 2. Leaderboard Data Management
 
-* Stores each completed run’s time and currency at the end of a round.
+* Stores each completed run’s time, remaining time of timer and currency at the end of a round.
 * Maintains multiple entries during the session.
 * Resets the leaderboard once the game is exited.
 
