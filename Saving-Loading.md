@@ -20,19 +20,21 @@ This sprint refactored the entire saving and loading system to streamline, allow
 <img width="813" height="596" alt="image" src="https://github.com/user-attachments/assets/98bff52c-a6f4-4794-8c38-c135acf016f8" />
 
 ## sequence diagram 
-see below for a sequence diagram up to the point of creating a entity at which point it gets far too hard to follow as it goes into the components unique to each item type <br>
+see below for a sequence diagram up to the point of how the saveload service interacts with each other class, it runs through a checker to determine if it the item can <br>
 <img width="716" height="712" alt="image" src="https://github.com/user-attachments/assets/6cdf4162-c049-4a16-802f-5f0c7d7fe4b0" /> <br>
 
 ## example of inventory by end of sprint three
 the current example of the inventory when saved this current framework allows for easy retrieval and setting from loading file by way of the tw onested classes within the GameState class. You can access all player Information bar the inventory by the player variable which is made from a information clas. The inventory is accessed via a arraylist made from specific item statistics.<br>
 
 <img width="297" height="875" alt="image" src="https://github.com/user-attachments/assets/c408e819-25fe-470b-a0a9-e244b73ca84f" />
+
+
 ##extending 
 to extend the file saving and loading to include new components the item creation method in the SaveLoadService class will need to be adjusted to feed the information to and from as well as putting in the necessary getters and setter methods to ensure proper retrieval.
 
 For testing these functions (future implementation ) adjust the valid savefile or create a new json in the test files folder.
 ## Testing 
-loading tests will be added in sprint 4 (i ran out of time i have no idea how it takes me so long to make file loading and saving) As far as testing goes at the moment it is a manual check of looking at the json file and comparing if it can save and load in the proper information thats been parsed through it. 
+loading tests will be added in sprint 4 (i ran out of time i have no idea how it takes me so long to make file loading and saving) As far as testing goes at the moment it is a manual check of looking at the json file and comparing if it can save and load in the proper information that's been parsed through it. 
 
 Currently due to the setbacks from small errors the testing is not implemented properly and as of [07/10] is causing a test case failure this will be refactored out in the next sprint. The errors recieved were due to a small minor change in the fileloader class that went completely unoticed (changed a value to Object in json.fromjson()) and problems stemming from the way the saved files were written where some were public and so were getting written in but not being able to be accessed. 
 
