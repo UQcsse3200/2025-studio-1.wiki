@@ -5,12 +5,12 @@ Powerups are in-game items that provide temporary boosts or effects to the playe
 Power-ups are automatically picked up when the player walks over them. Once collected, their effects are immediately applied to the player and remain active for the duration defined by the specific power-up.
 
 # UML Diagram
-The following UML diagram illustrates the relationships between the various power-up and effect classes:
+The following UML diagram illustrates the relationships between the various powerup and effect classes:
 <p align = "center">
 <img width="710" height="650" alt="Powerups UML drawio" src="https://github.com/user-attachments/assets/8160f43a-f1de-4844-a922-47114c53ed42" />
 </p>
 
 # Sequence Diagram
 
-The following sequence diagrams demonstrate the interactions that occur when a player collects different types of power-ups:
+The following sequence diagrams demonstrate the interactions that occur when a player collects different types of powerups:
 
