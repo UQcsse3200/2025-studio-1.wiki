@@ -10,7 +10,17 @@ The following UML diagram illustrates the relationships between the various powe
 <img width="710" height="650" alt="Powerups UML drawio" src="https://github.com/user-attachments/assets/8160f43a-f1de-4844-a922-47114c53ed42" />
 </p>
 
-# Sequence Diagram
+# Sequence Diagrams
 
 The following sequence diagrams demonstrate the interactions that occur when a player collects different types of powerups:
+
+### Rapid Fire Powerup
+
+
+### Unlimited Ammo Powerup
+
+
+### Double Processors Powerup
+
+
 
