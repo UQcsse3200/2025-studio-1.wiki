@@ -1,5 +1,5 @@
 # Powerups
-Powerups are in-game items that provide temporary boosts or effects to the player. When the player moves close to a powerup, it is automatically collected and applied to the player. Each powerup grants a specific effect, such as increased fire rate, unlimited ammo, or improved aiming — that lasts for a limited duration before expiring.
+Powerups are in-game items that provide temporary boosts or effects to the player. When the player moves close to a powerup, it is automatically collected and applied to the player. Each powerup grants a specific effect, such as rapid fire, unlimited ammo, aimbot, or double processors — that lasts for a limited duration before expiring.
 
 # Usage
 Power-ups are automatically picked up when the player walks over them. Once collected, their effects are immediately applied to the player and remain active for the duration defined by the specific power-up.
