@@ -7,7 +7,7 @@ Power-ups are automatically picked up when the player walks over them. Once coll
 # UML Diagram
 The following UML diagram illustrates the relationships between the various power-up and effect classes:
 <p align = "center">
-<img width="510" height="450" alt="armour-uml (1)" src="https://github.com/user-attachments/assets/6a4dae5f-241c-4955-ab0f-f43004f7376e" />
+<img width="710" height="650" alt="Powerups UML drawio" src="https://github.com/user-attachments/assets/8160f43a-f1de-4844-a922-47114c53ed42" />
 </p>
 
 # Sequence Diagram
