@@ -9,6 +9,6 @@ The player interaction system allows for the user to use/interact with nearby en
 
 The class `InteractComponent` is a collider which is attached to the player entity at initialization from `PlayerFactory` which acts as a medium for the `"interact"` event to be received and conveyed to the nearest entity who is colliding with the `InteractComponent` collider and is deemed interactable (flag that can be set directly for the entity using `entity.setInteractable(bool)` and is `false` **by default**), if no entities are colliding or no entities within range are 'interactable' the component will ignore the `"interact"` event.
 
-## TLDR
+## How to Use
 
 In order to utilise this interaction system the entity needs to have a `PhysicsComponent` and `ColliderComponent` as well as having their `interactable` flag set to `true`. The simplest way to achieve this is by using `InteractableStationFactory.createBaseStation()`. Finally, for the `"interact"` event to have an effect the entity must have a listener for the event that causes something to happen using for example `entity.getEvents().addListener("interact", this::function)`.
