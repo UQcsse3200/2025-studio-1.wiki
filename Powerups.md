@@ -42,6 +42,7 @@ _Credit: sprite by @Euan-KearneyUQ_
 
 # UML Diagram
 The following UML diagram illustrates the relationships between the various powerup and effect classes:
+
 <img width="730" height="750" alt="Powerups UML drawio" src="https://github.com/user-attachments/assets/8160f43a-f1de-4844-a922-47114c53ed42" />
 </p>
 
