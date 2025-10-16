@@ -4,6 +4,12 @@ Powerups are in-game items that provide temporary boosts or effects to the playe
 # Usage
 Power-ups are automatically picked up when the player walks over them. Once collected, their effects are immediately applied to the player and remain active for the duration defined by the specific power-up.
 
+# Rapid Fire Powerup
+
+# Unlimited Ammo Powerup
+
+# Double Processors Powerup
+
 # UML Diagram
 The following UML diagram illustrates the relationships between the various powerup and effect classes:
 <p align = "center">
