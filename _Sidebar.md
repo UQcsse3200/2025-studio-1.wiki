@@ -50,6 +50,7 @@
   <summary>Weapons</summary>
 
   * [Weapons System](WeaponsSystem)
+  * [Weapons](Weapons)
   * [Lightsaber](Lightsaber)
   * [Pistol](Pistol)
   * [Rifle](Rifle)
