@@ -96,11 +96,7 @@
 
 </details>
 
-<details>
-  <summary>Powerups</summary>
-
-  * [Powerups](Powerups)
-</details>
+[Powerups](Powerups)
 
 
 ## Game Engine
