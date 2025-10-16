@@ -46,6 +46,7 @@
   * [AI Targeting](Targeting)
 </details>
 
+[Weapons](https://github.com/UQcsse3200/2025-studio-1/wiki/Weapons)
 <details>
   <summary>Weapons</summary>
 
