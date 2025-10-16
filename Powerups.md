@@ -13,7 +13,7 @@ Power-ups are automatically picked up when the player walks over them. Once coll
 # UML Diagram
 The following UML diagram illustrates the relationships between the various powerup and effect classes:
 <p align = "center">
-<img width="710" height="650" alt="Powerups UML drawio" src="https://github.com/user-attachments/assets/8160f43a-f1de-4844-a922-47114c53ed42" />
+<img width="630" height="650" alt="Powerups UML drawio" src="https://github.com/user-attachments/assets/8160f43a-f1de-4844-a922-47114c53ed42" />
 </p>
 
 # Sequence Diagrams
