@@ -25,6 +25,30 @@
 * Objective: Reject invalid clip configuration
 * Setup: Create a `TutorialClip` with `frameCount = -1` and pass to `AnimatedClipImage`
 * Expect: `IllegalArgumentException`
+### 2. `missingFrameThrows()`
+* Objective: Fails when any frame file is missing
+* Setup: Use a non-existent folder and build `AnimatedClipImage`
+* Expect: `GdxRuntimeException`
+### 3. `zeroFpsBuilds()`
+* Objective: Cover fps = 0 branch (clamps to 1 FPS)
+* Setup: Create two empty frame files; build a clip with fps = 0f
+* Expect: Construction succeeds (no exception)
+### 4. `loopingAdvancesFrame()`
+* Objective: Verify `act()` advances frames when looping
+* Setup: Two frames, fps = 1f, loop = true; call `act(>1)`
+* Expect: Drawable’s `TextureRegion` changes (`assertNotSame`)
+### 5. `nonLoopingClampsToLastFrame()`
+* Objective: Verify non-looping animation clamps to the last frame
+* Setup: Three frames, fps = 10f, loop = false; call `act(10)` twice
+* Expect: Drawable’s `TextureRegion` remains the same on subsequent calls (`assertSame`)
+### 6. `disposeAssetsUnloadsTextures()`
+* Objective: Ensure cleanup unloads all frame textures
+* Setup: Build with two frames; call `disposeAssets()`; inspect fake `ResourceService`
+* Expect: Exactly two paths unloaded (`assertEquals(2, unloaded.size())`)
+### 7. `removeCallsDisposeAssets()`
+* Objective: Ensure `remove()` frees textures
+* Setup: Build with two frames; call `remove()`; inspect fake `ResourceService`
+* Expect: Exactly two paths unloaded (`assertEquals(2, unloaded.size())`)
 
 ## TutorialScreenDisplayTest
 ### 1. `startsAtFirstStep()`
