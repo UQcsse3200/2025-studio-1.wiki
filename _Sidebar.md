@@ -52,11 +52,6 @@
 
   * [Weapons System](WeaponsSystem)
   * [Weapons](Weapons)
-  * [Lightsaber](Lightsaber)
-  * [Pistol](Pistol)
-  * [Rifle](Rifle)
-  * [Dagger](Dagger)
-  * [RocketLauncher](RocketLauncher)
   * [Projectiles](Projectiles)
   * [ProjectileLauncherComponent](ProjectileLauncherComponent)
   * [Attachments](Attachments)
