@@ -77,7 +77,7 @@ spawnEntity(disco);
 * **Shadows:**`RayHandler#setShadows(true/false)` globally; per-light set xray true to ignore occluders.
 
 ## Testing
-See **[Lighting Testing]**
+See **[Lighting Testing](https://github.com/UQcsse3200/2025-studio-1/wiki/Lighting-Testing)**
 
 ## Class Diagram
 
