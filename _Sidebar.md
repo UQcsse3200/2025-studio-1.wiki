@@ -21,6 +21,9 @@
   * [item-spawner](Item-Spawner)
   * [Player-inventory](Inventory)
   * [Actions](Player-actions)
+  * [PlayerFactory](PlayerFactory)
+
+
 
 </details>
 
