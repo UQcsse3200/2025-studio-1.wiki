@@ -10,6 +10,7 @@ The enemies now spawn in every room (except the Casino, boss rooms and the secre
 Once the `waves` command has been entered or the player progresses to the next room, enemies will spawn on the map. The number and type of enemies are decided based on the floor the player is in which is described in more detail [below](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning#wave-composition-and-cycles). The difficulty of the enemies also scales with the floor that the player is in so as to keep the game challenging as the player progresses through the game (more about this, [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning#wave-composition-and-cycles)). The enemies will always spawn at the same location on the map so as to reduce variability in the early game. Also, floors 4 and higher will have two waves of enemies spawning with a delay of 5 seconds after the player has defeated all the enemies in the first wave.
 
 To improve the player's situational awareness during enemy waves, a wave info display has been added to the game UI. This display shows the following information:
+- Number of enemies left vs original number of enemies 
 - Current wave number (waves spawned)
 - Maximum waves
 - Delay between waves in seconds (e.g., Next wave in: 4s)
