@@ -1,51 +1,40 @@
 # Overview 
-Validate core correctness and stability of Friendly NPC components created by FriendlyNPCFactory (dialogue flow, event emission, healing, tips, simple AI/follow).
+It includes all test plan that include in sprint 4 for team 6.
 
 # Test list
-* Dialogue data ( NpcDialogueDataComponent )
+* BlackholeAttackComponentTest 
 
-* Dialogue UI end contract ( DialogueDisplay )
+* FireballMovementComponentTest
 
-* Interaction gate ( NpcInterationComponent ) 
+* Boss2HealthPhaseSwitcherTest
 
-* Healing trigger on end ( NpcHealingComponent )
+* BossDeathComponentTest 
 
-* Tip proximity UI ( TipComponent )
-
-* AssistorTaskComponentTest
-
-* AutoCompanionShootComponentTest
-
-* CompanionControlPanelTest
-
-* CompanionFollowShootComponentTest
-
-* PartnerFollowComponentTest
-
-* RemoteOpenComponentTest
 
 # Testing framework
 JUnit 5, Mockito, headless LibGDX (if Scene2D is touched), ServiceLocator stubs (render/resource/time).
 
 # Test environment
-Branch: npc-improved
+Branch: Boss-NPC_improvement
 
 # Test details
-## **DialogueDisplayTest**
+## **BlackholeAttackComponentTest**
 
-* Lifecycle is safe (create/show/hide/dispose) and tolerant of missing/null services/data.
+* update_returnsEarly_whenEntityIsNull: Verifies that update() exits immediately when the component is not attached to any entity.
 
-* Advancing dialogue reaches the end and emits npcDialogueEnd once.
+* update_returnsEarly_whenTargetIsNull: Verifies that update() exits immediately when there is no target entity.
 
-* Click-to-advance wiring happens once (no duplicate listeners).
+* update_appliesPull_whenWithinRadius: Verifies that the player is pulled toward the blackhole when inside its radius.
 
-* Internal state (speaker/lines) caches correctly; resources are disposed safely.
-## **NpcHealingComponentTest**
+* update_doesNotPull_whenOutsideRadius: Verifies that no pull effect occurs when the player is outside the blackhole’s radius.
 
-* On npcDialogueEnd, the player is healed by the configured amount.
+* update_disposesOnLifetimeExpiry_onlyOnce: Verifies that the blackhole entity is disposed exactly once after exceeding its lifetime, with no repeated disposals afterward.
+## **FireballMovementComponentTest**
 
-* Optional cooldown prevents rapid repeat heals.
+*
+## **Boss2HealthPhaseSwitcherTest**
 
-* Safe no-op when player is null, lacks CombatStatsComponent, or is dead.
+*
+## **BossDeathComponentTest**
 
-* Multiple ends → multiple heals (unless cooldown blocks).
+*
