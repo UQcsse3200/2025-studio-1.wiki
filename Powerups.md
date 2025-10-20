@@ -51,8 +51,7 @@ The following UML diagram illustrates the relationships between the various powe
 The following sequence diagrams demonstrate the interactions that occur when a player collects different types of powerups:
 
 ### Rapid Fire Powerup
-<img width="630" height="600" alt="Powerups Sequence Diagrams" src="https://github.com/user-attachments/assets/be61193c-3030-48ef-8c8f-fe468b06e777" />
-
+<img width="630" height="600" alt="Powerups Sequence Diagrams" src="https://github.com/user-attachments/assets/acee737f-b203-4571-be8a-aad269f183b8"/>
 
 ### Unlimited Ammo Powerup
 
