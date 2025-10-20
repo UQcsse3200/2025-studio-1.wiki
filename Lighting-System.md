@@ -87,5 +87,7 @@ spawnEntity(disco);
 ## Testing
 See **[Lighting Testing]**
 
+## Class Diagram
+
 
 
