@@ -16,11 +16,13 @@ To improve the player's situational awareness during enemy waves, a wave info di
 
 The wave info display can be seen at the top-left corner of the screen once the first wave is spawned. It disappears after all sets of waves of the `waves` command are cleared.
 
+
 <img height="500" alt="Screenshot 2025-10-02 13-51-50" src="https://github.com/user-attachments/assets/15af5f6a-50aa-4a50-add8-0e31d8374d3d" />
+
 
 Additionally, there is an alert that will show up on the screen, warning the player that the enemies are going to be spawning in. This is so that the player is not caught by surprise and has a bearing on what's going on in the game.
 
-<Insert Image> 
+(Insert Image) 
 
 ## Wave Composition and Cycles
 ### Floor 1
