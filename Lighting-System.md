@@ -78,7 +78,7 @@ spawnEntity(disco);
 * **Brightness:** tweak ambient via `LightingEngine#setAmbientLight`.
 * **Wash strength:** lower/raise alpha of directional light colour.
 * **Neon strips:** tune distance and colour alpha on chain lights.
-* **Shadows: **`RayHandler#setShadows(true/false)` globally; per-light set xray true to ignore occluders.
+* **Shadows:**`RayHandler#setShadows(true/false)` globally; per-light set xray true to ignore occluders.
 
 ## Testing
 See **[Lighting Testing]**
