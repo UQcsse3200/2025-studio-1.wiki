@@ -41,16 +41,12 @@ renderer.render(ServiceLocator.getLightingService().getEngine());
 `LightFactory` creates entities pre-wired with light components.
 
 **Helpers**
-* `createPointLightEntity(int rays, Color c, float dist, boolean xray, Vector2 at)`
 * `createConeLightEntity(int rays, Color c, float dist, float directionDeg, float coneDeg, boolean xray, Vector2 offset)`
 
 **Example**
 ```java
 spawnEntityAt(LightFactory.createConeLightEntity(96, new Color(1f, 1f, 1f, 0.14f), 22f, 270f, 100f, true, new Vector2(0f, 0f)),
               new GridPoint2(17, 13), true, true);`
-
-spawnEntityAt(LightFactory.createPointLightEntity(48, magenta, bulbDist, true, new Vector2(0,0)),
-              new GridPoint2(8, 13), true, true);
 ```
 
 ## DiscoBallLightComponent
