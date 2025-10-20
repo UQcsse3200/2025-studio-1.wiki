@@ -42,19 +42,15 @@ renderer.render(ServiceLocator.getLightingService().getEngine());
 
 **Helpers**
 * `createPointLightEntity(int rays, Color c, float dist, boolean xray, Vector2 at)`
-* `createDirectionalLightEntity(int rays, Color c, float deg, boolean xray)`
-* `createChainLightEntity(int rays, Color c, float dist, float[] chainXY, boolean xray)`
+* `createConeLightEntity(int rays, Color c, float dist, float directionDeg, float coneDeg, boolean xray, Vector2 offset)`
 
-**Example (CasinoGameArea)**
+**Example**
 ```java
-// faint top wash
-spawnEntity(LightFactory.createDirectionalLightEntity(
-    64, new Color(1f,1f,1f,0.12f), 270f, true));
+spawnEntityAt(LightFactory.createConeLightEntity(96, new Color(1f, 1f, 1f, 0.14f), 22f, 270f, 100f, true, new Vector2(0f, 0f)),
+              new GridPoint2(17, 13), true, true);`
 
-// neon strip along top wall
-spawnEntity(LightFactory.createChainLightEntity(
-    48, new Color(1f,0.25f,0.85f,0.35f), 12f,
-    new float[]{6f, 13.1f, 28f, 13.1f}, true));
+spawnEntityAt(LightFactory.createPointLightEntity(48, magenta, bulbDist, true, new Vector2(0,0)),
+              new GridPoint2(8, 13), true, true);
 ```
 
 ## DiscoBallLightComponent
