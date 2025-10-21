@@ -76,36 +76,6 @@ classDiagram
   GameArea <|-- ConcreteRooms
 ```
 
-### Boss Creation Sequence (mermaid)
-```mermaid
-sequenceDiagram
-  autonumber
-  participant UI as DifficultyMenuDisplay
-  participant SL as ServiceLocator
-  participant D as Difficulty
-  participant BF as BossFactory
-  participant GA as GameArea
-  participant E as Entity (Boss)
-
-  UI->>SL: registerDifficulty(new Difficulty(diffType))
-  Note over SL,D: Difficulty is globally available
-
-  BF->>SL: getGameArea()
-  SL-->>BF: GameArea
-  BF->>GA: roomNumber()
-  GA-->>BF: float room
-
-  BF->>SL: getDifficulty()
-  SL-->>BF: Difficulty
-  BF->>D: getRoomDifficulty(room)
-  D-->>BF: float scale
-
-  BF->>E: new Entity() + components (HP, Attacks) using scale
-  Note over E: HP, damage etc. scaled by \nroom difficulty & player difficulty
-```
-
----
-
 ## Integration Points
 
 ### 1) Difficulty Service
