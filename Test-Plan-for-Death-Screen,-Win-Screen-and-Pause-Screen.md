@@ -3,6 +3,30 @@
 
 **UI:** logger.debug messages
 
+## ScreensTest
+### 1. `constructor_initializesDeathScreenUiAndStage_withoutErrors()`
+* Objective: Death Screen boots with services, stage, and UI
+* Setup: Mock `images/death_screen_background.png` texture; new `DeathScreen(game)`
+* Assert:
+  * `getStage()` not null
+  * `getUiDisplay()` not null
+  * `createUIScreen(stage)` returns an `Entity` with `InputDecorator` and `BaseEndScreenDisplays`
+### 2. `updateTime_callsDeathUiDisplaySetElapsedSeconds()`
+* Objective: Timer updates are forwarded to the end-screen UI in Death Screen
+* Setup: Reflectively inject a mocked `BaseEndScreenDisplays` into `DeathScreen.uiDisplay`; call `updateTime(42L)`
+* Assert: `uiDisplay.setElapsedSeconds(42L)` called with `42`
+### 3. `constructor_initializesWinScreenUiAndStage_withoutErrors()`
+* Objective: Win Screen boots with services, stage, and UI
+* Setup: Mock `images/win_screen_background.png` texture; new `WinScreen(game)`
+* Assert:
+  * `getStage()` not null
+  * `getUiDisplay()` not null
+  * `createUIScreen(stage)` returns an `Entity` with `InputDecorator` and `BaseEndScreenDisplays`
+### 4. `updateTime_callsWinUiDisplaySetElapsedSeconds()`
+* Objective: Timer updates are forwarded to the end-screen UI in Win Screen
+* Setup: Reflectively inject a mocked `BaseEndScreenDisplays` into `WinScreen.uiDisplay`; call `updateTime(42L)`
+* Assert: `uiDisplay.setElapsedSeconds(42L)` called with `42`
+
 # Unit Test Plan
 ## PauseMenuDisplayTest
 ### 1. `build_addsDimmer_andButtons_exist()`
