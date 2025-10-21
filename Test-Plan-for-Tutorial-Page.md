@@ -75,6 +75,22 @@
   * Description label text equals first step description
   * Presence of the 'Main Menu' button
   * Presence of 'Previous' and 'Next' buttons
+### 6. `testShowStepWithClipLoadsAnimation()`
+* Objective: Verify that a valid `TutorialClip` loads and displays an animated clip
+* Setup: Create a `TutorialStep` with a real `TutorialClip`; call `showStep(0)`
+* Assert: `AnimatedClipImage` is added to the UI without exception
+### 7. `BadClip_hitsCatch_andShowsFallback()`
+* Objective: Verify fallback message when clip load fails
+* Setup: Provide a `TutorialClip` pointing to a nonexistent folder
+* Assert: Label “Demo unavailable” is displayed
+### 8. `prevAndNext_buttons_playClickSound()`
+* Objective: Verify that navigation arrows play click sounds
+* Setup: Mock `ButtonSoundService`; find left/right arrows
+* Assert: `verify(mockSound).playClick(`) called at least twice (once per click)
+### 9. `disposeRunsWithoutException()`
+* Objective: Verify cleanup runs without errors
+* Setup: Create display, call `create()` then `dispose()`
+* Assert: No exception thrown
 
 # Manual UI Test Plan
 ### Objective: Verify Tutorial Page displays correctly
