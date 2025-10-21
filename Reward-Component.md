@@ -1,5 +1,5 @@
 # Overview
-`EnemyDeathRewardComponent` is a game component responsible for awarding the player a processor reward when an enemy entity dies. It listens for the `"death"` event on its associated entity and, upon death, increments the player's processor count by a specified amount.
+`EnemyDeathRewardComponent` is a game component responsible for awarding the player a processor reward when an enemy entity dies. It listens for the `"death"` event on its associated entity and, upon death, increments the player's processor count by a specified amount (100 processors).
 
 # Usage
 Attach this component to any enemy entity that should reward the player with processors upon death. The component requires:
@@ -21,7 +21,7 @@ EnemyDeathRewardComponent(int rewardProcessor, InventoryComponent playerInventor
 ```java
 Entity enemy = new Entity().addComponent(new EnemyDeathRewardComponent(10, playerInventory));
 ```
-When this enemy dies, the player will receive 10 processors.
+When this enemy dies, the player will receive 100 processors.
 
 # Related Component
 * `InventoryComponent` Used to store and update the player's processor count.
