@@ -80,22 +80,13 @@ Branch: Boss-NPC_improvement
 * testWithoutCombatStats — Verifies that the component handles missing CombatStatsComponent gracefully during create().
 * testUpdateBeforeSpawn — Verifies that calling update() before any spawn flag is set does not cause errors or spawn cocoons prematurely.
 ## **BossAttack2Tests**
-defaults_whenNoWeaponsStats_orNoDiff_orNoArea
-
-Verifies that when no WeaponsStatsComponent, no difficulty manager, or no GameArea exists,
+* defaults_whenNoWeaponsStats_orNoDiff_orNoArea: Verifies that when no WeaponsStatsComponent, no difficulty manager, or no GameArea exists,
 the method falls back safely to default damage scaling without throwing exceptions.
-
-successSpawn_registersCountProjectiles_andDefaultDamage
-
-Ensures that EnemyMudRingSprayComponent.spawnRing() successfully creates the expected number of projectiles,
+* successSpawn_registersCountProjectiles_andDefaultDamage: Ensures that EnemyMudRingSprayComponent.spawnRing() successfully creates the expected number of projectiles,
 registers each entity through ServiceLocator.getEntityService(), and assigns correct default damage.
 
-cooldownBlocksSecondSpawn
-
-Tests that once a ring of projectiles has spawned, the component respects the cooldown timer
+* cooldownBlocksSecondSpawn: Tests that once a ring of projectiles has spawned, the component respects the cooldown timer
 and prevents immediate second spawns until the cooldown period expires.
 
-angleOffsetAdvancesBy7DegreesAfterSpawn
-
-Checks that each projectile ring rotation increases by 7 degrees after each activation,
+* angleOffsetAdvancesBy7DegreesAfterSpawn: Checks that each projectile ring rotation increases by 7 degrees after each activation,
 producing the intended spiral-like firing pattern.
