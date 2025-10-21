@@ -50,6 +50,14 @@
 * Setup: Build with two frames; call `remove()`; inspect fake `ResourceService`
 * Expect: Exactly two paths unloaded (`assertEquals(2, unloaded.size())`)
 
+## TutorialScreenTest
+### 1. `constructor_initializesTutorialScreenUiAndStage_withoutErrors()`
+* Objective: Ensure the Tutorial screen wires services, stage, and UI correctly
+* Setup: Mock `images/background.png` texture; new `TutorialScreen(game)`; call `tutScreen.createUIScreen(tutScreen.getStage())`
+* Assert:
+  * `getStage()` is not null
+  * `createUIScreen(stage)` returns an `Entity` with `InputDecorator` and `TutorialScreenDisplay`
+
 ## TutorialScreenDisplayTest
 ### 1. `startsAtFirstStep()`
 * Objective: Verify that tutorial begins on the first page
@@ -91,14 +99,6 @@
 * Objective: Verify cleanup runs without errors
 * Setup: Create display, call `create()` then `dispose()`
 * Assert: No exception thrown
-
-## TutorialScreenTest
-### 1. `constructor_initializesTutorialScreenUiAndStage_withoutErrors()`
-* Objective: Ensure the Tutorial screen wires services, stage, and UI correctly
-* Setup: Mock `images/background.png` texture; new `TutorialScreen(game)`; call `tutScreen.createUIScreen(tutScreen.getStage())`
-* Assert:
-  * `getStage()` is not null
-  * `createUIScreen(stage)` returns an `Entity` with `InputDecorator` and `TutorialScreenDisplay`
 
 # Manual UI Test Plan
 ### Objective: Verify Tutorial Page displays correctly
