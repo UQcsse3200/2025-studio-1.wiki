@@ -90,3 +90,15 @@ and prevents immediate second spawns until the cooldown period expires.
 
 * angleOffsetAdvancesBy7DegreesAfterSpawn: Checks that each projectile ring rotation increases by 7 degrees after each activation,
 producing the intended spiral-like firing pattern.
+
+## BossAttack1Tests (EnemyMudBallAttack)
+Purpose: Targeting, atlas loading, projectile wiring, cooldowns.
+* bossattack1tests_noTarget_noSpawn — no target → no spawn.
+* bossattack1tests_outOfRange_noSpawn — outside range → no spawn.
+* bossattack1tests_missingAtlas_noSpawn_butAttemptsLazyLoad — lazy load attempted; no spawn if still missing.
+* bossattack1tests_missingRegions_noSpawn — no frames → no spawn.
+* bossattack1tests_successfulSpawn_registersProjectile — registers exactly once; no redundant loads.
+* bossattack1tests_cooldownBlocksSecondSpawn — cooldown enforced.
+* bossattack1tests_lazyLoadSuccess_thenSpawn — first load missing, then success → spawn.
+* bossattack1tests_backoffWhenAtlasMissing_preventsRapidRetries — backoff throttles repeated loads.
+* bossattack1tests_projectileWiring_basicComponentsPresent — movement, hitbox/collider, combat stats, weapon stats present; spawns near owner center.
