@@ -8,3 +8,10 @@ An event-driven approach was chosen so that each code is modulated correctly. Fu
 ## Flow Chart
 
 <img width="562" height="731" alt="roomStateFlowChart" src="https://github.com/user-attachments/assets/baf062fc-4616-46da-a49b-d7ec631a3648" />
+
+The order of operations starts with the abstract class GameArea. The doors are registered into with ```registerDoors(...)``` and they are kept in the field ```doorList``` in GameArea. An event for ```"room cleared"``` is added to GameArea's event handler. Enemies are also register with ```registerEnemy``` and each enemy increments ```GameArea```'s internal integer, and then ```GameArea``` calls ```addListener``` on the entity's death event. When each enemy's death happens, this integer is decremented, and each time it checks for if there are any enemies left (if the integer tracker is 0). Once this happens, the ```"room cleared"``` event is triggered. This enables the teleporter and unlocks all the doors and runs the ```clearRoom``` static function in the respective concrete class.
+
+In the concrete classes (```RoomArea```), there is a single static boolean to check if the room has been cleared, as well as 2 static setters to make this variable true and false. (Just having one static setter with an argument would be unclear; it would be like ```setIsClear``` which someone might assume sets the clear variable is true, so I decided two static setters, ```clearRoom``` and ```unclearRoom``` would be more transparent to other developers). The class ```MainGameScreen``` uses the static setters for two reasons:
+
+1. Unclearing all rooms: when the game starts, all rooms need to be uncleared so enemies actually spawn.
+2. When a game is loaded from a save file, all the rooms up to but excluding the room the player got up to should be cleared
