@@ -66,10 +66,6 @@ private void onDialogueEnd() {
 ### Tip Display Component (Remotetipdisplay)
 #### Java (partial snippet)
 ```java
-public final class Remotetipdisplay {
-    private static final String UI_SKIN_PATH = "uiskin.json";
-
-    public static Table attach(Stage stage, float sizeParam) {
         float minDim = Math.min(stage.getWidth(), stage.getHeight());
         float px = minDim * MathUtils.clamp(sizeParam, 0.06f, 0.60f);
         float target = MathUtils.clamp(px, 24f, minDim * 0.60f);
@@ -85,29 +81,11 @@ public final class Remotetipdisplay {
         tip.setScaling(Scaling.stretch);
         tip.setSize(target, target);
 
-        Stack stack = new Stack();
-        stack.setSize(target, target);
-        stack.add(tip);
-
-        root.add(stack).size(target, target).padLeft(16f).expandY().left();
-        root.toFront();
-        return root;
-    }
-}
 ```
 
 ### Open Logic Component (RemoteOpenComponent)
 #### Java (partial snippet)
 ```java
-public class RemoteOpenComponent extends Component {
-    private Table tipRoot, panelRoot;
-    private int key = Input.Keys.C;
-    private float tipSizeParam = 0.22f, panelSizeParam = 0.44f;
-
-    @Override
-    public void create() { showTip(); }
-
-    @Override
     public void update() {
         if (!Gdx.input.isKeyJustPressed(key)) return;
         Stage stage = ServiceLocator.getRenderService().getStage();
@@ -122,11 +100,6 @@ public class RemoteOpenComponent extends Component {
         }
     }
 
-    private void showTip() {
-        if (tipRoot != null && tipRoot.getStage() != null) return;
-        Stage stage = ServiceLocator.getRenderService().getStage();
-        tipRoot = Remotetipdisplay.attach(stage, tipSizeParam);
-    }
 }
 ```
 
@@ -134,7 +107,7 @@ public class RemoteOpenComponent extends Component {
 
 ## Integration Notes
 
-### ### Boss (e.g., BossFactory)
+### ### Boss ( BossFactory)
 - After Boss entity creation:
   - Add `BossStageComponent` (pass the boss entity reference).
   - Ensure it doesn’t conflict with other stage handlers.
