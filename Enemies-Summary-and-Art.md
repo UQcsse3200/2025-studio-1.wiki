@@ -53,6 +53,8 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Turret 
+![Turret](https://github.com/user-attachments/assets/ab2e0a30-cea9-4fcf-b294-7cec033c580f)
+
 ![Turret](https://github.com/user-attachments/assets/9d1c6ba3-09c7-4d56-892c-9915cb7c0238)
 
 * A stationary enemy that can attack with projectiles in a straight line 
