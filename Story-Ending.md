@@ -39,7 +39,8 @@ BadWinAnimation plays for 5 seconds, then transitions to BadWinAnimation.
 GoodWinAnimation plays for 5 seconds, then transitions to WinScreen.
 
 ### **UML**
-<img width="1866" height="472" alt="image" src="https://github.com/user-attachments/assets/bf25ed52-8583-4a93-b114-7964dfdea6dd" />
+<img width="2000" height="1000" alt="Untitled diagram-2025-10-21-081403" src="https://github.com/user-attachments/assets/96f1e3cb-e89d-4900-b1e2-3dd66356a2ed" />
+
 
 
 ### **Main components**
@@ -146,6 +147,3 @@ Only first interaction triggers timer
 
 7. Check door behavior
 Door remains locked until button pressed
-
-
-
