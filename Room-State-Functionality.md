@@ -12,7 +12,8 @@ An event-driven approach was chosen so that each code is modulated correctly. Fu
 ## UML Diagram
 
 This UML Diagram displays the related classes and functionality with respect to the room states:
-<img width="1081" height="595" alt="RoomStateListUMLDiagram" src="https://github.com/user-attachments/assets/890fe409-5b22-4ef7-8443-3cc23143fbe2" />
+
+<img width="1081" height="595" alt="RoomStateListUMLDiagram" src="https://github.com/user-attachments/assets/20fec59a-f960-40af-a17f-c8f083bf9126" />
 
 The order of operations starts with the abstract class GameArea. The doors are registered into with ```registerDoors(...)``` and they are kept in the field ```doorList``` in GameArea. An event for ```"room cleared"``` is added to GameArea's event handler. Enemies are also register with ```registerEnemy``` and each enemy increments ```GameArea```'s internal integer, and then ```GameArea``` calls ```addListener``` on the entity's death event. When each enemy's death happens, this integer is decremented, and each time it checks for if there are any enemies left (if the integer tracker is 0). Once this happens, the ```"room cleared"``` event is triggered. This enables the teleporter and unlocks all the doors and runs the ```clearRoom``` static function in the respective concrete class.
 
