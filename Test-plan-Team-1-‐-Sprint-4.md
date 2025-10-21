@@ -12,7 +12,7 @@ The tests use a real InventoryComponent and a mocked ItemPickUpComponent, with e
 
 ---
 
-## LeaderboardScreenTest
+## LeaderboardScreenDisplayTest
 ### What it tests:
 This test verifies that the createUIScreen(Stage) method correctly creates and wires the leaderboard screen’s UI components. It ensures that the returned entity includes both the LeaderboardScreenDisplay for the visual logic and an InputDecorator attached to the provided stage with the correct priority. It also checks that each call to createUIScreen produces a separate, valid entity without reusing previous components.
 
