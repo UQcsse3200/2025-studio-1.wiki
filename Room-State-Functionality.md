@@ -13,5 +13,5 @@ The order of operations starts with the abstract class GameArea. The doors are r
 
 In the concrete classes (```RoomArea```), there is a single static boolean to check if the room has been cleared, as well as 2 static setters to make this variable true and false. (Just having one static setter with an argument would be unclear; it would be like ```setIsClear``` which someone might assume sets the clear variable is true, so I decided two static setters, ```clearRoom``` and ```unclearRoom``` would be more transparent to other developers). The class ```MainGameScreen``` uses the static setters for two reasons:
 
-1. Unclearing all rooms: when the game starts, all rooms need to be uncleared so enemies actually spawn.
-2. When a game is loaded from a save file, all the rooms up to but excluding the room the player got up to should be cleared
+1. Unclearing all rooms: when the game starts, all rooms need to be uncleared so enemies actually spawn (```unclearAllRooms```).
+2. When a game is loaded from a save file, all the rooms up to but excluding the room the player got up to should be cleared (```clearUpTo```).
