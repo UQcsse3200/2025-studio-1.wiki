@@ -8,24 +8,26 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 
 * The simplest enemy in the game which flies around the map.
 * Can be encountered on the first floor of the game.
+* Has 3 different variants, normal which is seen above and the same in red and blue. Each have different stats.
 * Stays idle when the player is not in sight and increases speed and moves towards the player once the player is in their line of sight.
 * Attacks the player if in close range.
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
-* Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
-* Deals damage of 20 points of health initially which is increased to 30 points when its health is below 20 points. DeepSpin itself has a health of 50 points.
+* Rewards the player with 100 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) for normal variant and 150 for the red and blue variants upon death.
+* Normal variant deals damage of 10 points of health initially which is increased to 20 points when its health is below 20 points. DeepSpin itself has a health of 50 points.
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 ### GhostGPT
 ![GhostGPT](https://github.com/user-attachments/assets/04147b79-484d-4746-a3e2-b1b2385162be)
 
 * A tank enemy that has an increase in attack when it reaches low health.
-* Can be encountered on floors 3 and higher in the game.
+* Can be encountered on floors 2 and higher in the game.
 * It is a grounded enemy type.
+* Has 3 different variants, normal which is seen above and the same in red and blue. Each have different stats which can be found in [config](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/assets/configs/NPCs.json).
 * Chases slowly when the player is not in sight and increases speed and moves towards the player once the player is in their line of sight.
 * Attacks the player if in close range or with projectiles when the player is far but in line of sight. 
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
-* Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
-* Deals damage of 20 points of health initially which is increased to 30 points when its health is below 20 points. GhostGPT itself has 100 points of health.
+* Rewards the player with 100 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) for normal variant and 150 for the red and blue variants upon death.
+* Normal variant deals damage of 10 points of health initially which is increased to 20 points when its health is below 20 points. GhostGPT itself has 100 points of health.
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Vroomba
@@ -34,34 +36,34 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * A suicide bomber enemy aka, it explodes when it comes close to the player.
 * Can be encountered in floors 2 and higher in the game.
 * It is a grounded enemy type.
+* Has 3 different variants, normal which is seen above and the same in red and blue. Each have different stats which can be found in [config](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/assets/configs/NPCs.json).
 * Chases slowly when the player is not in sight and increases speed and moves towards the player once the player is in their line of sight.
 * Has an explosion radius of 1.6f and a trigger radius of 1.2f and has a delay of 1.5f seconds before exploding.
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
-* Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
-* Deals damage of 20 points of health when it explodes which is increased to 40 points when its health is below 20 points. Vroomba itself has 50 points of health.
+* Rewards the player with 100 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) for normal variant and 150 for the red and blue variants upon death.
+* Normal variant deals damage of 10 points of health when it explodes which is increased to 40 points when its health is below 20 points. Vroomba itself has 75 points of health.
 
 # GrokDroid
 ![GrokDroid](https://github.com/user-attachments/assets/23cf6e83-7a05-4275-830e-dc9e40ac6f0c)
 
 * A flying enemy which has the same health stats as GhostGPT.
-* Can be encountered in floors 6 and higher in the game.
+* Can be encountered in floors 2 and higher in the game.
+* Has 3 different variants, normal which is seen above and the same in red and blue. Each have different stats which can be found in [config](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/assets/configs/NPCs.json).
 * Stays idle when the player is not in sight and increases speed and moves towards the player once the player is in their line of sight.
 * Attacks the player if in close range or with projectiles when the player is far but in line of sight. 
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
-* Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
-* Deals damage of 10 points of health initially which is increased to 20 points when its health is below 20 points. GrokDroid itself has a health of 100 points.
+* Rewards the player with 100 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) for normal variant and 150 for the red and blue variants upon death.
+* Normal variant deals damage of 10 points of health initially which is increased to 20 points when its health is below 20 points. GrokDroid itself has a health of 100 points.
 * Also pushes the player back upon contact (knockback effect) by 1.5f.
 
 # Turret 
 ![Turret](https://github.com/user-attachments/assets/ab2e0a30-cea9-4fcf-b294-7cec033c580f)
 
-![Turret](https://github.com/user-attachments/assets/9d1c6ba3-09c7-4d56-892c-9915cb7c0238)
-
 * A stationary enemy that can attack with projectiles in a straight line 
 * Can be encountered from floor 1 onwards in the game.
 * Causes an explosion animation on death which is shown [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Death-Animation) with usage details on this [page](https://github.com/UQcsse3200/2025-studio-1/wiki/Particle-Spawner-Component).
 * Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
-* Deals a damage of 5 points of health and itself has a health of 150 points.
+* Deals a damage of 5 points of health and itself has a health of 250 points.
 
 All the enemies stats given are their base stats and these have a scaling factor applied which is detailed [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning#wave-composition-and-cycles).
 
