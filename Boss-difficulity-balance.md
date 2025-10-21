@@ -1,5 +1,5 @@
 ## Overview
-This document explains how **boss difficulty** scales with room progression and user-selected difficulty.
+This part explains how **boss difficulty** scales with room progression and user-selected difficulty.
 It covers:
 - The **Difficulty** service (and `DifficultyType` enum)
 - The **DifficultyMenuDisplay** UI
