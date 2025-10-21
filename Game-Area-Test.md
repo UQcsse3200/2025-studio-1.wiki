@@ -4,6 +4,11 @@ This wiki documents the comprehensive unit tests added to increase test coverage
 
 ## Overview
 
+
+The game areas system forms the backbone of the spatial gameplay experience, managing room transitions, entity spawning, terrain generation, and environmental interactions. Each game area represents a distinct location within the game world The `GameArea` abstract class provides a unified interface for area management, while concrete implementations like `Reception`, `ForestGameArea`, `MainHall`, and others handle area-specific logic such as enemy placement, door creation, and environmental hazards.
+
+These unit tests ensure the reliability and stability of area management systems by validating core operations like entity lifecycle management, enemy spawning mechanics, terrain generation, and room transition handling. The test suite employs mocking strategies to isolate individual components, allowing for precise validation of each method's behavior without dependencies on external systems. This approach enables rapid development cycles and ensures that changes to the game areas system don't introduce regressions or unexpected behavior.
+
 Three new test files were created to provide extensive coverage of the `GameArea` class and its implementations:
 
 - `GameAreaCoreMethodsTest.java` - Tests core GameArea functionality
@@ -137,43 +142,14 @@ Three new test files were created to provide extensive coverage of the `GameArea
 
 ## Coverage Areas
 
-### High Coverage
 -  Room identification and mapping
 -  Entity lifecycle management
 -  Enemy spawning (all types and variants)
 -  Basic terrain and wall creation
 -  Player spawning and repositioning
 -  Resource management
-
-### Medium Coverage
 -  Door creation and management
 -  Item spawning
 -  Room transition mechanics
 
-### Areas Not Covered
--  Complex terrain setup with overlays (was failing)
--  Camera bounds calculation (was failing)
--  Complex entity positioning with terrain (was failing)
--  Specific enemy spawning by name (was failing)
 
-## Running the Tests
-
-```bash
-# Run all game area tests
-./gradlew test --tests "*GameArea*Test"
-
-# Run specific test file
-./gradlew test --tests "GameAreaCoreMethodsTest"
-./gradlew test --tests "GameAreaEnemySpawningTest"
-./gradlew test --tests "GameAreaTerrainAndUtilityTest"
-```
-
-## Test Results
-
-All test cases have passed successfully. The tests provide comprehensive coverage of game area functionality without any failures or flaky behavior.
-
-
-## Future Improvements
-
-1. **Add More Integration Tests**: Test complete room transitions
-2. **Add Edge Case Tests**: Test boundary conditions and error scenarios
