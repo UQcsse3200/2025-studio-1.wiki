@@ -27,6 +27,10 @@ This sequence diagram displays the sequence of events:
 
 <img width="997" height="1003" alt="DifficultySequencediagram" src="https://github.com/user-attachments/assets/c770a7dd-d605-4515-a44a-1ee0cfffef70" />
 
+## Integration with Wave Functionality
+
+In terms of the wave functionality, the first wave for each room will be at the float that ```getRoomDifficulty()``` returns, and then the second waves is + 0.25 of ```getRoomDifficulty()```, regardless of position or chosen difficulty. This will probably have overlap for the second room, but at least the player has a chance to reload and get a feel of the room before the slight difficulty increase.
+
 ## Adding / Changing Difficulties
 
 In order to add a difficulty, need to:
