@@ -18,38 +18,12 @@ All follow the component-based architecture for modular reuse across entities an
 
 #### Java (partial snippet)
 ```java
-public class BossStageComponent extends Component {
-    private final Entity boss;
-    private final float stage2 = 0.5f, stage3 = 0.3f;
-    private int currentStage = 1;
-
-    @Override
-    public void update() {
-        var stats = boss.getComponent(CombatStatsComponent.class);
-        int hp = stats.getHealth(), max = stats.getMaxHealth();
-        if (currentStage == 1 && hp <= max * stage2) enterStage2();
-        if (currentStage == 2 && hp <= max * stage3) enterStage3();
-    }
-
-    private void enterStage3() {
-        var fireball = entity.getComponent(FireballAttackComponent.class);
-        if (fireball != null) fireball.setAttack(false);
-        var blackhole = entity.getComponent(BlackholeComponent.class);
-        if (blackhole != null) blackhole.setAttack(false);
-        var charge = entity.getComponent(BossChargeSkillComponent.class);
-        if (charge != null) charge.setAttack(false);
-
-        var phys = entity.getComponent(PhysicsComponent.class);
         if (phys != null && phys.getBody() != null) {
             var body = phys.getBody();
             body.setType(BodyDef.BodyType.KinematicBody);
             body.setLinearVelocity(0f, 0f);
             body.setAngularVelocity(0f);
             body.setGravityScale(0f);
-        }
-        currentStage = 3;
-    }
-}
 ```
 
 ---
