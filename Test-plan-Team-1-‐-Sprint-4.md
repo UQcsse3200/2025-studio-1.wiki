@@ -8,6 +8,7 @@ This test focuses on verifying the event-driven pickup system. It checks that wh
 ### How it tests:
 The tests use a real InventoryComponent and a mocked ItemPickUpComponent, with events triggered through the entity’s event bus to replicate in-game logic. Collisions are simulated using BodyUserData to reference mock item entities. For pickup and drop logic, texture loading is stubbed to known factories or dummy entities to avoid Box2D dependencies. Finally, the tests confirm that the inventory size, slot contents, and focus or target states update exactly as expected after each interaction.
 
+---
 
 ## LeaderboardScreenTest
 ### What it tests:
@@ -15,3 +16,17 @@ This test verifies that the createUIScreen(Stage) method correctly creates and w
 
 ### How it tests:
 To achieve this, the test uses static mocks of RenderFactory.createRenderer() to return a mocked renderer with a non-null camera component so that the base screen can initialise safely without graphics. The test runs in a headless environment with a mocked Stage and Batch, then uses reflection to confirm that the InputDecorator is properly linked to the given stage and that the priority value is set as expected.
+
+---
+
+## KeyboardPlayerInputComponentTest
+### What it tests:
+
+### How it tests:
+
+---
+
+## PlayerEquipComponentTest
+### What it tests:
+
+### How it tests:
