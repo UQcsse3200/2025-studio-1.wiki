@@ -48,3 +48,8 @@ This test checks that the pause menu works correctly and appears as intended dur
 ### What it tests:
 
 ### How it tests:
+
+--- 
+
+##Saveload Service 
+### What it Tests: Tests the actual service to ensure that saving can set a file and loading can successfully retrieve a files information, most of the testing is done by GameState Tests which compare against expected values.
