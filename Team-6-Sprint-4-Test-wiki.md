@@ -10,6 +10,9 @@ It includes all test plan that include in sprint 4 for team 6.
 
 * BossDeathComponentTest 
 
+* IndividualCocoonComponentTest
+
+* CocoonSpawnerComponentTest
 
 # Testing framework
 JUnit 5, Mockito, headless LibGDX (if Scene2D is touched), ServiceLocator stubs (render/resource/time).
@@ -54,3 +57,24 @@ Branch: Boss-NPC_improvement
 * skipWhenAtlasMissing_safeNoCrash — Verifies that when the texture atlas is missing, spawnExplosion() safely skips execution without errors or side effects.
 
 * oneShotDispose_disposeExactlyOnce_whenAnimationFinished — Verifies that the internal OneShotDisposeComponent disposes its entity exactly once when the animation finishes and never again afterward.
+## **IndividualCocoonComponentTest**
+* testInit — Verifies that the component initializes correctly with isDestroyed() returning false.
+* testDeathEvent — Verifies that the death event triggers cocoon destruction and sets isDestroyed to true.
+* testZeroHealth — Verifies that the cocoon is destroyed when health drops to zero during update().
+* testPositiveHealth — Verifies that the cocoon is not destroyed when health remains positive.
+* testIsDestroyed — Verifies that isDestroyed() correctly returns the component's destruction state before and after death.
+* testHitEvent — Verifies that the hit event is handled correctly without causing crashes and does not trigger destruction.
+* testMultipleDeath — Verifies that the death handler prevents duplicate disposal when the death event is triggered multiple times.
+
+## **CocoonSpawnerComponentTest**
+* testInit — Verifies that the component initializes with correct default values: no cocoons spawned and zero count.
+* testInitialState — Verifies that areCocoonsSpawned() returns false, getRemainingCocoonsCount() returns 0, and getActiveCocoons() returns an empty list initially.
+* testCreate — Verifies that the create() method executes without errors and the spawning flag remains false until health threshold is reached.
+* testDifferentThresholds — Verifies that the component can be constructed with different health thresholds (0.3f, 0.5f) without errors.
+* testMultiplePositions — Verifies that the component handles arrays with multiple spawn positions correctly.
+* testEmptyPositions — Verifies that the component handles empty position arrays without crashes.
+* testGetActiveCocoons — Verifies that getActiveCocoons() returns a defensive copy of the list, not the internal reference.
+* testForceCleanup — Verifies that forceCleanupCocoons() executes without errors and clears the cocoon count to zero.
+* testDispose — Verifies that dispose() safely cleans up resources and cocoons without throwing exceptions.
+* testWithoutCombatStats — Verifies that the component handles missing CombatStatsComponent gracefully during create().
+* testUpdateBeforeSpawn — Verifies that calling update() before any spawn flag is set does not cause errors or spawn cocoons prematurely.
