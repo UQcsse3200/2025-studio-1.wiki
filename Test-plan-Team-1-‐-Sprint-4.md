@@ -1,6 +1,8 @@
 # Overview
 This plan outlines how we’re testing the game code in the final sprint. The focus is tightening correctness on existing systems we created, using LibGDX headless testing where possible, with targeted mocks for graphics and services, and unit tests.
 
+---
+
 ## ItemPickUpComponentTest
 ### What it tests:
 This test focuses on verifying the event-driven pickup system. It checks that when collisions start or end, the correct target items are set or cleared, and that the “pick up” request correctly adds items to the player’s inventory. It also tests focus and drop behaviour — making sure that when an item is focused it updates the correct slot, and when dropped, it’s removed from the inventory and respawned in the world if possible. Edge cases are included, such as dropping items without textures, invalid focus indexes, full inventories, and when there’s no active GameArea to ensure everything still behaves safely.
