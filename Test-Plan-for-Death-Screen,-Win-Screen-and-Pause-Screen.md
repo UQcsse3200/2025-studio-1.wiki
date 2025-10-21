@@ -3,6 +3,7 @@
 
 **UI:** logger.debug messages
 
+# Unit Test Plan
 ## ScreensTest
 ### 1. `constructor_initializesDeathScreenUiAndStage_withoutErrors()`
 * Objective: Death Screen boots with services, stage, and UI
@@ -26,8 +27,6 @@
 * Objective: Timer updates are forwarded to the end-screen UI in Win Screen
 * Setup: Reflectively inject a mocked `BaseEndScreenDisplays` into `WinScreen.uiDisplay`; call `updateTime(42L)`
 * Assert: `uiDisplay.setElapsedSeconds(42L)` called with `42`
-
-# Unit Test Plan
 ## PauseMenuDisplayTest
 ### 1. `build_addsDimmer_andButtons_exist()`
 * Objective: Ensure the pause overlay builds correctly
