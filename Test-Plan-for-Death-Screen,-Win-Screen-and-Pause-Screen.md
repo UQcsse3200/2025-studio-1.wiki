@@ -1,3 +1,50 @@
+# Test Environment
+**Unit tests:** JUnit
+
+**UI:** logger.debug messages
+
+# Unit Test Plan
+## PauseMenuDisplayTest
+### 1. `build_addsDimmer_andButtons_exist()`
+* Objective: Ensure the pause overlay builds correctly
+* Setup: Create `PauseMenuDisplay`, attach to an `Entity`, call `create()`, capture actors added to the Stage
+* Assert:
+  * A dimmer `Image` is added to the Stage.
+  * Root `Table` exists
+  * Buttons "Resume", "Restart", "Main Men"u, "Save" are present
+### 2. `resumeButton_triggersResume_and_playsClick()`
+* Objective: "Resume" button triggers the `resume` event and plays click sound
+* Setup: Subscribe `ui.getEvents().addListener("resume", …)`; find "Resume" button; fire `ChangeEvent`
+* Assert:
+  * `ButtonSoundService.playClick()` called
+  * `resume` event count == 1
+### 3. `restartButton_switchesToMainGame_and_playsClick()`
+* Objective: "Restart" button switches screen and plays sound
+* Setup: Find "Restart"; fire `ChangeEvent`
+* Assert:
+  * `playClick()` called
+  * `game.setScreen(GdxGame.ScreenType.MAIN_GAME)` called
+### 4. `mainMenuButton_switchesToMainGame_and_playsClick()`
+* Objective: "Main Menu" button switches screen and plays sound
+* Setup: Find "Main Menu"; fire `ChangeEvent`
+* Assert:
+  * `playClick()` called
+  * `game.setScreen(GdxGame.ScreenType.MAIN_MENU)` called
+### 5. `saveButton_switchesToMainGame_and_playsClick()`
+* Objective: "Save" button triggers the `save` event
+* Setup: Subscribe `ui.getEvents().addListener("save", …)`; find "Save"; fire `ChangeEvent`
+* Assert:
+  * `playClick()` called
+  * `save` event count == 1
+### 6. `zIndex_isHigh()`
+* Objective: Pause UI draws above everything
+* Setup: New `PauseMenuDisplay()`
+* Assert: `getZIndex() == 100f`
+### 7. `dispose_runsWithoutException()`
+* Objective: Cleanup removes dimmer and releases resources safely
+* Setup: `create()`; then call `dispose()`
+* Assert: No exception thrown
+
 # Manual UI Test Plan
 ## Death Screen
 Objective: Verify Screen loads correctly
