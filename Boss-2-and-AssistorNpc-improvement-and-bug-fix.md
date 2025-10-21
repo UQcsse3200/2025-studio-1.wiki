@@ -6,7 +6,7 @@ All follow the component-based architecture for modular reuse across entities an
 
 ---
 
-## 1️⃣ BossStageComponent — Multi-Phase and Knockback Fix
+## 1 BossStageComponent — Multi-Phase and Knockback Fix
 
 ### Summary
 - Transitions based on HP thresholds: Stage2 = 50%, Stage3 = 30%.
@@ -28,7 +28,7 @@ All follow the component-based architecture for modular reuse across entities an
 
 ---
 
-## 2️⃣ Assistor NPC Deadlock Fix
+## 2 Assistor NPC Deadlock Fix
 
 ### Summary
 Previously, creating the **Assistor NPC** inside a dialogue callback caused a rendering/physics thread lock.  
@@ -48,14 +48,11 @@ private void onDialogueEnd() {
 }
 ```
 
-### Result
-✅ Prevents render-thread deadlock  
-✅ Safely spawns assistor NPC at dialogue end  
-✅ Ensures stable gameplay
 
----
 
-## 3️⃣ Remote Tip & Opening Logic (Remotetipdisplay + RemoteOpenComponent)
+
+
+## 3 Remote Tip & Opening Logic (Remotetipdisplay + RemoteOpenComponent)
 
 ### Summary
 - Displays a small on-screen tip (`remotetip.png`) guiding the player to open the remote panel (default **C** key).
