@@ -1,7 +1,7 @@
 # Boss & Friendly NPC Update System
 
 ## Overview
-This document records three updates: **BossStageComponent multi-phase fix**, **Assistor NPC deadlock fix**, and **Remote Tip system update**.  
+This part we mainly did three updates: **BossStageComponent multi-phase fix**, **Assistor NPC deadlock fix**, and **Remote Tip system update**.  
 All follow the component-based architecture for modular reuse across entities and rooms.
 
 ---
