@@ -84,10 +84,8 @@ Branch: Boss-NPC_improvement
 the method falls back safely to default damage scaling without throwing exceptions.
 * successSpawn_registersCountProjectiles_andDefaultDamage: Ensures that EnemyMudRingSprayComponent.spawnRing() successfully creates the expected number of projectiles,
 registers each entity through ServiceLocator.getEntityService(), and assigns correct default damage.
-
 * cooldownBlocksSecondSpawn: Tests that once a ring of projectiles has spawned, the component respects the cooldown timer
 and prevents immediate second spawns until the cooldown period expires.
-
 * angleOffsetAdvancesBy7DegreesAfterSpawn: Checks that each projectile ring rotation increases by 7 degrees after each activation,
 producing the intended spiral-like firing pattern.
 
@@ -102,3 +100,42 @@ Purpose: Targeting, atlas loading, projectile wiring, cooldowns.
 * bossattack1tests_lazyLoadSuccess_thenSpawn — first load missing, then success → spawn.
 * bossattack1tests_backoffWhenAtlasMissing_preventsRapidRetries — backoff throttles repeated loads.
 * bossattack1tests_projectileWiring_basicComponentsPresent — movement, hitbox/collider, combat stats, weapon stats present; spawns near owner center.
+
+## BossFactoryTest
+Purpose: Factory methods attach correct components, layers, and assets.
+* createBaseBoss2_hasAnimationAndPhysics — physics + ARC with idle/phase2/angry; touch attack.
+* createBoss3_hasTexturesAttacksAndPhases — boss3 phases, combat/weapon stats, reward, protections, mud attacks.
+* createFireball_setsProjectileScaleAndLayer — ENEMY_PROJECTILE layer & components present.
+* createMissle_setsProjectileScaleAndLayer — as above for missile.
+* createWarning_assignsTextureAndPosition — warning marker texture and position.
+* createBlackhole_assignsTextureAndPosition — blackhole texture and position.
+* createBaseNPC_hasAIAndTouch — base NPC with AI + touch attack.
+* getDefaultCocoonPositions_returnsThreePositions — returns 3 defaults.
+
+## Boss3HealthPhaseSwitcherTest
+Purpose: Boss3 texture/phase switching responsiveness and safety.
+* create_triggersCorrectPhaseWhenSpawningBelow50 — triggers crack50 once at 45%.
+* createAndUpdate_doNothingWhenNoCombatStats — no ARC changes without stats.
+* update_triggersPhasesAsHealthDropsAcrossThresholds — sequential triggers crack50 → crack40 → crack25 once each.
+* update_doesNotRetriggerSamePhaseWhenStayingWithinThreshold — no retriggering within same band.
+* doesNotStartAnimationIfAnimNotFound — safe no-op if region missing.
+* doesNothingWhenNoPhasesAdded — safe no-op.
+* defaultsToOneWhenInvalidMaxHealth — avoids divide-by-zero; no anim start.
+
+## FriendlyNPCFactoryTest
+Purpose: NPC factories attach expected behaviours and scales.
+* createGuidanceNpc_attachesExpectedComponents — Hover, two-option menu, lead, proximity gate, debug, dialogue, tips, interaction.
+* createAssisterNpc_hasDialogueHelpers_andScale — texture, dialogue, assistor task, tips, interaction; scale 1.1.
+* createNurseNpc_hasHealingAndTips — healing, tips, interaction.
+* createPartner_hasCompanionBehaviours_andScale — follow/shoot/remote open; scale 0.7.
+* Extras: sprite scaled checks, partner teleport/move/stop behaviors, nurse attack boost present, etc.
+
+## HoverBobComponentTest
+Purpose: Deterministic bobbing anchors and constructor defaults.
+* defaultCtor_hasDocumentedDefaults — amplitude 0.1f, speed 2.2f, t=0.
+* customCtor_setsAmplitudeAndSpeed — custom values set.
+* create_anchorsToInitialY_andDoesNotMoveEntity — create() anchors Y; no immediate movement.
+* create_isIdempotent_repeatedCallsDontMoveOrDriftAnchor — idempotent.
+* create_afterPositionChange_anchorsToNewY — anchor follows latest Y before create().
+* twoEntities_haveIndependentAnchors — no cross-talk.
+* xCoordinateNeverTouchedByCreate — X unaffected by create().
