@@ -211,67 +211,8 @@ animator.scaleEntity();
 
 ---
 
-## Balancing Tips
 
-### Choose a Comfortable Range
-- If rooms range from **1..10**, your returned scale from `getRoomDifficulty(room)` will rise steadily.
-- If bosses feel too tanky, reduce the `1000f` base HP or adjust `DifficultyType` scalers.
 
-### Keep Damage Growth Gentle
-- Multiplying attack by `scale` can quickly snowball. Consider:
-  - Capping min/max attack: `Math.max(1, Math.min(MAX, ...))`
-  - Using a **non-linear** scale for damage, linear for HP.
 
-### Fail-safe Defaults
-- If `ServiceLocator.getDifficulty()` is `null`, keep `scale = 1f`.
-- If `ServiceLocator.getGameArea()` is `null`, assume `room = 1f`.
-
----
-
-## Testing Checklist
-
-### Functional
-- [ ] Selecting difficulty in the menu updates the ServiceLocator.
-- [ ] Boss created in Room 1 has lower HP/DMG than in Room 5.
-- [ ] Easy vs. Insane shows clear difference in boss stats.
-
-### Edge Cases
-- [ ] Works when entering the boss room directly (no prior menu).
-- [ ] Works when changing difficulty mid-session (if your flow allows).
-- [ ] No crashes when `ServiceLocator.getGameArea()` returns `null`.
-
----
-
-## FAQ
-
-#### Q: My scale looks too small (e.g., near 1.1–1.6). Is that intended?
-**A:** Yes—`getRoomDifficulty()` adds a small room growth on top of the base difficulty. If you want stronger growth, increase `diffType` scalers or change the formula.
-
-#### Q: How should I scale projectiles?
-**A:** Use the same `scale` when configuring projectile damage or fire rate; test carefully to avoid overwhelming players.
-
-#### Q: Can I make late rooms spike difficulty?
-**A:** Yes. You can modify `getRoomDifficulty(room)` to apply a curve (e.g., quadratic for >7).
-
----
-
-## Appendix — Minimal Snippets
-
-### Difficulty Service Registration
-```java
-// somewhere in boot/menu flow
-ServiceLocator.registerDifficulty(new Difficulty(DifficultyType.NORMAL));
-```
-
-### Read Scale Anywhere
-```java
-float scale = 1f;
-var diff = ServiceLocator.getDifficulty();
-var area = ServiceLocator.getGameArea();
-float room = (area != null) ? area.roomNumber() : 1f;
-if (diff != null) scale = diff.getRoomDifficulty(room);
-```
-
----
 
 *End of document.*
