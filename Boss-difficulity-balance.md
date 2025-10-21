@@ -56,7 +56,6 @@ classDiagram
   }
 
   class GameArea {
-    <<abstract>>
     +float roomNumber()
   }
 
@@ -73,7 +72,7 @@ classDiagram
   BossFactory --> ServiceLocator : getDifficulty(), getGameArea()
   BossFactory --> Difficulty : getRoomDifficulty(room)
   BossFactory --> Entity : create & configure
-  GameArea <|-- ConcreteRooms
+
 ```
 
 ## Integration Points
