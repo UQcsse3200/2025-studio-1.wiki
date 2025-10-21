@@ -19,7 +19,7 @@ EnemyDeathRewardComponent(int rewardProcessor, InventoryComponent playerInventor
 
 # Example
 ```java
-Entity enemy = new Entity().addComponent(new EnemyDeathRewardComponent(10, playerInventory));
+Entity enemy = new Entity().addComponent(new EnemyDeathRewardComponent(100, playerInventory));
 ```
 When this enemy dies, the player will receive 100 processors.
 
