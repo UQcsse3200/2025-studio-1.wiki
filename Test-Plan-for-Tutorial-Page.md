@@ -54,7 +54,7 @@
 ### 1. `startsAtFirstStep()`
 * Objective: Verify that tutorial begins on the first page
 * Setup: Construct `TutorialScreenDisplay` with two steps, call create()
-* Assert: currentStep == 0
+* Assert: `currentStep == 0`
 ### 2. `mainMenuButtonSwitchesScreen()`
 * Objective: Verify that the 'Main Menu' button returns to the main menu
 * Setup: Call `display.backMainMenu()`
@@ -91,6 +91,14 @@
 * Objective: Verify cleanup runs without errors
 * Setup: Create display, call `create()` then `dispose()`
 * Assert: No exception thrown
+
+## TutorialScreenTest
+### 1. `constructor_initializesTutorialScreenUiAndStage_withoutErrors()`
+* Objective: Ensure the Tutorial screen wires services, stage, and UI correctly
+* Setup: Mock `images/background.png` texture; new `TutorialScreen(game)`; call `tutScreen.createUIScreen(tutScreen.getStage())`
+* Assert:
+  * `getStage()` is not null
+  * `createUIScreen(stage)` returns an `Entity` with `InputDecorator` and `TutorialScreenDisplay`
 
 # Manual UI Test Plan
 ### Objective: Verify Tutorial Page displays correctly
