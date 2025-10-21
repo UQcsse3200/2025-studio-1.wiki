@@ -104,15 +104,15 @@ private void onDialogueEnd() {
 
 ## Integration Notes
 
-### ### Boss ( BossFactory)
+### Boss ( BossFactory)
 - After Boss entity creation:
   - Add `BossStageComponent` (pass the boss entity reference).
   - Ensure it doesn’t conflict with other stage handlers.
 
-### ### Friendly NPC (e.g., FriendlyNPCFactory)
+### Friendly NPC (e.g., FriendlyNPCFactory)
 - In dialogue-end event handlers (like `npcDialogueEnd`), use the safe `postRunnable` spawn method.
 
-### ### Assets
+### Assets
 - Required assets: `images/remotetip.png`, `uiskin.json`.
 - If using `CompanionControlPanel`, load its UI dependencies in advance.
 
