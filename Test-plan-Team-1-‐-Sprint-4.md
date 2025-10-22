@@ -101,7 +101,7 @@ By checking both typical and extreme values, the suite ensures RoundData remains
 
 ---
 
-## LeaderboardTest
+## LeaderboardManagerTest
 ### What it tests :
 This suite validates the LeaderBoardManager class, ensuring it correctly manages, sorts, and resets leaderboard entries. It confirms that game round data is stored and ordered reliably across normal, boundary, and edge conditions.
 
