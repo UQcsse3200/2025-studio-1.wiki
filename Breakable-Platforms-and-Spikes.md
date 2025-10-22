@@ -52,7 +52,7 @@ shake();
 ### Platform Example Image
 
 ![Breakable Platform Example]
-<img width="500" height="500" alt="Platform" src="https://github.com/user-attachments/assets/86eec788-c4e8-4c76-b22c-b6585c511f94" />
+<img src="https://github.com/user-attachments/assets/86eec788-c4e8-4c76-b22c-b6585c511f94" alt="Platform" width="350" height="350" />
 
 ### Testing
 
@@ -99,8 +99,8 @@ The spikes use the ```TouchAttackComponent(...)``` which attacks the player as w
 
 ### Spikes Example Image
 ![Spikes Example]
-<img width="288" height="101" alt="Spikes2" src="https://github.com/user-attachments/assets/fab2ae9f-f202-4ec4-9592-5a0f752ed629" />
-<img width="288" height="101" alt="Spikes" src="https://github.com/user-attachments/assets/dcf90ce2-3c64-45c7-85d7-b1d1ca096de3" />
+<img src="https://github.com/user-attachments/assets/fab2ae9f-f202-4ec4-9592-5a0f752ed629" alt="Spikes2" width="250" height="88" />
+<img src="https://github.com/user-attachments/assets/dcf90ce2-3c64-45c7-85d7-b1d1ca096de3" alt="Spikes" width="250" height="88" />
 
 ### Manual Testing
 
