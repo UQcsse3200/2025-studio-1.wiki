@@ -98,7 +98,5 @@ RayHandler rh = ServiceLocator.getLightingService().getEngine().getRayHandler();
 ## Testing
 See **[Lighting Testing](https://github.com/UQcsse3200/2025-studio-1/wiki/Lighting-Testing)**
 
-## Class Diagram
-
 
 
