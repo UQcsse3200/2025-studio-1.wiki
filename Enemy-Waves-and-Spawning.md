@@ -50,8 +50,9 @@ The spawning logic for the above waves are contained within the [GameArea](../bl
 
 | Method Name | Explanation |
 |--------|-------------|
-|`startWaves`| Starts the waves in the current floor by calling the `startWave()` function in [EnemyWaves](../blob/main/source/core/src/main/com/csse3200/game/components/enemy/EnemyWaves.java)|
-|`spawnEnemies`| Spawns an enemy with the scaleFactor applied in the current floor by calling on the respective enemy type spawner methods|
+|`startWaves`| Starts the waves in the current floor by calling the `startWave()` function in [EnemyWaves](../blob/main/source/core/src/main/com/csse3200/game/components/enemy/EnemyWaves.java) |
+|`spawnEnemies`| Spawns an enemy with the scaleFactor applied in the current floor by calling on the respective enemy type spawner methods |
+|`spawnRandomEnemies`| Spawns random enemies at the given positions with the scaleFactor applied in the current floor by calling on the respective enemy type spawner method |
 |`spawnGhostGPT`| Spawns a GhostGPT enemy in the current floor |
 |`spawnVroomba`| Spawns a Vroomba enemy in the current floor |
 |`spawnDeepspin`| Spawns a Deepspin enemy in the current floor |
@@ -59,3 +60,4 @@ The spawning logic for the above waves are contained within the [GameArea](../bl
 |`spawnTurret`| Spawns a turret in the current floor |
 |`getEnemySpawnPosition`| Gives the position where each enemy type should spawn in the current floor |
 
+The specific enemy type spawner methods have the red and and blue variant as well and these methods are `spawn<name>Red` and `spawn<name>Blue`.
