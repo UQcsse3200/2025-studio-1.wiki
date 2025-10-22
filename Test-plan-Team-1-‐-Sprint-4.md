@@ -12,7 +12,7 @@ The tests use a real InventoryComponent and a mocked ItemPickUpComponent, with e
 
 ---
 
-## LeaderboardScreenDisplayTest
+## LeaderboardScreenTest
 ### What it tests:
 This test verifies that the createUIScreen(Stage) method correctly creates and wires the leaderboard screen’s UI components. It ensures that the returned entity includes both the LeaderboardScreenDisplay for the visual logic and an InputDecorator attached to the provided stage with the correct priority. It also checks that each call to createUIScreen produces a separate, valid entity without reusing previous components.
 
@@ -21,35 +21,24 @@ To achieve this, the test uses static mocks of RenderFactory.createRenderer() to
 
 ---
 
-## PauseEscInputComponentTest
-
-### What it tests:
-This test checks that the pause input system correctly handles keyboard events — specifically the ESC key used to pause or resume the game. It ensures that pressing non‐ESC keys (like SPACE) does nothing and that the component only responds when the ESC key is pressed. It also confirms that releasing any key never triggers events or changes the pause state.
-
-### How it tests:
-The test checks that when a non-ESC key is pressed, no event is triggered, and when a key is released, the method always returns false.It uses mocked Entity and EventHandler objects to act like the game’s real system.So, the test can safely check how the pause input behaves without running the full game.
-
----
-
-## PauseMenuDisplayTest
-### What it tests:
-This test checks that the pause menu works correctly and appears as intended during gameplay. It ensures the pause screen UI can be created and displayed properly.The test verifies that the screen’s z-index is correctly set so the pause menu always appears above the main game and HUD layers.It also tests that the menu buttons (Resume, Restart, Main Menu, and Save) are correctly created in the interface. When these buttons are used, the correct sounds and actions are triggered using the game’s ButtonSoundService. Also it tests if the ESC key handling is working correctly and it only resumes the game once per press.
-
----
-
 ## KeyboardPlayerInputComponentTest
 ### What it tests:
+These tests cover and ensure that the events corresponding to a keyboard input will work correctly. Along with testing that the equipItem tests update the focused item, and the equipped flags to see if they have been set correctly.
 
 ### How it tests:
+This testing works by initially setting up and mocking different services that are used by 
+
+This works by initially setting up and mocking the classes necessary for the PlyerActions file to function, while additionally spy-ing said class and making sure that anything that tries to return something is handled.
+
+Then each test works by asserting that the keyPressed/KeyReleased method returns what is intended before finally verifying that the correct function is called when the event is triggered for that respective button press.
 
 ---
 
-## PlayerEquipComponentTest
+## PlayerEquipComponentTest -- tested in sprint 3
 ### What it tests:
+The methods go through, ensure that the component initialises correctly, while also ensuring that it's update method correctly updates the position of the item on the player. It also checks to make sure that the setItem() method works as intended, disposing the old one if replacing it, or setting it correctly.
 
 ### How it tests:
+To ensure all use cases of the testing is done, we test to ensure the the item within the component gets set correctly, when exchanging items and even by setting it to null. Additionally it is checked that the item is disposed of appropriately by asserting the set dispose() method returns true. Additionally it is tested that the item's location is updated every frame so that it follows the player position. 
 
---- 
 
-##Saveload Service 
-### What it Tests: Tests the actual service to ensure that saving can set a file and loading can successfully retrieve a files information, most of the testing is done by GameState Tests which compare against expected values.
