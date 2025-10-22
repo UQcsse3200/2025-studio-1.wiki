@@ -47,7 +47,7 @@
 
 ## LightSpawnerTest
 
-**spawnsLight
+**spawnsLight**
 * `spawnCeilingCones()` creates new ConeLights at position parameters
 * Loops through locations and ensures something was spawned there
 
