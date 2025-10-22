@@ -65,6 +65,14 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Rewards the player with 15 processors ([in-game currency](https://github.com/UQcsse3200/2025-studio-1/wiki/Features-Outline#currency)) upon death.
 * Deals a damage of 5 points of health and itself has a health of 250 points.
 
+# Variants
+
+![colourGif](https://github.com/user-attachments/assets/52b6a084-8a37-455f-88c9-6cb31fc58194)
+
+* Some of the enemies have colored variants
+* Red enemies have double damage
+* Blue enemies have double health 
+
 All the enemies stats given are their base stats and these have a scaling factor applied which is detailed [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning#wave-composition-and-cycles).
 
 ### Notes
