@@ -98,6 +98,7 @@ The spikes use the ```TouchAttackComponent(...)``` which attacks the player as w
 
 ### Spikes Example Image
 <img src="https://github.com/user-attachments/assets/fab2ae9f-f202-4ec4-9592-5a0f752ed629" alt="Spikes2" width="250" height="120" />
+---
 <img src="https://github.com/user-attachments/assets/dcf90ce2-3c64-45c7-85d7-b1d1ca096de3" alt="Spikes" width="250" height="120" />
 
 ### Manual Testing
