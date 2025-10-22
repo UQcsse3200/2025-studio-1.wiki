@@ -57,7 +57,7 @@ Robustness is validated by simulating repeated session starts, multiple resets, 
 
 ---
 
-##GameSessionTest
+## GameSessionTest
 ### What it tests :
 This suite verifies that each GameSession correctly initializes with the proper session ID and an independent LeaderBoardManager. It ensures that session data is isolated and uniquely managed for every instance.
 
