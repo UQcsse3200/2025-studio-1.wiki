@@ -11,7 +11,7 @@ The UI includes:
   * Previous - goes to the previous step (hidden on the first step)
   * Next - goes to the next step (hidden on the last step)
 * Main Menu button -> returns to the main menu
-<img width="1000"  alt="TutorialExample" src="https://github.com/user-attachments/assets/6bc753b1-1502-489c-b34a-876aa8e4828e" />
+<img width="800"  alt="TutorialExample" src="https://github.com/UQcsse3200/2025-studio-1/blob/d5481e6d9a7bd2206724a4fce4bb8fc739918c62/assets/wiki/tutorial_screen.png" />
 
 ## UML
 ### Classes
