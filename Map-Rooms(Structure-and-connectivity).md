@@ -115,26 +115,32 @@ protected void spawnObjectDoors(GridPoint2 leftDoorPos, GridPoint2 rightDoorPos)
 
 ## Room Navigation System
 
-### **Room Sequence Flow**
-**Forest** → **Reception** → **MainHall** → **Security** → **Office** → **Elevator** → **Research** → **Shipping** → **Storage** → **Server** → **Tunnel**
+### Room Sequence Flow
 
-### **Navigation Methods (Room-Specific)**
+**Casino** ⇄ **Forest** ⇄ **Reception** ⇄ **MainHall** ⇄ **Security** ⇄ **MovingBoss** ⇄ **Office** ⇄ **Elevator** ⇄ **Research** ⇄ **Shipping** ⇄ **FlyingBoss** ⇄ **Storage** ⇄ **StaticBoss** ⇄ **Secret** ⇄ **Server** ⇄ **Tunnel**
+
+### Navigation Methods (Room-Specific)
 
 Each room implements its own navigation methods:
 
-| Room | Forward Navigation | Backward Navigation |
-|------|-------------------|---------------------|
-| ForestGameArea | `loadReception()` | - |
-| ReceptionGameArea | `loadMainHall()` | `loadForest()` |
-| MainHallGameArea | `loadSecurity()` | `loadReception()` |
-| SecurityGameArea | `loadOffice()` | `loadMainHall()` |
-| OfficeGameArea | `loadElevator()` | `loadSecurity()` |
-| ElevatorGameArea | `loadResearch()` | `loadOffice()` |
-| ResearchGameArea | `loadShipping()` | `loadElevator()` |
-| ShippingGameArea | `loadStorage()` | `loadResearch()` |
-| StorageGameArea | `loadServer()` | `loadShipping()` |
-| ServerGameArea | `loadTunnel()` | `loadStorage()` |
-| TunnelGameArea | - | `loadServer()` |
+| Room                | Forward Navigation      | Backward Navigation      |
+|---------------------|------------------------|-------------------------|
+| CasinoGameArea      | `loadForest()`         | `loadCasino()`          |
+| ForestGameArea      | `loadReception()`      | `loadCasino()`          |
+| ReceptionGameArea   | `loadMainHall()`       | `loadForest()`          |
+| MainHallGameArea    | `loadSecurity()`       | `loadReception()`       |
+| SecurityGameArea    | `loadMovingBoss()`     | `loadMainHall()`        |
+| MovingBossGameArea  | `loadOffice()`         | `loadSecurity()`        |
+| OfficeGameArea      | `loadElevator()`       | `loadMovingBoss()`      |
+| ElevatorGameArea    | `loadResearch()`       | `loadOffice()`          |
+| ResearchGameArea    | `loadShipping()`       | `loadElevator()`        |
+| ShippingGameArea    | `loadFlyingBoss()`     | `loadResearch()`        |
+| FlyingBossGameArea  | `loadStorage()`        | `loadShipping()`        |
+| StorageGameArea     | `loadStaticBoss()`     | `loadFlyingBoss()`      |
+| StaticBossGameArea  | `loadSecretRoom()`     | `loadStorage()`         |
+| SecretGameArea      | `loadServer()`         | `loadStaticBoss()`      |
+| ServerGameArea      | `loadTunnel()`         | `loadSecretRoom()`      |
+| TunnelGameArea      | `loadServer()`         | `loadTunnel()`          |
 
 ---
 
