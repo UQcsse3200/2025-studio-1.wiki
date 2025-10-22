@@ -66,6 +66,9 @@ This feature adds a **Control Tutorial** overlay to both the Settings and Pause 
 
 ## UML Diagram
 <img width="492" height="409" alt="image" src="https://github.com/user-attachments/assets/c0e1144d-788c-4481-976c-336507ab065d" />
+
+---
+
 ## Sequence Diagram
 <img width="743" height="559" alt="image" src="https://github.com/user-attachments/assets/94738214-cf4c-4606-9324-3ffc1ae950e5" />
 
