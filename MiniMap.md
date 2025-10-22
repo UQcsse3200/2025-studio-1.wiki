@@ -3,6 +3,8 @@ The mini-map is a visual representation of all the rooms in the order that they 
 
 The mini-map can be brought up by pressing `TAB` while in game (after pressing play in the main menu screen). The player can zoom in using the `=` key or by scrolling up on the mouse wheel. The player can zoom out using the `-` key or by scrolling down on the mouse wheel. The mini-map is also draggable that is, the player can hold down `Mouse 1` and drag it to see all the different rooms that are present. The player can also move the mini-map image to the right or to the left with the right and left arrow keys respectively.
 
+The mini-map is also clamped to the screen, i.e., it is not lost if moved out of the screen. The minimap will never move out of the screen if using arrow keys to pan the mini-map. If the dragging with the mouse is used to pan the mini-map goes just outside the right border of the screen but can be brought back by just dragging it back in or using the left arrow key.
+
 # Class Diagram
 ![MinimapUML](https://github.com/user-attachments/assets/14ae550b-fce5-4936-9024-716afd89fc9d)
 
