@@ -5,35 +5,49 @@ The following are the backgrounds able to be used in the game right now.
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/SpawnWiki.png" />
 Spawn - 
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/ReceptionWiki.png" />
 Reception -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/MainHallWiki.png" />
 Main Hall -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/SecurityWiki.png" />
 Security -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/OfficeWiki.png" />
 Office -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/shipping_storage_refurb/assets/wiki/backgrounds/ElevatorWiki.png" />
 Elevator -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/ResearchWiki.png" />
 Research -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/ShippingWiki.png" />
 Shipping -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/StorageWiki.png" />
 Storage -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/ServerWiki.png" />
 Server -
 _Credit: Made by @Quafan_
+
 <img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/shipping_storage_refurb/assets/wiki/backgrounds/TunnelWiki.png" />
 Tunnel -
+_Credit: Made by @Quafan_
+
+<img width="877" height="620" alt="image" src="https://github.com/UQcsse3200/2025-studio-1/blob/main/assets/wiki/backgrounds/SecretWiki.png" />
+Secret -
 _Credit: Made by @Quafan_
 
 # How To Use
