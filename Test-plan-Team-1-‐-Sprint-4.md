@@ -31,14 +31,3 @@ This testing works by initially setting up and mocking different services that a
 This works by initially setting up and mocking the classes necessary for the PlyerActions file to function, while additionally spy-ing said class and making sure that anything that tries to return something is handled.
 
 Then each test works by asserting that the keyPressed/KeyReleased method returns what is intended before finally verifying that the correct function is called when the event is triggered for that respective button press.
-
----
-
-## PlayerEquipComponentTest -- tested in sprint 3
-### What it tests:
-The methods go through, ensure that the component initialises correctly, while also ensuring that it's update method correctly updates the position of the item on the player. It also checks to make sure that the setItem() method works as intended, disposing the old one if replacing it, or setting it correctly.
-
-### How it tests:
-To ensure all use cases of the testing is done, we test to ensure the the item within the component gets set correctly, when exchanging items and even by setting it to null. Additionally it is checked that the item is disposed of appropriately by asserting the set dispose() method returns true. Additionally it is tested that the item's location is updated every frame so that it follows the player position. 
-
-
