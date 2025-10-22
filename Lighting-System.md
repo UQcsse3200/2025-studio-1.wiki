@@ -37,16 +37,21 @@ renderer.render(ServiceLocator.getLightingService().getEngine());
 * `render()` → `setCombinedMatrix(...)` then `updateAndRender()`.
 * `dispose()` → disposes the `RayHandler`.
 
-## LightFactory
-`LightFactory` creates entities pre-wired with light components.
+## LightSpawner
+** A class that can be imported into GameAreas to allow the creation and spawning of ConeLights (Can be updated to include other light types) at desired positions.
 
-**Helpers**
-* `createConeLightEntity(int rays, Color c, float dist, float directionDeg, float coneDeg, boolean xray, Vector2 offset)`
-
-**Example**
 ```java
-spawnEntityAt(LightFactory.createConeLightEntity(96, new Color(1f, 1f, 1f, 0.14f), 22f, 270f, 100f, true, new Vector2(0f, 0f)),
-              new GridPoint2(17, 13), true, true);`
+boolean xray = true;
+        //Loops through all positions and creates a ConeLight at that position
+        for (GridPoint2 pos : positions) {
+            Entity CeilingLight = new Entity()
+                    .addComponent(new ConeLightComponent(
+                            color,
+                            xray,
+                            new Vector2(0f,0f)
+                    ));
+            area.spawnEntityPublic(CeilingLight, pos, true, true);
+        }
 ```
 
 ## DiscoBallLightComponent
@@ -75,6 +80,10 @@ spawnEntity(disco);
 * **Wash strength:** lower/raise alpha of directional light colour.
 * **Neon strips:** tune distance and colour alpha on chain lights.
 * **Shadows:**`RayHandler#setShadows(true/false)` globally; per-light set xray true to ignore occluders.
+
+## ConeLightComponent
+Static ConeLight creation with some predefined parameters as all ceiling lights shine in the same directions.
+When called by methods of `LightSpawner` colour can be assigned to the lights (Usually blue, but TunnelGameArea features red lights).
 
 ## Testing
 See **[Lighting Testing](https://github.com/UQcsse3200/2025-studio-1/wiki/Lighting-Testing)**
