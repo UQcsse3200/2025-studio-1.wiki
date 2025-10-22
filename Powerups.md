@@ -57,7 +57,3 @@ The following sequence diagrams demonstrate the interactions that occur when a p
 <img width="630" height="600" alt="Unlimited Ammo Sequence Diagram" src="https://github.com/user-attachments/assets/2553675a-55e2-4fe6-9645-0451c509ca15"/>
 
 
-### Double Processors Powerup
-
-
-
