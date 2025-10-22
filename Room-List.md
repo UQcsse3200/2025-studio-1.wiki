@@ -1,24 +1,28 @@
 # Rooms List along with the abstraction from ObstacleFactory and TerrainFactory
 
-There are currently 10 rooms implemented in the game, organized linearly from left to right. The player progresses sequentially through these rooms, experiencing incremental gameplay challenges and story progression.
+There are currently 15 rooms implemented in the game, organized linearly from left to right. The player progresses sequentially through these rooms, experiencing incremental gameplay challenges and story progression.
 
 **Rooms in order:**  
 - ForestGameArea (Have Keycard Functionality)
 - Reception  
 - Main Hall  
 - Security  
+- MovingBoss (First Boss Encounter)
 - Office  
 - Elevator (Have Keycard Functionality) 
 - Research  
+- FlyingBoss (Second Boss Encounter)
 - Shipping  
 - Storage  
 - Server  
 - Tunnel
+- StaticBoss (Final Boss Encounter)
 
-UML Overview:  
-![UML Overview](https://github.com/user-attachments/assets/6a5b2e20-2cfb-4453-b5b9-b950d30cbea0)
-
----
+**Special Areas:**
+- Casino (Minigame Hub)
+- SecretRoom (Hidden area)
+- GoodWinAnimation (Victory cutscene)
+- BadWinAnimation (Defeat cutscene)
 
 ## Room Details and Core Functions  
 
@@ -48,6 +52,14 @@ UML Overview:
   - `spawnDoor(position="top-right")` — door to next area placed top-right.  
 - **Gameplay purpose:** Introduces security-themed elements and light platforming.  
 
+### MovingBoss Room  
+- **Functions used:**  
+  - `spawnMovingBoss()` — creates the first major boss with movement mechanics.  
+  - `spawnBossArena()` — sets up open combat arena for boss battle.  
+  - `spawnBossMechanics()` — implements boss-specific movement patterns and attacks.  
+  - `spawnArenaBoundaries()` — creates arena boundaries to contain the fight.  
+- **Gameplay purpose:** First major boss encounter testing combat skills and movement mastery.  
+
 ### Office Room  
 - **Functions used:**  
   - `spawnOfficeSprites()` — places office-themed objects and background details.  
@@ -66,6 +78,14 @@ UML Overview:
 - **Functions used:**  
   - `spawnResearchObjects()` — scientific equipment and related sprites.  
 - **Gameplay purpose:** Adds a layer of technological atmosphere and exploration.  
+
+### FlyingBoss Room  
+- **Functions used:**  
+  - `spawnFlyingBoss()` — creates the second major boss with aerial mechanics.  
+  - `spawnFlyingArena()` — sets up vertical combat space with aerial elements.  
+  - `spawnFlyingBossMechanics()` — implements flying attack patterns and positioning.  
+  - `spawnAerialObstacles()` — places obstacles optimized for aerial combat.  
+- **Gameplay purpose:** Second major boss encounter testing aerial combat and vertical movement skills.  
 
 ### Shipping Room  
 - **Functions used:**  
@@ -98,4 +118,76 @@ UML Overview:
   - `spawnEnemyPatrols()` — deploys enemies that patrol or chase the player in the tunnel corridor.  
 - **Gameplay purpose:** Creates a linear, atmospheric corridor with obstacles and enemy encounters, emphasizing navigation and tension.   
 
+### StaticBoss Room  
+- **Functions used:**  
+  - `spawnStaticBoss()` — creates the final and most challenging boss with projectile attacks.  
+  - `spawnFinalBossArena()` — sets up open combat space optimized for projectile combat.  
+  - `spawnStaticBossMechanics()` — implements static positioning with radial projectile patterns.  
+  - `spawnBossProjectiles()` — creates advanced projectile system with targeting mechanics.  
+- **Gameplay purpose:** Ultimate boss encounter testing all combat skills and providing game completion milestone.  
+
+### SecretRoom Game Area  
+- **Functions used:**  
+  - `spawnSecretEnvironment()` — creates minimal hidden area setup.  
+  - `spawnHiddenContent()` — places special secret content and rewards.  
+  - `spawnSecretBoundaries()` — creates invisible boundaries to contain the secret area.  
+- **Gameplay purpose:** Hidden area for special content discovery and easter egg rewards.  
+
+### Casino Game Area  
+- **Functions used:**  
+  - `spawnBlackjack()` — creates blackjack card game interface.  
+  - `spawnSlotsGame()` — places slots machine game.  
+  - `spawnWhackAMoleGame()` — generates whack-a-mole minigame.  
+  - `spawnRobotFightingGame()` — creates robot fighting minigame.  
+  - `spawnPoolGame()` — places pool/billiards game table.  
+- **Gameplay purpose:** Minigame collection hub for entertainment and optional gameplay.  
+
+# Room Progression Flow Diagram
+
+```mermaid
+flowchart TD
+    START([Game Start]) --> FOREST[Forest Game Area<br/>Tutorial + Keycard 1]
+    FOREST --> RECEPTION[Reception]
+    RECEPTION --> MAINHALL[Main Hall]
+    MAINHALL --> SECURITY[Security Room]
+    SECURITY --> MOVINGBOSS[MovingBoss Room<br/>First Boss Encounter]
+    MOVINGBOSS --> OFFICE[Office Room]
+    OFFICE --> ELEVATOR[Elevator Room]
+    ELEVATOR --> RESEARCH[Research Room]
+    RESEARCH --> FLYINGBOSS[FlyingBoss Room<br/>Second Boss Encounter]
+    FLYINGBOSS --> SHIPPING[Shipping Room]
+    SHIPPING --> STORAGE[Storage Room]
+    STORAGE --> SERVER[Server Room]
+    SERVER --> TUNNEL[Tunnel Room<br/>Final Corridor]
+    TUNNEL --> STATICBOSS[StaticBoss Room<br/>Final Boss Encounter]
+    
+    STATICBOSS --> WIN{Player Victory?}
+    WIN -->|Yes| GOODWIN[GoodWinAnimation<br/>Victory Cutscene]
+    WIN -->|No| BADWIN[BadWinAnimation<br/>Defeat Cutscene]
+    
+    GOODWIN --> END1([Game Complete])
+    BADWIN --> END2([Game Over])
+    
+    %% Casino Access (Special Area)
+    FOREST -.->|Optional Access| CASINO[Casino Game Area<br/>Minigames Hub]
+    CASINO -.-> FOREST
+    
+    %% Secret Room Access
+    OFFICE -.->|Hidden Access| SECRET[SecretRoom<br/>Hidden Content]
+    SECRET -.-> OFFICE
+    
+    %% Styling for better visibility
+    classDef default fill:#e1f5fe,stroke:#01579b,stroke-width:2px,color:#000000
+    classDef startEnd fill:#f3e5f5,stroke:#4a148c,stroke-width:3px,color:#000000
+    classDef decision fill:#fff3e0,stroke:#e65100,stroke-width:2px,color:#000000
+    classDef secret fill:#e8f5e8,stroke:#1b5e20,stroke-width:2px,color:#000000
+    
+    class START,END1,END2 startEnd
+    class WIN decision
+    class CASINO,SECRET secret
+```
+
+
+
 ---
+
