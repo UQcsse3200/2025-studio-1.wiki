@@ -23,3 +23,10 @@ Music source: https://pixabay.com/sound-effects/8bit-mix-56351/
 
 <img width="625" height="550" alt="Screenshot 2025-09-29 165750" src="https://github.com/user-attachments/assets/d128916b-9077-49e1-94b2-2e7ad904c168" />
 <img width="559" height="498" alt="Screenshot 2025-09-29 165917" src="https://github.com/user-attachments/assets/daddc7e9-6f31-4ef1-8066-019fdf172ecb" />
+
+# Testing
+
+Both services have a test file associated with them, made to test whether or not the sound plays when needed to
+
+**[MusicServiceTest](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/test/com/csse3200/game/services/MusicServiceTest.java)** - MusicService
+**[ButtonSoundServiceTest](https://github.com/UQcsse3200/2025-studio-1/blob/main/source/core/src/test/com/csse3200/game/services/ButtonSoundServiceTest.java)** - ButtonSoundService
