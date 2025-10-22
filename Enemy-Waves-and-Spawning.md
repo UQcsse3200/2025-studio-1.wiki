@@ -19,9 +19,9 @@ The wave info display can be seen at the top-left corner of the screen once the 
 
 <img height="500" alt="Screenshot 2025-10-02 13-51-50" src="https://github.com/user-attachments/assets/15af5f6a-50aa-4a50-add8-0e31d8374d3d" />
 
-Additionally, there is an alert that will show up on the screen, warning the player that the enemies are going to be spawning in. This is so that the player is not caught by surprise and has a bearing on what's going on in the game.
+Additionally, there is an alert that will show up on the screen, warning the player that the enemies are going to be spawning in which is shown below. This is so that the player is not caught by surprise and has a bearing on what's going on in the game.
 
-<img width="1818" height="1199" alt="image" src="https://github.com/user-attachments/assets/657b4521-c447-478d-a61d-d2e52d4f7cdb" />
+<img width="1798" height="256" alt="Untitled" src="https://github.com/user-attachments/assets/7a01fca5-d86d-42b8-a0c3-2addbea63c9b" />
 
 ## Wave Composition and Cycles
 ### Floor 1
