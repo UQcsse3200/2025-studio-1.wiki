@@ -34,5 +34,22 @@
 **dispose_removesLightSafely**
 * `dispose()` removes the light from the handler and nulls it (safe to call once).
 
+## ConeLightComponentTest
+
+**createsConeLight**
+* ConeLight is created and attached to an entity
+* Asserts that the ConeLight exists and is not null
+
+**disposesConeLight**
+* ConeLight is created and attached to an entity
+* Asserts that `dispose()` throws no errors
+* Verifies that the ConeLight is removed
+
+## LightSpawnerTest
+
+**spawnsLight
+* `spawnCeilingCones()` creates new ConeLights at position parameters
+* Loops through locations and ensures something was spawned there
+
 ## Not Tested
 * **Visual output / shadows / color correctness:** Rendered visuals are out of the scope for unit tests, validated through visual inspection inside the game.
