@@ -72,7 +72,7 @@ This page documents the art and summary of the enemy types, including GhostGPT, 
 * Some of the enemies have colored variants
 * Red enemies have double damage
 * Blue enemies have double health 
-* They both give increase rewards to the player
+* They both give increased rewards to the player
 
 All the enemies stats given are their base stats and these have a scaling factor applied which is detailed [here](https://github.com/UQcsse3200/2025-studio-1/wiki/Enemy-Waves-and-Spawning#wave-composition-and-cycles).
 
