@@ -85,6 +85,16 @@ spawnEntity(disco);
 Static ConeLight creation with some predefined parameters as all ceiling lights shine in the same directions.
 When called by methods of `LightSpawner` colour can be assigned to the lights (Usually blue, but TunnelGameArea features red lights).
 
+```java
+RayHandler rh = ServiceLocator.getLightingService().getEngine().getRayHandler();
+        Vector2 p = entity.getPosition();
+
+        light = new ConeLight(rh, 96, color, 10f, 0f, 0f, -90f, 60f);
+        light.setXray(xray);
+        light.setSoftnessLength(1f);
+        light.setPosition(p.x + offset.x,p.y + offset.y);
+```
+
 ## Testing
 See **[Lighting Testing](https://github.com/UQcsse3200/2025-studio-1/wiki/Lighting-Testing)**
 
