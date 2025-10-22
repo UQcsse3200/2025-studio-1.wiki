@@ -10,7 +10,7 @@ The mini-map can be brought up by pressing `TAB` while in game (after pressing p
 Each room's image separately can be found [here](../blob/main/source/core/assets/images/minimap-images).
 
 ## Complete mini map image
-![minimap_gif](https://github.com/user-attachments/assets/e3c89f4c-30fa-4493-b1b2-6375928cec95)
+![minimap](https://github.com/user-attachments/assets/0f9cbae8-1cb8-474e-8503-83fb632e521d)
 
 The entire image is too big to be shown together, so here's the rooms in a continuous order from start to finish (left to right in traversal).
 
