@@ -1,7 +1,7 @@
 ## Overview
 This part explains how **boss difficulty** scales with room progression and user-selected difficulty.
 It covers:
-- The **Difficulty** service (and `DifficultyType` enum)
+- The **Difficulty** service (and `DifficultyType`)
 - The **DifficultyMenuDisplay** UI
 - Using the service inside **BossFactory** to scale **health** and **attack**
 - The **GameArea** `roomNumber()` provider
