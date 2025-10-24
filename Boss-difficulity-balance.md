@@ -38,7 +38,6 @@ classDiagram
   }
 
   class DifficultyType {
-    <<enum>>
     EASY
     NORMAL
     HARD
